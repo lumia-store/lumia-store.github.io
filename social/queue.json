@@ -801,7 +801,7 @@
    "files": [
     "ad-2026-11-18-1.jpg"
    ],
-   "status": "waiting",
+   "status": "expired",
    "createdAt": "2026-11-18T08:29:42.458Z",
    "adText": "تصفيفة ناعمة ولامعة بخطوة سريعة ✨\nستيك شمع Balea يروّض الخصلات المتطايرة بتشطيب ناعم، أصلي من ألمانيا.\nعملي للحقيبة ولتسريحة Sleek-Look في أي وقت.\n\n✨ Balea · ستيك شمع لتصفيف الشعر\n🛍️ الطلب من الموقع بسهولة — توصيل لجميع المحافظات والدفع عند الاستلام",
    "link": "https://lumia-store.github.io/p/balea-styling-wax-stick-p35gf/",
@@ -1492,11 +1492,12 @@
     "ig": "بصوا يا بنات، ده مكمل حلو أوي لروتينك اليومي 😍🐟\nMivolis Omega-3 1000 ✨\nكبسولات أوميغا 3 البحرية من زيت السمك، فيها EPA وDHA، ومناسبة لمن بتحب تزوّد أوميغا-3 ضمن نظام غذائي متوازن 💧\n✨ مميزاته:\n💗 1000 ملغ زيت سمك في كل كبسولة\n💗 300 ملغ أوميغا-3 في كل كبسولة\n💗 160 ملغ EPA و100 ملغ DHA لكل كبسولة\n💗 فيه فيتامين E\n💗 أسماك مُصادَقة من MSC لصيد مستدام 🌿\n🌸 طريقة الاستخدام:\nكبسولة لـكبسولتين يومياً أثناء الوجبة، مع شوية سوائل، من غير مضغ 🤍\nهدية حلوة أوي لـالجمعة البيضاء 🎁\nأصلي من المانيا 🇩🇪 ويستاهل يبقى في روتينك 🤍\n\nHey girls, a sweet gift for your daily routine 😍🐟\nMivolis Omega-3 1000 ✨\nFish oil capsules with EPA and DHA, a great fit if you want more omega-3 as part of a balanced diet 💧\n✨ Features:\n💗 1000 mg fish oil per capsule\n💗 300 mg omega-3 per capsule\n💗 160 mg EPA and 100 mg DHA per capsule\n💗 Contains vitamin E\n💗 MSC-certified fish from sustainable fishing 🌿\n🌸 How to use:\n1 to 2 capsules daily with a meal and some liquid, swallowed whole 🤍\nA lovely gift for White Friday 🎁\nOriginal from Germany 🇩🇪 and worth a place in your routine 🤍\n\n✨ Mivolis · كبسولات أوميغا 3 البحرية · Omega-3 1000 Capsules · 60 capsules\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#مكملات_غذائية #فيتامينات #منتجات_المانية #منتجات_أصلية #dmproducts #germanbeauty #LUMIACare #منتجات_المانية_أصلية",
     "igTail": "Hey girls, a sweet gift for your daily routine 😍🐟\nMivolis Omega-3 1000 ✨\nFish oil capsules with EPA and DHA, a great fit if you want more omega-3 as part of a balanced diet 💧\n✨ Features:\n💗 1000 mg fish oil per capsule\n💗 300 mg omega-3 per capsule\n💗 160 mg EPA and 100 mg DHA per capsule\n💗 Contains vitamin E\n💗 MSC-certified fish from sustainable fishing 🌿\n🌸 How to use:\n1 to 2 capsules daily with a meal and some liquid, swallowed whole 🤍\nA lovely gift for White Friday 🎁\nOriginal from Germany 🇩🇪 and worth a place in your routine 🤍\n\n✨ Mivolis · كبسولات أوميغا 3 البحرية · Omega-3 1000 Capsules · 60 capsules\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#مكملات_غذائية #فيتامينات #منتجات_المانية #منتجات_أصلية #dmproducts #germanbeauty #LUMIACare #منتجات_المانية_أصلية"
    },
-   "status": "waiting",
+   "status": "expired",
    "cleanV": 6,
    "ai": "Claude Haiku",
    "aiNote": "",
-   "createdAt": "2026-11-24T12:24:26.883Z"
+   "createdAt": "2026-11-24T12:24:26.883Z",
+   "note": "Not approved in time"
   },
   {
    "id": "2026-11-27-trust",
@@ -1827,12 +1828,75 @@
    "ai": "Claude Haiku",
    "aiNote": "",
    "createdAt": "2026-11-28T10:18:33.050Z"
+  },
+  {
+   "id": "2026-12-01-reel",
+   "date": "2026-12-01",
+   "postAt": "2026-12-01T18:30:00.000Z",
+   "type": "reel",
+   "title": "Reel",
+   "occasion": null,
+   "products": [
+    "lyjhvtr7ik"
+   ],
+   "snapshot": {
+    "lyjhvtr7ik": {
+     "price": 250,
+     "was": 0,
+     "avail": "in"
+    }
+   },
+   "words": {
+    "lines": [
+     "إحساس جاف طول اليوم ✨",
+     "ستيك خفيف ومنعش 🌿",
+     "مناسب للرياضة والشغل اليومي 💪"
+    ],
+    "caption": "بصوا يا بنات، ده مزيل عرق للرجالة بتاعتكم 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nستيك مزيل عرق مصمم خصيصاً للرجال، تركيبته منعشة ولطيفة على البشرة 💧\nومناسب للاستخدام اليومي في الرياضة والشغل 🌿\n✨ مميزاته:\n💗 حماية تدوم حتى 72 ساعة من تعرق الإبطين ورائحته\n💗 شعور جاف يدوم طوال اليوم\n💗 تركيبة منعشة لطيفة على البشرة\n💗 خالي من الكحول (الإيثانول)\n💗 تطبيق دقيق بصيغة الستيك\nأصلي من المانيا 🇩🇪 ويستاهل يبقى في الشنطة بتاعته 🤍",
+    "hashtags": [
+     "#مزيل_عرق",
+     "#عناية_بالجسم",
+     "#منتجات_المانية",
+     "#منتجات_أصلية",
+     "#bodycare",
+     "#Balea"
+    ],
+    "alt_en": "A men's Balea MEN Extra Dry deostick stick on a clean background, with the text 'Dry feel all day' and 'Gentle, refreshing stick'.",
+    "lines_en": [
+     "Dry feel all day ✨",
+     "Gentle, refreshing stick 🌿",
+     "For sport and busy workdays 💪"
+    ],
+    "caption_en": "Girls, this one's for the guys in your life 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nA men's deostick with a refreshing, gentle formula that feels dry 💧\nMade for everyday use, at the gym or at work 🌿\n✨ Features:\n💗 Protection lasting up to 72 hours against underarm sweat and odor\n💗 Dry feel that lasts all day\n💗 Refreshing, gentle formula on the skin\n💗 Alcohol-free (ethanol-free)\n💗 Precise application with the stick format\nOriginal from Germany 🇩🇪 and worth a spot in his bag 🤍"
+   },
+   "media": {
+    "images": [
+     "https://lumia-store.github.io/media/social/2026-12-01-reel-cover.jpg"
+    ],
+    "story": "",
+    "video": "https://lumia-store.github.io/media/social/2026-12-01-reel.mp4",
+    "cover": "https://lumia-store.github.io/media/social/2026-12-01-reel-cover.jpg"
+   },
+   "files": [
+    "2026-12-01-reel-cover.jpg",
+    "2026-12-01-reel.mp4"
+   ],
+   "preview": {
+    "fb": "بصوا يا بنات، ده مزيل عرق للرجالة بتاعتكم 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nستيك مزيل عرق مصمم خصيصاً للرجال، تركيبته منعشة ولطيفة على البشرة 💧\nومناسب للاستخدام اليومي في الرياضة والشغل 🌿\n✨ مميزاته:\n💗 حماية تدوم حتى 72 ساعة من تعرق الإبطين ورائحته\n💗 شعور جاف يدوم طوال اليوم\n💗 تركيبة منعشة لطيفة على البشرة\n💗 خالي من الكحول (الإيثانول)\n💗 تطبيق دقيق بصيغة الستيك\nأصلي من المانيا 🇩🇪 ويستاهل يبقى في الشنطة بتاعته 🤍\n\nGirls, this one's for the guys in your life 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nA men's deostick with a refreshing, gentle formula that feels dry 💧\nMade for everyday use, at the gym or at work 🌿\n✨ Features:\n💗 Protection lasting up to 72 hours against underarm sweat and odor\n💗 Dry feel that lasts all day\n💗 Refreshing, gentle formula on the skin\n💗 Alcohol-free (ethanol-free)\n💗 Precise application with the stick format\nOriginal from Germany 🇩🇪 and worth a spot in his bag 🤍\n\n✨ Balea MEN · مزيل عرق ستيك للرجال Extra Dry · Men's Extra Dry Antiperspirant Deostick · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 https://lumia-store.github.io/p/balea-men-antitranspirant-deostick-extra-dry-lyjhv/\n📲 https://wa.me/201061227556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#مزيل_عرق #عناية_بالجسم #منتجات_المانية #منتجات_أصلية #bodycare",
+    "ig": "بصوا يا بنات، ده مزيل عرق للرجالة بتاعتكم 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nستيك مزيل عرق مصمم خصيصاً للرجال، تركيبته منعشة ولطيفة على البشرة 💧\nومناسب للاستخدام اليومي في الرياضة والشغل 🌿\n✨ مميزاته:\n💗 حماية تدوم حتى 72 ساعة من تعرق الإبطين ورائحته\n💗 شعور جاف يدوم طوال اليوم\n💗 تركيبة منعشة لطيفة على البشرة\n💗 خالي من الكحول (الإيثانول)\n💗 تطبيق دقيق بصيغة الستيك\nأصلي من المانيا 🇩🇪 ويستاهل يبقى في الشنطة بتاعته 🤍\n\nGirls, this one's for the guys in your life 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nA men's deostick with a refreshing, gentle formula that feels dry 💧\nMade for everyday use, at the gym or at work 🌿\n✨ Features:\n💗 Protection lasting up to 72 hours against underarm sweat and odor\n💗 Dry feel that lasts all day\n💗 Refreshing, gentle formula on the skin\n💗 Alcohol-free (ethanol-free)\n💗 Precise application with the stick format\nOriginal from Germany 🇩🇪 and worth a spot in his bag 🤍\n\n✨ Balea MEN · مزيل عرق ستيك للرجال Extra Dry · Men's Extra Dry Antiperspirant Deostick · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#مزيل_عرق #عناية_بالجسم #منتجات_المانية #منتجات_أصلية #bodycare #Balea #LUMIACare #منتجات_المانية_أصلية",
+    "igTail": "Girls, this one's for the guys in your life 😍✨\nBalea MEN Antitranspirant Deostick Extra Dry\nA men's deostick with a refreshing, gentle formula that feels dry 💧\nMade for everyday use, at the gym or at work 🌿\n✨ Features:\n💗 Protection lasting up to 72 hours against underarm sweat and odor\n💗 Dry feel that lasts all day\n💗 Refreshing, gentle formula on the skin\n💗 Alcohol-free (ethanol-free)\n💗 Precise application with the stick format\nOriginal from Germany 🇩🇪 and worth a spot in his bag 🤍\n\n✨ Balea MEN · مزيل عرق ستيك للرجال Extra Dry · Men's Extra Dry Antiperspirant Deostick · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#مزيل_عرق #عناية_بالجسم #منتجات_المانية #منتجات_أصلية #bodycare #Balea #LUMIACare #منتجات_المانية_أصلية"
+   },
+   "status": "waiting",
+   "cleanV": 6,
+   "ai": "Claude Haiku",
+   "aiNote": "",
+   "createdAt": "2026-11-29T10:16:20.746Z"
   }
  ],
  "robot": {
-  "lastPrepare": "2026-11-28T10:18:33.132Z",
-  "lastPrepareMade": 2,
-  "aiCostUsd": 0.0288,
+  "lastPrepare": "2026-11-29T10:16:20.840Z",
+  "lastPrepareMade": 1,
+  "aiCostUsd": 0.0305,
   "lastError": "",
   "lastPostCheck": "2026-11-28T22:55:36.515Z",
   "lastErrorAt": "2026-11-12T09:37:55.021Z",
