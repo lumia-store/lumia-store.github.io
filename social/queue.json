@@ -1563,11 +1563,12 @@
     "ig": "بصوا يا بنات، كل منتج عندنا أصلي ومقفول من المانيا 🇩🇪\nاتجاب من محلات زي dm وRossmann، وكل واحد اتختار بعناية 🤍\nهدفنا إن الجمال الحلو يوصلك وإنتي مطمّنة 🌸\n\nGirls, every product here is original and sealed, straight from Germany 🇩🇪\nBought from German shops like dm and Rossmann, and carefully chosen for you 🤍\nOur goal is simple: good beauty you can feel confident about 🌸\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#منتجات_المانية #منتجات_أصلية #جمال #germanbeauty #dmproducts #skincareegypt #LUMIACare #منتجات_المانية_أصلية",
     "igTail": "Girls, every product here is original and sealed, straight from Germany 🇩🇪\nBought from German shops like dm and Rossmann, and carefully chosen for you 🤍\nOur goal is simple: good beauty you can feel confident about 🌸\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#منتجات_المانية #منتجات_أصلية #جمال #germanbeauty #dmproducts #skincareegypt #LUMIACare #منتجات_المانية_أصلية"
    },
-   "status": "waiting",
+   "status": "expired",
    "cleanV": 6,
    "ai": "Claude Haiku",
    "aiNote": "",
-   "createdAt": "2026-11-25T11:12:21.716Z"
+   "createdAt": "2026-11-25T11:12:21.716Z",
+   "note": "Not approved in time"
   },
   {
    "id": "2026-11-28-spotlight",
@@ -1891,12 +1892,87 @@
    "ai": "Claude Haiku",
    "aiNote": "",
    "createdAt": "2026-11-29T10:16:20.746Z"
+  },
+  {
+   "id": "2026-12-02-compare",
+   "date": "2026-12-02",
+   "postAt": "2026-12-02T18:30:00.000Z",
+   "type": "compare",
+   "title": "Which one suits you?",
+   "occasion": null,
+   "products": [
+    "wkggo3bvlu",
+    "put4qedo1w"
+   ],
+   "snapshot": {
+    "wkggo3bvlu": {
+     "price": 2990,
+     "was": 0,
+     "avail": "pre"
+    },
+    "put4qedo1w": {
+     "price": 2700,
+     "was": 0,
+     "avail": "pre"
+    }
+   },
+   "words": {
+    "chosen": [
+     "wkggo3bvlu",
+     "put4qedo1w"
+    ],
+    "title": "كريم النهار ولا الليل؟",
+    "sub": "كل واحد ليه دور مختلف في روتينك",
+    "labels": {
+     "wkggo3bvlu": "بقع التصبغ بالليل",
+     "put4qedo1w": "ترطيب وحماية بالنهار"
+    },
+    "caption": "بصوا يا بنات، الكريمين دول من Eucerin 🇩🇪 بس كل واحد ليه شغل مختلف 💗\n🌙 Anti-Pigment الليلي بيلطّف بقع التصبغ ويدعم تجدد الخلايا وترطيب البشرة وإنتي نايمة ✨\n☀️ Anti-Age النهاري فيه هيالورون فيلر وحماية SPF 30، وبيدي البشرة أساس ناعم تحت المكياج 💧\nالاتنين مناسبين لجميع أنواع البشرة 🤍\nتختاري أنهي واحد لروتينك؟ 😍",
+    "hashtags": [
+     "#عناية_بالبشرة",
+     "#روتين_العناية",
+     "#ترطيب",
+     "#واقي_شمس",
+     "#منتجات_المانية",
+     "#منتجات_أصلية",
+     "#skincare"
+    ],
+    "alt_en": "Two Eucerin face creams side by side: an Anti-Pigment night cream and an Anti-Age day cream with SPF 30.",
+    "title_en": "Day cream or night cream? ☀️🌙",
+    "sub_en": "Each one has its own job in your routine",
+    "caption_en": "Girls, here are two Eucerin creams from Germany 🇩🇪 with two different jobs 💗\n🌙 Anti-Pigment night cream helps even out the look of pigment spots while your skin rests ✨\n☀️ Anti-Age day cream has hyaluronic filler and SPF 30, and gives a smooth base under makeup 💧\nBoth suit all skin types 🤍\nWhich one fits your routine? 😍",
+    "labels_en": {
+     "wkggo3bvlu": "For pigment spots at night",
+     "put4qedo1w": "Hydration and SPF by day"
+    }
+   },
+   "media": {
+    "images": [
+     "https://lumia-store.github.io/media/social/2026-12-02-compare-1.jpg"
+    ],
+    "story": "",
+    "video": "",
+    "cover": ""
+   },
+   "files": [
+    "2026-12-02-compare-1.jpg"
+   ],
+   "preview": {
+    "fb": "بصوا يا بنات، الكريمين دول من Eucerin 🇩🇪 بس كل واحد ليه شغل مختلف 💗\n🌙 Anti-Pigment الليلي بيلطّف بقع التصبغ ويدعم تجدد الخلايا وترطيب البشرة وإنتي نايمة ✨\n☀️ Anti-Age النهاري فيه هيالورون فيلر وحماية SPF 30، وبيدي البشرة أساس ناعم تحت المكياج 💧\nالاتنين مناسبين لجميع أنواع البشرة 🤍\nتختاري أنهي واحد لروتينك؟ 😍\n\nGirls, here are two Eucerin creams from Germany 🇩🇪 with two different jobs 💗\n🌙 Anti-Pigment night cream helps even out the look of pigment spots while your skin rests ✨\n☀️ Anti-Age day cream has hyaluronic filler and SPF 30, and gives a smooth base under makeup 💧\nBoth suit all skin types 🤍\nWhich one fits your routine? 😍\n\n• Eucerin · كريم ليلي أنتي بيجمنت · Anti-Pigment Night Cream · 50 ml\n• Eucerin · كريم نهاري هيالورون فيلر 3x إيفيكت SPF 30 لمكافحة الشيخوخة · Anti-Age Hyaluron-Filler + 3x Effect Day Cream SPF 30 · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 https://lumia-store.github.io/\n📲 https://wa.me/201061227556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #ترطيب #واقي_شمس #منتجات_المانية",
+    "ig": "بصوا يا بنات، الكريمين دول من Eucerin 🇩🇪 بس كل واحد ليه شغل مختلف 💗\n🌙 Anti-Pigment الليلي بيلطّف بقع التصبغ ويدعم تجدد الخلايا وترطيب البشرة وإنتي نايمة ✨\n☀️ Anti-Age النهاري فيه هيالورون فيلر وحماية SPF 30، وبيدي البشرة أساس ناعم تحت المكياج 💧\nالاتنين مناسبين لجميع أنواع البشرة 🤍\nتختاري أنهي واحد لروتينك؟ 😍\n\nGirls, here are two Eucerin creams from Germany 🇩🇪 with two different jobs 💗\n🌙 Anti-Pigment night cream helps even out the look of pigment spots while your skin rests ✨\n☀️ Anti-Age day cream has hyaluronic filler and SPF 30, and gives a smooth base under makeup 💧\nBoth suit all skin types 🤍\nWhich one fits your routine? 😍\n\n• Eucerin · كريم ليلي أنتي بيجمنت · Anti-Pigment Night Cream · 50 ml\n• Eucerin · كريم نهاري هيالورون فيلر 3x إيفيكت SPF 30 لمكافحة الشيخوخة · Anti-Age Hyaluron-Filler + 3x Effect Day Cream SPF 30 · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #ترطيب #واقي_شمس #منتجات_المانية #منتجات_أصلية #skincare #LUMIACare #منتجات_المانية_أصلية",
+    "igTail": "Girls, here are two Eucerin creams from Germany 🇩🇪 with two different jobs 💗\n🌙 Anti-Pigment night cream helps even out the look of pigment spots while your skin rests ✨\n☀️ Anti-Age day cream has hyaluronic filler and SPF 30, and gives a smooth base under makeup 💧\nBoth suit all skin types 🤍\nWhich one fits your routine? 😍\n\n• Eucerin · كريم ليلي أنتي بيجمنت · Anti-Pigment Night Cream · 50 ml\n• Eucerin · كريم نهاري هيالورون فيلر 3x إيفيكت SPF 30 لمكافحة الشيخوخة · Anti-Age Hyaluron-Filler + 3x Effect Day Cream SPF 30 · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #ترطيب #واقي_شمس #منتجات_المانية #منتجات_أصلية #skincare #LUMIACare #منتجات_المانية_أصلية"
+   },
+   "status": "waiting",
+   "cleanV": 6,
+   "ai": "Claude Haiku",
+   "aiNote": "",
+   "createdAt": "2026-11-30T11:29:24.740Z"
   }
  ],
  "robot": {
-  "lastPrepare": "2026-11-29T10:16:20.840Z",
+  "lastPrepare": "2026-11-30T11:29:24.801Z",
   "lastPrepareMade": 1,
-  "aiCostUsd": 0.0305,
+  "aiCostUsd": 0.0324,
   "lastError": "",
   "lastPostCheck": "2026-11-29T23:18:59.940Z",
   "lastErrorAt": "2026-11-12T09:37:55.021Z",
