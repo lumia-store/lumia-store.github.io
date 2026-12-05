@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="lumia-shop" content="2026-12-05.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -1585,6 +1586,23 @@ a.wl-by[href]:hover .mnv{color:var(--lm-rose,#924f43)}
 .fby .mnv{display:inline-flex;align-items:center;gap:8px;font:600 12.5px/1 "Jost",system-ui,sans-serif;letter-spacing:.38em;padding-inline-start:.38em;color:#f3e7de}
 .fby .mnv img{height:16px;width:auto}
 a.fby[href]:hover .mnv{color:#fff}
+
+/* shades & sizes: colour dots on cards, swatches and size buttons on the product page */
+.p .shd{display:flex;align-items:center;gap:4px;margin-top:-2px;font-size:12px;color:var(--muted)}
+.p .shd i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14);flex:none}
+.p .shd span{margin-inline-start:4px;font-variant-numeric:tabular-nums}
+.vsel{margin:12px 0 4px}
+.vsel .vh{font-size:13px;color:var(--muted);margin-bottom:8px}
+.vsel .vh b{color:var(--ink);font-weight:600}
+.sws{display:flex;flex-wrap:wrap;gap:10px}
+.sws button{width:36px;height:36px;border-radius:50%;border:0;padding:0;cursor:pointer;position:relative;background:var(--c,#ccc);box-shadow:inset 0 0 0 1px rgba(0,0,0,.16);outline-offset:3px}
+.sws button[aria-pressed=true]{box-shadow:inset 0 0 0 1px rgba(0,0,0,.16),0 0 0 2px var(--page),0 0 0 3.5px var(--ink)}
+.sws button.off::after{content:"";position:absolute;inset:4px;background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(255,255,255,.95) calc(50% - 1px),rgba(255,255,255,.95) calc(50% + 1px),transparent calc(50% + 1px))}
+.sws button.nc{background:var(--well);font:600 11px var(--f-num,inherit);color:var(--ink)}
+.szs{display:flex;flex-wrap:wrap;gap:8px}
+.szs button{min-width:64px;padding:8px 14px;border:1px solid var(--line);background:var(--tile);color:var(--ink);border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.szs button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:600}
+.szs button.off{color:var(--muted);text-decoration:line-through}
 </style>
 <meta name="robots" content="noindex, nofollow">
 <script>window.SHOP_MODE = "wholesale";</script>
@@ -1787,7 +1805,7 @@ const I18N = {
     cur: 'ج.م', off: p => `خصم ${p}%`, onRequest: 'السعر عند الطلب',
     pcs: n => n === 1 ? 'قطعة واحدة' : n === 2 ? 'قطعتان' : n <= 10 ? `${n} قطع` : `${n} قطعة`,
     wsBoth: (s, i) => `متوفر: ${s} · قيد الشحن: ${i}`, wsIn: p => `متوفر الآن · ${p}`, wsWay: p => `قيد الشحن · ${p}`,
-    last1: 'القطعة الأخيرة', last2: 'آخر قطعتين', inN: n => `متوفر · ${n} قطع`, way: 'قيد الشحن', pre: 'طلب مسبق', offStock: 'غير متوفر حالياً',
+    last1: 'القطعة الأخيرة', last2: 'آخر قطعتين', inN: n => `متوفر · ${n} قطع`, way: 'قيد الشحن', pre: 'طلب مسبق', offStock: 'غير متوفر حالياً', shadeL: 'الدرجة', sizeL: 'الحجم', shadesN: n => n === 2 ? 'درجتان' : n <= 10 ? `${n} درجات` : `${n} درجة`,
     onlyN: n => `الكمية المتاحة ${n} فقط`, noMore: 'لا تتوفر كمية أكبر حالياً', avail: 'متوفر', unavailable: 'هذا المنتج غير متوفر حالياً',
     fAll: 'الكل', fNow: 'متوفر الآن', fPre: 'طلب مسبق', fSale: 'العروض', allCats: 'جميع الأقسام', sortAria: 'ترتيب المنتجات',
     sGroup: 'حسب القسم والعلامة', sAvail: 'المتوفر أولاً', sLow: 'السعر: من الأقل', sHigh: 'السعر: من الأعلى', sBrand: 'العلامة التجارية',
@@ -1887,7 +1905,7 @@ const I18N = {
     cur: 'EGP', off: p => `${p}% off`, onRequest: 'Price on request',
     pcs: n => n === 1 ? '1 piece' : `${n} pieces`,
     wsBoth: (s, i) => `In stock: ${s} · On the way: ${i}`, wsIn: p => `In stock now · ${p}`, wsWay: p => `On the way · ${p}`,
-    last1: 'Last piece', last2: 'Last 2 pieces', inN: n => `In stock · ${n} pcs`, way: 'On the way', pre: 'Pre-order', offStock: 'Currently unavailable',
+    last1: 'Last piece', last2: 'Last 2 pieces', inN: n => `In stock · ${n} pcs`, way: 'On the way', pre: 'Pre-order', offStock: 'Currently unavailable', shadeL: 'Shade', sizeL: 'Size', shadesN: n => `${n} shades`,
     onlyN: n => `Only ${n} available`, noMore: 'No more available right now', avail: 'Available', unavailable: 'This product is currently unavailable',
     fAll: 'All', fNow: 'In stock', fPre: 'Pre-order', fSale: 'Offers', allCats: 'All categories', sortAria: 'Sort products',
     sGroup: 'By category & brand', sAvail: 'In stock first', sLow: 'Price: low to high', sHigh: 'Price: high to low', sBrand: 'Brand',
@@ -1993,6 +2011,29 @@ function sizeIn(size, lang) {
   return lang === 'en' ? v : v.replace(/\s*[xX×]\s*/g, ' × ').replace(/(\d),(\d)/g, '$1.$2');
 }
 const pSize = p => sizeIn(p.size, EN() ? 'en' : 'ar');
+/* ---- shades & sizes: products of one line (same brand + p.line) ---- */
+const lineKey = p => p && p.line ? bk(p.brand) + '|' + String(p.line).toLowerCase().replace(/colour/g, 'color').replace(/[^a-z0-9\u0600-\u06ff]/g, '') : '';
+const sizeKey = p => String(p.size || '').toLowerCase().replace(/\s+/g, '');
+let FAMS = new Map();
+function buildFams(){ FAMS = new Map(); (D.products || []).forEach(p => { const k = lineKey(p); if (!k || p.isSet) return; if (!FAMS.has(k)) FAMS.set(k, []); FAMS.get(k).push(p); }); }
+const shadeNum = sh => { const m = String(sh || '').match(/\d+/); return m ? +m[0] : 1e9; };
+/* the other shades of this product in the same size (with this one), in shade order */
+function shadeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f || !p.shade) return [];
+  return f.filter(x => x.shade && sizeKey(x) === sizeKey(p)).sort((a, b) => shadeNum(a.shade) - shadeNum(b.shade) || String(a.shade).localeCompare(String(b.shade))); }
+/* the sizes of this product: for each other size, the same shade if there is one, else its first shade you can order */
+function sizeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f) return [];
+  const by = new Map(); f.forEach(x => { const k = sizeKey(x); if (!k) return; if (!by.has(k)) by.set(k, []); by.get(k).push(x); });
+  if (by.size < 2 || !sizeKey(p)) return [];
+  const ml = s => { const m = String(s || '').match(/[\d.,]+/); return m ? parseFloat(m[0].replace(',', '.')) : 0; };
+  return [...by.values()].map(g => g.includes(p) ? p : (g.find(x => x.shade && x.shade === p.shade) || g.find(x => avail(x).can) || g[0])).sort((a, b) => ml(a.size) - ml(b.size)); }
+/* lists show one card per line and size: its shades are the dots on that card */
+function oneCard(list){
+  const seen = new Set();
+  return list.filter(p => { if (!p.shade || !lineKey(p)) return true; const k = lineKey(p) + '#' + sizeKey(p); if (seen.has(k)) return false; seen.add(k); return true; });
+}
+const shadeLabel = p => p.shade ? String(p.shade) : '';
+/* the name with its shade, for the basket and the order message */
+const pFull = p => pName(p) + (p.shade ? ' – ' + p.shade : '');
 
 /* product text in the chosen language (English is filled in the app; Arabic shows when there is no English yet) */
 const ptx = (p, k) => (EN() && p.en && p.en[k] && (Array.isArray(p.en[k]) ? p.en[k].length : String(p.en[k]).trim())) ? p.en[k] : p[k];
@@ -2199,7 +2240,7 @@ function renderSections(){
   $('offers').innerHTML = sale.length ? `<div class="wrap"><div class="obox"><div class="otx"><span class="okick">${T('offersH')}</span><h2>${T('offersP', sale.length, maxPct)}</h2><button type="button" class="cta-main" data-a="av" data-k="sale" data-go="1">${T('offersBtn')}</button></div>
     <div class="oimgs">${sale.filter(p => p.image).slice(0, 3).map(p => `<span><img src="${esc(imgSrc(p.image))}" alt="" loading="lazy"><i>${T('off', pct(p))}</i></span>`).join('')}</div></div></div>` : '';
   // new arrivals: the last products added in the app
-  const fresh = ps.filter(p => !p.isSet && p.image && avail(p).can).slice(-10).reverse();
+  const fresh = oneCard(ps.filter(p => !p.isSet && p.image && avail(p).can).slice().reverse()).slice(0, 10);
   renderSets(); renderStory();
   $('newSec').hidden = fresh.length < 4; $('ntrack').innerHTML = fresh.map(slide).join('');
   // brand video (only when a video link is set in the app; the poster shows until it is played)
@@ -2425,7 +2466,7 @@ function start(d){
   const todayIso = new Date().toISOString().slice(0, 10);
   for (const p of d.products || []) if (p.was && p.saleUntil && p.saleUntil < todayIso) { p.price = p.was; delete p.was; }
   if (!WS) addSets(d);
-  D = d; applyLang(); renderBanners(); brandStrip(); showStrip(); renderSections(); setTimeout(initChat, 400);
+  D = d; buildFams(); applyLang(); renderBanners(); brandStrip(); showStrip(); renderSections(); setTimeout(initChat, 400);
   document.documentElement.classList.remove('ld');
   if (WS) { document.body.style.overflow = ''; (document.querySelector('.hero .hcopy') || $('tag')).insertAdjacentHTML(document.querySelector('.hero .hcopy') ? 'afterbegin' : 'beforebegin', `<span class="wsbadge" data-t="wsBadge">${T('wsBadge')}</span>`); }
   fillStatic();
@@ -2557,11 +2598,12 @@ function renderFilters(){
     + sortHtml(U.sort, 'sort');
 }
 /* one filter + sort for every product list. f = { q, cat, brand, av, sort } (empty = no limit) */
-function filterList(src, f){
+function filterList(src, f){ return oneCard(filterList0(src, f)); }
+function filterList0(src, f){
   /* search ignores hamza and ة/ه, ى/ي, so «المانيا» finds «المانيا» */
   const fold = t => String(t || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[\u064B-\u0652\u0640]/g, '');
   const q = fold(String(f.q || '').trim());
-  let list = src.filter(p => (!f.cat || p.category === f.cat) && (!f.brand || bk(p.brand) === bk(f.brand)) && (!q || fold([p.name, p.nameAr, p.nameEn, ...(p.terms || []), p.brand, p.category, catName(p.category), (D.catEn || {})[p.category] || '', CAT_EN[p.category] || '', p.description, p.en && p.en.description].join(' ')).includes(q)));
+  let list = src.filter(p => (!f.cat || p.category === f.cat) && (!f.brand || bk(p.brand) === bk(f.brand)) && (!q || fold([p.name, p.nameAr, p.nameEn, ...(p.terms || []), p.brand, p.shade, p.line, p.category, catName(p.category), (D.catEn || {})[p.category] || '', CAT_EN[p.category] || '', p.description, p.en && p.en.description].join(' ')).includes(q)));
   if (f.av === 'now') list = list.filter(p => p.stock > 0);
   if (f.av === 'pre') list = list.filter(p => p.stock <= 0 && (p.preorder || p.incoming > 0));
   if (f.av === 'sale') list = list.filter(p => p.was);
@@ -2630,6 +2672,8 @@ function card(p){
       <div class="ph" data-a="view" data-id="${p.id}">${discTag(p)}${pic(p)}${control(p)}${favHtml(p)}</div>
       ${brandLink(p)}
       <h3 class="nm" dir="auto"><a href="#p-${encodeURIComponent(p.id)}" data-a="view" data-id="${p.id}">${esc(pName(p))}</a></h3>
+      ${(() => { const sh = shadeSibs(p); if (sh.length < 2) return p.shade ? `<div class="shd" dir="ltr"><i style="background:${esc(p.hex || '#ddd')}"></i><span>${esc(p.shade)}</span></div>` : '';
+        return `<div class="shd" aria-label="${esc(T('shadesN', sh.length))}">${sh.slice(0, 5).map(x => `<i style="background:${esc(x.hex || '#ddd')}"></i>`).join('')}<span>${esc(T('shadesN', sh.length))}</span></div>`; })()}
       ${benefit(p)}
       ${p.size ? `<div class="sz" dir="auto">${esc(pSize(p))}</div>` : ''}
       <div class="meta">${p.price ? `<span>${priceHtml(p)}</span>` : `<span class="small">${T('onRequest')}</span>`}${avHtml(a)}</div>
@@ -2656,7 +2700,7 @@ const mainChips = () => [U.cat && { k: 'cat', l: catName(U.cat) }, U.av !== 'all
 function renderGrid(){
   if (!D.products.length) { $('grid').innerHTML = specialHtml(''); return; }
   const list = visible(), ch = mainChips();
-  const head = chipRow(ch, 'unf', 'unfAll', T('showAll')) + `<div class="count" id="cnt" tabindex="-1">${ch.length ? T('countOf', list.length, D.products.length) : T('count', list.length)}</div>`;
+  const head = chipRow(ch, 'unf', 'unfAll', T('showAll')) + `<div class="count" id="cnt" tabindex="-1">${ch.length ? T('countOf', list.length, oneCard(D.products).length) : T('count', list.length)}</div>`;
   if (!list.length) { $('grid').innerHTML = head + specialHtml(U.q.trim()); return; }
   $('grid').innerHTML = head + `<div class="grid">${gridHtml(list, U)}</div>` + specialHtml('');
 }
@@ -2704,7 +2748,7 @@ function cartHtml(){
   return `<div class="grab"></div><div class="sh-top"><h2>${T('order')}</h2><button type="button" class="tbtn" data-a="emptyCart">${T('emptyCart')}</button>${X}</div>
     ${ids.map(id => { const p = byId(id), q = cart[id], s = split(p, q);
       const st = s.later === 0 ? T('lnIn') : s.now === 0 ? (WS && p.incoming > 0 ? T('way') : T('pre')) : WS ? T('lnMix', s.now, s.later) : T('lnPart');
-      return `<div class="line"><div class="th">${pic(p)}</div><div class="t">${p.brand ? `<i class="lb" dir="ltr">${esc(p.brand)}</i>` : ''}<b dir="auto">${esc(pName(p))}</b><span>${st}${p.price ? ' · ' + money(p.price * q) + ' ' + cur() : ''}</span></div>
+      return `<div class="line"><div class="th">${pic(p)}</div><div class="t">${p.brand ? `<i class="lb" dir="ltr">${esc(p.brand)}</i>` : ''}<b dir="auto">${esc(pFull(p))}</b><span>${st}${p.price ? ' · ' + money(p.price * q) + ' ' + cur() : ''}</span></div>
         <div class="qty"><button data-a="inc" data-id="${id}" aria-label="${T('incA')}">+</button><b>${q}</b><button data-a="dec" data-id="${id}" aria-label="${T('decA')}">−</button></div></div>`; }).join('')}
     ${(() => { const sv = ids.reduce((a, id) => { const p = byId(id); return a + (p && p.was && p.price ? (p.was - p.price) * cart[id] : 0); }, 0);
       return sv > 0 ? `<div class="sumrows"><div class="r"><span>${T('subtotalN', t.count)}</span><span>${money(t.sum + sv)} ${cur()}</span></div><div class="r save"><span>${T('savingsRow')}</span><span dir="ltr">− ${money(sv)} ${cur()}</span></div></div>` : ''; })()}
@@ -2747,10 +2791,21 @@ function unitPrice(p){
   return `${money(p.price / v * 100)} ${cur()} / 100 ${isMl ? T('ml') : T('gr')}`;
 }
 function related(p){
-  const others = D.products.filter(x => x.id !== p.id && avail(x).can);
+  const others = oneCard(D.products.filter(x => x.id !== p.id && avail(x).can && !(lineKey(x) && lineKey(x) === lineKey(p) && sizeKey(x) === sizeKey(p))));
   const same = others.filter(x => x.brand && x.brand === p.brand);
   const cat = others.filter(x => !same.includes(x) && x.category && x.category === p.category);
   return { list: [...same, ...cat].slice(0, 8), title: same.length ? T('moreFrom', p.brand) : T('mayLike') };
+}
+/* the product page: a swatch for every shade (tap = that shade's photo, price and stock) and a button for every size */
+function variantsHtml(p){
+  const sh = shadeSibs(p), sz = sizeSibs(p);
+  let h = '';
+  if (sh.length > 1 || p.shade) h += `<div class="vsel"><div class="vh">${T('shadeL')}: <b dir="ltr">${esc(shadeLabel(p))}</b>${sh.length > 1 ? ` · ${esc(T('shadesN', sh.length))}` : ''}</div>
+    ${sh.length > 1 ? `<div class="sws" role="group" aria-label="${esc(T('shadeL'))}">${sh.map(x => { const ok = avail(x).can;
+      return `<button type="button" class="${ok ? '' : 'off'}${x.hex ? '' : ' nc'}" style="${x.hex ? `--c:${esc(x.hex)}` : ''}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" aria-label="${esc(x.shade + (ok ? '' : ' – ' + T('offStock')))}" title="${esc(x.shade)}">${x.hex ? '' : esc(String(x.shade).split(' ')[0])}</button>`; }).join('')}</div>` : ''}</div>`;
+  if (sz.length > 1) h += `<div class="vsel"><div class="vh">${T('sizeL')}: <b dir="auto">${esc(pSize(p))}</b></div><div class="szs" role="group" aria-label="${esc(T('sizeL'))}">${sz.map(x =>
+      `<button type="button" class="${avail(x).can ? '' : 'off'}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" dir="auto">${esc(pSize(x))}</button>`).join('')}</div></div>`;
+  return h;
 }
 function pageHtml(){
   const p = byId(U.page), a = avail(p), q = cart[p.id] || 0, t = totals();
@@ -2788,6 +2843,7 @@ function pageHtml(){
         ${p.category || bk(p.brand) ? `<nav class="crumbs" aria-label="${esc(T('crumbA'))}">${p.category ? `<a href="#c-${encodeURIComponent(p.category)}" data-a="catPage" data-k="${esc(p.category)}" dir="auto">${esc(catName(p.category))}</a>` : ''}${p.category && bk(p.brand) ? '<span aria-hidden="true">·</span>' : ''}${bk(p.brand) ? `<a href="#b-${encodeURIComponent(String(p.brand).trim())}" data-a="brandPage" data-k="${esc(String(p.brand).trim())}" dir="ltr">${brandMark(String(p.brand).trim())}</a>` : ''}</nav>` : ''}
         <h1 dir="auto">${esc(pName(p))}</h1>
         ${p.size || pOrig(p) ? `<div class="size" dir="auto">${p.size ? esc(pSize(p)) : ''}${pOrig(p) ? `<span class="orig"><bdi>${esc(pOrig(p))}</bdi></span>` : ''}</div>` : ''}
+        ${variantsHtml(p)}
         <div class="pricebox">${p.price ? `${priceHtml(p)}${up ? `<span class="unit">(${up})</span>` : ''}` : `<span class="small">${T('priceLater')}</span>`}</div>
         ${p.was ? `<span class="saleinfo">${T('saleUntil', pct(p), p.saleUntil ? p.saleUntil.split('-').reverse().join('/') : '')}</span>` : ''}
         ${WS && (p.storeEUR || p.weightG) ? `<div class="wsinfo">${p.storeEUR ? `${T('storeEUR')} <b class="num">€${String(p.storeEUR).replace('.', ',')}</b>` : ''}${p.storeEUR && p.weightG ? ' · ' : ''}${p.weightG ? `${T('weight')} <b class="num">${money(p.weightG)} ${T('g')}</b>` : ''}</div>` : ''}
@@ -2921,7 +2977,7 @@ function listGrid(){
   const src = listSrc(L), f = lf(L), list = filterList(src, f);
   const ch = [L.t === 'c' && L.brand && { k: 'sub', l: L.brand }, L.t === 'b' && L.cat && { k: 'sub', l: catName(L.cat) }, L.av !== 'all' && { k: 'av', l: avName(L.av) }, L.q.trim() && { k: 'q', l: T('qChip', L.q.trim()) }].filter(Boolean);
   $('lpg').innerHTML = chipRow(ch, 'lunf', 'lunfAll', T('clearF'))
-    + (ch.length ? `<div class="count" id="lcnt" tabindex="-1">${T('countOf', list.length, src.length)}</div>` : '')
+    + (ch.length ? `<div class="count" id="lcnt" tabindex="-1">${T('countOf', list.length, oneCard(src).length)}</div>` : '')
     + (list.length ? `<div class="grid">${gridHtml(list, f)}</div>` : `<div class="empty"><b>${T('lEmptyB')}</b>${T('lEmptyS')}<br><button type="button" class="fall" data-a="lunfAll">${T('clearF')}</button></div>`);
 }
 function listBag(){ const b = $('lpBag'), n = totals().count; if (b) b.innerHTML = PI.bag + (n ? `<span class="n">${n}</span>` : ''); }
@@ -2958,7 +3014,7 @@ function orderMessage(){
   const now = [], later = [];
   // a set is written as its name, then each of its products on its own line with its code
   const line = (p, n) => p.isSet ? [`▫️ ${n} × ${p.name} [set:${p.id.slice(4)}]`, ...p.setItems.map(x => { const i = byId(x.id); return i ? `   ↳ ${n * x.q} × ${i.name}${i.size ? ' ' + i.size : ''} [${i.code}]` : ''; }).filter(Boolean)]
-    : [`▫️ ${n} × ${p.name}${p.size ? ' ' + p.size : ''} [${p.code}]`];
+    : [`▫️ ${n} × ${p.name}${p.shade && !String(p.name).toLowerCase().includes(String(p.shade).toLowerCase().split(' ')[0]) ? ' – ' + p.shade : ''}${p.size ? ' ' + p.size : ''} [${p.code}]`];
   for (const [id, q] of Object.entries(cart)) { const p = byId(id); if (!p) continue; const s = split(p, q);
     if (s.now) now.push(...line(p, s.now));
     if (s.later) later.push(...line(p, s.later)); }
@@ -3194,6 +3250,10 @@ const A = {
     w.classList.add('out'); document.documentElement.classList.remove('wl'); setTimeout(() => { w.hidden = true; w.classList.remove('out'); }, 460); scrollTo(0, 0); const t = document.querySelector('.wm'); t && t.focus({ preventScroll: true }); },
   lang: (d, el, e) => { if (e) e.preventDefault(); setLang(EN() ? 'ar' : 'en'); },
   dec: d => setQty(d.id, (cart[d.id] || 0) - 1),
+  swap: d => { if (!byId(d.id) || d.id === U.page) return; U.v3 = null;   // another shade/size: the same page, no extra Back step
+    const keep = $('pdp') ? $('pdp').scrollTop : 0;
+    try { history.replaceState(history.state, '', location.pathname + location.search + '#p-' + encodeURIComponent(d.id)); } catch (e) { location.replace('#p-' + encodeURIComponent(d.id)); return; }
+    route(); if ($('pdp')) $('pdp').scrollTop = keep; const b = document.querySelector(`.vsel [data-id="${CSS.escape(d.id)}"]`); b && b.focus({ preventScroll: true }); },
   view: (d, el, e) => { if (e && el && el.tagName === 'A') e.preventDefault(); saveList(); U.fromGrid = true; location.hash = 'p-' + encodeURIComponent(d.id); },
   back: () => { if (U.fromGrid) { U.fromGrid = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); route(); } },
   // header: jump to a homepage section (below the sticky header), the search box, the top
