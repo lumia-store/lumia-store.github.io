@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-05.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-05.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -1588,9 +1588,10 @@ a.wl-by[href]:hover .mnv{color:var(--lm-rose,#924f43)}
 a.fby[href]:hover .mnv{color:#fff}
 
 /* shades & sizes: colour dots on cards, swatches and size buttons on the product page */
-.p .shd{display:flex;align-items:center;gap:4px;margin-top:-2px;font-size:12px;color:var(--muted)}
-.p .shd i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14);flex:none}
-.p .shd span{margin-inline-start:4px;font-variant-numeric:tabular-nums}
+.p .swd{display:flex;align-items:center;gap:4px;min-height:18px;margin:2px 0 4px;font-size:12.5px;line-height:1.45;color:var(--muted);overflow:hidden;white-space:nowrap}
+.p .swd i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.14);flex:none}
+.p .swd span{margin-inline-start:4px;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis}
+.p .meta{margin-top:auto}   /* prices line up along a row of cards */
 .vsel{margin:12px 0 4px}
 .vsel .vh{font-size:13px;color:var(--muted);margin-bottom:8px}
 .vsel .vh b{color:var(--ink);font-weight:600}
@@ -2670,9 +2671,10 @@ function card(p){
       <div class="ph" data-a="view" data-id="${p.id}">${discTag(p)}${pic(p)}${control(p)}${favHtml(p)}</div>
       ${brandLink(p)}
       <h3 class="nm" dir="auto"><a href="#p-${encodeURIComponent(p.id)}" data-a="view" data-id="${p.id}">${esc(pName(p))}</a></h3>
-      ${(() => { const sh = shadeSibs(p); if (sh.length < 2) return p.shade ? `<div class="shd" dir="ltr"><i style="background:${esc(p.hex || '#ddd')}"></i><span>${esc(p.shade)}</span></div>` : '';
-        return `<div class="shd" aria-label="${esc(T('shadesN', sh.length))}">${sh.slice(0, 5).map(x => `<i style="background:${esc(x.hex || '#ddd')}"></i>`).join('')}<span>${esc(T('shadesN', sh.length))}</span></div>`; })()}
-      ${benefit(p)}
+      ${(() => { const sh = shadeSibs(p);   // shades take the place of the one-line benefit, so every card has the same rows
+        if (sh.length > 1) return `<div class="swd" aria-label="${esc(T('shadesN', sh.length))}">${sh.slice(0, 5).map(x => `<i style="background:${esc(x.hex || '#ddd')}"></i>`).join('')}<span>${esc(T('shadesN', sh.length))}</span></div>`;
+        if (p.shade) return `<div class="swd" dir="ltr"><i style="background:${esc(p.hex || '#ddd')}"></i><span>${esc(p.shade)}</span></div>`;
+        return benefit(p); })()}
       ${p.size ? `<div class="sz" dir="auto">${esc(pSize(p))}</div>` : ''}
       <div class="meta">${p.price ? `<span>${priceHtml(p)}</span>` : `<span class="small">${T('onRequest')}</span>`}${avHtml(a)}</div>
     </article>`;
