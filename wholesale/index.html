@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-07.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-08.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -2032,7 +2032,9 @@ function sizeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f) return [];
   const by = new Map(); f.forEach(x => { const k = sizeKey(x); if (!k) return; if (!by.has(k)) by.set(k, []); by.get(k).push(x); });
   if (by.size < 2 || !sizeKey(p)) return [];
   const ml = s => { const m = String(s || '').match(/[\d.,]+/); return m ? parseFloat(m[0].replace(',', '.')) : 0; };
-  return [...by.values()].map(g => g.includes(p) ? p : (g.find(x => x.shade && x.shade === p.shade) || g.find(x => avail(x).can) || g[0])).sort((a, b) => ml(a.size) - ml(b.size)); }
+  const same = x => String(x.variant || '').toLowerCase() === String(p.variant || '').toLowerCase();
+  const out = [...by.values()].map(g => g.includes(p) ? p : (g.find(x => x.shade && x.shade === p.shade && same(x)) || (p.shade ? (g.find(x => avail(x).can) || g[0]) : g.find(same)))).filter(Boolean);
+  return out.length > 1 ? out.sort((a, b) => ml(a.size) - ml(b.size)) : []; }
 /* lists show one card per line and size: its shades are the dots on that card */
 function oneCard(list){
   const seen = new Set();
@@ -2818,12 +2820,11 @@ function variantsHtml(p){
       `<button type="button" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" class="${avail(x).can ? '' : 'off'}">${x.image ? `<img src="${esc(imgSrc(x.image))}" alt="" loading="lazy">` : ''}<span dir="auto">${esc(EN() ? x.variant : (x.variantAr || x.variant))}</span></button>`).join('')}</div></div>`;
   return h;
 }
-/* other products of the same kind from the same brand (Balea deodorant sprays: Sweet Sunshine, Soft Flower…), one per variant, same size first */
+/* the other scents / flavours of THIS product (same brand, same product line = same product and packaging), never other products of the same kind */
 function rangeSibs(p){
-  if (!p.range || !p.variant || p.shade) return [];
-  const k = bk(p.brand) + '|' + String(p.range).toLowerCase().replace(/[^a-z0-9]/g, ''), seen = new Set([String(p.variant).toLowerCase()]);
-  return (D.products || []).filter(x => x.id !== p.id && x.range && x.variant && !x.isSet && bk(x.brand) + '|' + String(x.range).toLowerCase().replace(/[^a-z0-9]/g, '') === k)
-    .sort((a, b) => (sizeKey(b) === sizeKey(p)) - (sizeKey(a) === sizeKey(p)) || (avail(b).can - avail(a).can))
+  const f = FAMS.get(lineKey(p)); if (!f || !p.variant || p.shade) return [];
+  const seen = new Set([String(p.variant).toLowerCase()]);
+  return f.filter(x => x.id !== p.id && x.variant && !x.shade).sort((a, b) => (sizeKey(b) === sizeKey(p)) - (sizeKey(a) === sizeKey(p)) || (avail(b).can - avail(a).can))
     .filter(x => { const v = String(x.variant).toLowerCase(); if (seen.has(v)) return false; seen.add(v); return true; }).slice(0, 12);
 }
 function pageHtml(){
