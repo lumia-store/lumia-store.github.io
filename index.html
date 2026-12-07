@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-05.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-07.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -1601,6 +1601,12 @@ a.fby[href]:hover .mnv{color:#fff}
 .sws button.off::after{content:"";position:absolute;inset:4px;background:linear-gradient(to top right,transparent calc(50% - 1px),rgba(255,255,255,.95) calc(50% - 1px),rgba(255,255,255,.95) calc(50% + 1px),transparent calc(50% + 1px))}
 .sws button.nc{background:var(--well);font:600 11px var(--f-num,inherit);color:var(--ink)}
 .szs{display:flex;flex-wrap:wrap;gap:8px}
+.rgs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.rgs button{flex:none;width:84px;padding:6px;border:1px solid var(--line);background:var(--tile);color:var(--ink);border-radius:12px;font:inherit;font-size:12px;line-height:1.3;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
+.rgs button img{width:56px;height:56px;object-fit:contain}
+.rgs button span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rgs button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:600}
+.rgs button.off{opacity:.6}
 .szs button{min-width:64px;padding:8px 14px;border:1px solid var(--line);background:var(--tile);color:var(--ink);border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
 .szs button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:600}
 .szs button.off{color:var(--muted);text-decoration:line-through}
@@ -1804,7 +1810,7 @@ const I18N = {
     cur: 'ج.م', off: p => `خصم ${p}%`, onRequest: 'السعر عند الطلب',
     pcs: n => n === 1 ? 'قطعة واحدة' : n === 2 ? 'قطعتان' : n <= 10 ? `${n} قطع` : `${n} قطعة`,
     wsBoth: (s, i) => `متوفر: ${s} · قيد الشحن: ${i}`, wsIn: p => `متوفر الآن · ${p}`, wsWay: p => `قيد الشحن · ${p}`,
-    last1: 'القطعة الأخيرة', last2: 'آخر قطعتين', inN: n => `متوفر · ${n} قطع`, way: 'قيد الشحن', pre: 'طلب مسبق', offStock: 'غير متوفر حالياً', shadeL: 'الدرجة', sizeL: 'الحجم', shadesN: n => n === 2 ? 'درجتان' : n <= 10 ? `${n} درجات` : `${n} درجة`,
+    last1: 'القطعة الأخيرة', last2: 'آخر قطعتين', inN: n => `متوفر · ${n} قطع`, way: 'قيد الشحن', pre: 'طلب مسبق', offStock: 'غير متوفر حالياً', shadeL: 'الدرجة', sizeL: 'الحجم', rangeL: 'الرائحة / النوع', shadesN: n => n === 2 ? 'درجتان' : n <= 10 ? `${n} درجات` : `${n} درجة`,
     onlyN: n => `الكمية المتاحة ${n} فقط`, noMore: 'لا تتوفر كمية أكبر حالياً', avail: 'متوفر', unavailable: 'هذا المنتج غير متوفر حالياً',
     fAll: 'الكل', fNow: 'متوفر الآن', fPre: 'طلب مسبق', fSale: 'العروض', allCats: 'جميع الأقسام', sortAria: 'ترتيب المنتجات',
     sGroup: 'حسب القسم والعلامة', sAvail: 'المتوفر أولاً', sLow: 'السعر: من الأقل', sHigh: 'السعر: من الأعلى', sBrand: 'العلامة التجارية',
@@ -1904,7 +1910,7 @@ const I18N = {
     cur: 'EGP', off: p => `${p}% off`, onRequest: 'Price on request',
     pcs: n => n === 1 ? '1 piece' : `${n} pieces`,
     wsBoth: (s, i) => `In stock: ${s} · On the way: ${i}`, wsIn: p => `In stock now · ${p}`, wsWay: p => `On the way · ${p}`,
-    last1: 'Last piece', last2: 'Last 2 pieces', inN: n => `In stock · ${n} pcs`, way: 'On the way', pre: 'Pre-order', offStock: 'Currently unavailable', shadeL: 'Shade', sizeL: 'Size', shadesN: n => `${n} shades`,
+    last1: 'Last piece', last2: 'Last 2 pieces', inN: n => `In stock · ${n} pcs`, way: 'On the way', pre: 'Pre-order', offStock: 'Currently unavailable', shadeL: 'Shade', sizeL: 'Size', rangeL: 'Scent / type', shadesN: n => `${n} shades`,
     onlyN: n => `Only ${n} available`, noMore: 'No more available right now', avail: 'Available', unavailable: 'This product is currently unavailable',
     fAll: 'All', fNow: 'In stock', fPre: 'Pre-order', fSale: 'Offers', allCats: 'All categories', sortAria: 'Sort products',
     sGroup: 'By category & brand', sAvail: 'In stock first', sLow: 'Price: low to high', sHigh: 'Price: high to low', sBrand: 'Brand',
@@ -2805,7 +2811,18 @@ function variantsHtml(p){
       return `<button type="button" class="${ok ? '' : 'off'}${x.hex ? '' : ' nc'}" style="${x.hex ? `--c:${esc(x.hex)}` : ''}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" aria-label="${esc(x.shade + (ok ? '' : ' – ' + T('offStock')))}" title="${esc(x.shade)}">${x.hex ? '' : esc(String(x.shade).split(' ')[0])}</button>`; }).join('')}</div>` : ''}</div>`;
   if (sz.length > 1) h += `<div class="vsel"><div class="vh">${T('sizeL')}: <b dir="auto">${esc(pSize(p))}</b></div><div class="szs" role="group" aria-label="${esc(T('sizeL'))}">${sz.map(x =>
       `<button type="button" class="${avail(x).can ? '' : 'off'}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" dir="auto">${esc(pSize(x))}</button>`).join('')}</div></div>`;
+  const rg = rangeSibs(p);   // the same kind of product in other scents / types
+  if (rg.length) h += `<div class="vsel"><div class="vh">${T('rangeL')}${p.variant ? `: <b dir="auto">${esc(EN() ? p.variant : (p.variantAr || p.variant))}</b>` : ''}</div><div class="rgs" role="group" aria-label="${esc(T('rangeL'))}">${[p].concat(rg).map(x =>
+      `<button type="button" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" class="${avail(x).can ? '' : 'off'}">${x.image ? `<img src="${esc(imgSrc(x.image))}" alt="" loading="lazy">` : ''}<span dir="auto">${esc(EN() ? x.variant : (x.variantAr || x.variant))}</span></button>`).join('')}</div></div>`;
   return h;
+}
+/* other products of the same kind from the same brand (Balea deodorant sprays: Sweet Sunshine, Soft Flower…), one per variant, same size first */
+function rangeSibs(p){
+  if (!p.range || !p.variant || p.shade) return [];
+  const k = bk(p.brand) + '|' + String(p.range).toLowerCase().replace(/[^a-z0-9]/g, ''), seen = new Set([String(p.variant).toLowerCase()]);
+  return (D.products || []).filter(x => x.id !== p.id && x.range && x.variant && !x.isSet && bk(x.brand) + '|' + String(x.range).toLowerCase().replace(/[^a-z0-9]/g, '') === k)
+    .sort((a, b) => (sizeKey(b) === sizeKey(p)) - (sizeKey(a) === sizeKey(p)) || (avail(b).can - avail(a).can))
+    .filter(x => { const v = String(x.variant).toLowerCase(); if (seen.has(v)) return false; seen.add(v); return true; }).slice(0, 12);
 }
 function pageHtml(){
   const p = byId(U.page), a = avail(p), q = cart[p.id] || 0, t = totals();
