@@ -504,13 +504,7 @@
     "video": "",
     "cover": ""
    },
-   "files": [
-    "2026-11-15-guide-1.jpg",
-    "2026-11-15-guide-2.jpg",
-    "2026-11-15-guide-3.jpg",
-    "2026-11-15-guide-4.jpg",
-    "2026-11-15-guide-5.jpg"
-   ],
+   "files": [],
    "preview": {
     "fb": "ترطيب يومي بثلاث خطوات متكاملة ✨\nسيروم خفيف صباحاً ومساءً\nوترطيب إضافي يمنح البشرة مظهراً ممتلئاً\nوكريم ليلي غني يرافق البشرة طوال الليل 🤍\n\n• Balea · سيروم الهيالورونيك للبشرة · 30 ml\n• Balea · سيروم بلوم أند جلو · 30 ml\n• Eucerin · كريم ليلي هيالورون فيلر + إيلاستيسيتي لمكافحة الشيخوخة · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب:\n🌐 https://lumia-store.github.io/\n📲 https://wa.me/201061227556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n\n#ترطيب #عناية_بالبشرة #سيروم #روتين_العناية #نضارة_البشرة",
     "ig": "ترطيب يومي بثلاث خطوات متكاملة ✨\nسيروم خفيف صباحاً ومساءً\nوترطيب إضافي يمنح البشرة مظهراً ممتلئاً\nوكريم ليلي غني يرافق البشرة طوال الليل 🤍\n\n• Balea · سيروم الهيالورونيك للبشرة · 30 ml\n• Balea · سيروم بلوم أند جلو · 30 ml\n• Eucerin · كريم ليلي هيالورون فيلر + إيلاستيسيتي لمكافحة الشيخوخة · 50 ml\n\n🛍️ للطلب عبر الموقع أو واتساب:\n🌐 lumia-store.github.io (الرابط في البايو)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n\n#ترطيب #عناية_بالبشرة #سيروم #روتين_العناية #نضارة_البشرة #منتجات_ألمانية #skincare #LUMIACare #منتجات_ألمانية_أصلية",
@@ -522,7 +516,8 @@
    "createdAt": "2026-11-13T09:27:50.528Z",
    "cleanV": 6,
    "sharedAt": "2026-11-15T11:07:29.391Z",
-   "changedAt": "2026-11-15T11:07:29.871Z"
+   "changedAt": "2026-11-15T11:07:29.871Z",
+   "mediaRemoved": true
   },
   {
    "id": "2026-11-16-routine",
@@ -2145,11 +2140,12 @@
     "ig": "بصوا يا بنات، كل منتج عندنا أصلي ومتغلف بالتغليف الأصلي 🤍\nجايبينه من محلات زي dm وRossmann في المانيا 🇩🇪🌸\nواخترناه بعناية عشان تفضلي مطمنة لكل منتج بتستخدميه 💗\n\nGirls, every product we carry is original and comes in its original packaging 🤍\nBought from German shops like dm and Rossmann 🇩🇪🌸\nWe chose each one with care, so you can feel confident about every product you pick 💗\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#منتجات_المانية #منتجات_أصلية #جمال #germanbeauty #dmproducts #skincareegypt #LUMIACare #منتجات_المانية_أصلية",
     "igTail": "Girls, every product we carry is original and comes in its original packaging 🤍\nBought from German shops like dm and Rossmann 🇩🇪🌸\nWe chose each one with care, so you can feel confident about every product you pick 💗\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#منتجات_المانية #منتجات_أصلية #جمال #germanbeauty #dmproducts #skincareegypt #LUMIACare #منتجات_المانية_أصلية"
    },
-   "status": "waiting",
+   "status": "expired",
    "cleanV": 6,
    "ai": "Claude Haiku",
    "aiNote": "",
-   "createdAt": "2026-12-03T00:20:54.969Z"
+   "createdAt": "2026-12-03T00:20:54.969Z",
+   "note": "Not approved in time"
   },
   {
    "id": "2026-12-05-spotlight",
@@ -2485,12 +2481,87 @@
    "ai": "Claude Haiku",
    "aiNote": "",
    "createdAt": "2026-12-06T10:16:25.976Z"
+  },
+  {
+   "id": "2026-12-09-compare",
+   "date": "2026-12-09",
+   "postAt": "2026-12-09T18:30:00.000Z",
+   "type": "compare",
+   "title": "Which one suits you?",
+   "occasion": null,
+   "products": [
+    "rvyn8uibrt",
+    "4xjr3boqtl"
+   ],
+   "snapshot": {
+    "rvyn8uibrt": {
+     "price": 430,
+     "was": 0,
+     "avail": "pre"
+    },
+    "4xjr3boqtl": {
+     "price": 250,
+     "was": 0,
+     "avail": "pre"
+    }
+   },
+   "words": {
+    "chosen": [
+     "rvyn8uibrt",
+     "4xjr3boqtl"
+    ],
+    "title": "ماسك الفحم ولا لاصقات الحبوب؟",
+    "title_en": "Charcoal Mask or Pimple Patches?",
+    "sub": "كل واحد ليه دور مختلف في روتينك",
+    "sub_en": "Each one has a different job in your routine",
+    "labels": {
+     "rvyn8uibrt": "تنظيف المسام",
+     "4xjr3boqtl": "تهدئة الحبة"
+    },
+    "labels_en": {
+     "rvyn8uibrt": "Pore cleansing",
+     "4xjr3boqtl": "Calms the pimple"
+    },
+    "caption": "بصوا يا بنات، ليكم مقارنة سريعة 😍✨\nماسك الفحم المنشط بيساعد على تنظيف المسام، وبيتنزع بعد ما يجف 🖤\nلاصقات الحبوب بتتلزق فوق الحبة عشان تساعد على تهدئتها 🌸\nالماسك ليه دور للمسام، واللاصقة ليها دور للحبة الظاهرة 💗\nتختاري أنهي واحد لروتينك؟ 😍",
+    "caption_en": "Quick comparison, girls 😍✨\nThe Activated Charcoal Peel-Off Mask helps clean pores and peels off once it dries 🖤\nSpot Squad Patches stick on top of a pimple to help calm it 🌸\nOne works on your pores, the other on the spot you can see 💗\nWhich one fits your routine? 😍",
+    "hashtags": [
+     "#عناية_بالبشرة",
+     "#روتين_العناية",
+     "#نضارة_البشرة",
+     "#منتجات_المانية",
+     "#منتجات_أصلية",
+     "#skincare",
+     "#essence"
+    ],
+    "alt_en": "Two products side by side on a soft pastel background: a black activated charcoal peel-off mask tube and a pack of colorful Spot Squad pimple patches, with a few small flower accents."
+   },
+   "media": {
+    "images": [
+     "https://lumia-store.github.io/media/social/2026-12-09-compare-1.jpg"
+    ],
+    "story": "",
+    "video": "",
+    "cover": ""
+   },
+   "files": [
+    "2026-12-09-compare-1.jpg"
+   ],
+   "preview": {
+    "fb": "بصوا يا بنات، ليكم مقارنة سريعة 😍✨\nماسك الفحم المنشط بيساعد على تنظيف المسام، وبيتنزع بعد ما يجف 🖤\nلاصقات الحبوب بتتلزق فوق الحبة عشان تساعد على تهدئتها 🌸\nالماسك ليه دور للمسام، واللاصقة ليها دور للحبة الظاهرة 💗\nتختاري أنهي واحد لروتينك؟ 😍\n\nQuick comparison, girls 😍✨\nThe Activated Charcoal Peel-Off Mask helps clean pores and peels off once it dries 🖤\nSpot Squad Patches stick on top of a pimple to help calm it 🌸\nOne works on your pores, the other on the spot you can see 💗\nWhich one fits your routine? 😍\n\n• Balea · قناع الفحم المنشط للتقشير · Activated Charcoal Peel-Off Mask · 100 ml\n• essence · لاصقات الحبوب بتصاميم مرحة · Spot Squad Anti-Pimple Patches · 32 pieces\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 https://lumia-store.github.io/\n📲 https://wa.me/201061227556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #نضارة_البشرة #منتجات_المانية #منتجات_أصلية",
+    "ig": "بصوا يا بنات، ليكم مقارنة سريعة 😍✨\nماسك الفحم المنشط بيساعد على تنظيف المسام، وبيتنزع بعد ما يجف 🖤\nلاصقات الحبوب بتتلزق فوق الحبة عشان تساعد على تهدئتها 🌸\nالماسك ليه دور للمسام، واللاصقة ليها دور للحبة الظاهرة 💗\nتختاري أنهي واحد لروتينك؟ 😍\n\nQuick comparison, girls 😍✨\nThe Activated Charcoal Peel-Off Mask helps clean pores and peels off once it dries 🖤\nSpot Squad Patches stick on top of a pimple to help calm it 🌸\nOne works on your pores, the other on the spot you can see 💗\nWhich one fits your routine? 😍\n\n• Balea · قناع الفحم المنشط للتقشير · Activated Charcoal Peel-Off Mask · 100 ml\n• essence · لاصقات الحبوب بتصاميم مرحة · Spot Squad Anti-Pimple Patches · 32 pieces\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #نضارة_البشرة #منتجات_المانية #منتجات_أصلية #skincare #essence #LUMIACare #منتجات_المانية_أصلية",
+    "igTail": "Quick comparison, girls 😍✨\nThe Activated Charcoal Peel-Off Mask helps clean pores and peels off once it dries 🖤\nSpot Squad Patches stick on top of a pimple to help calm it 🌸\nOne works on your pores, the other on the spot you can see 💗\nWhich one fits your routine? 😍\n\n• Balea · قناع الفحم المنشط للتقشير · Activated Charcoal Peel-Off Mask · 100 ml\n• essence · لاصقات الحبوب بتصاميم مرحة · Spot Squad Anti-Pimple Patches · 32 pieces\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #نضارة_البشرة #منتجات_المانية #منتجات_أصلية #skincare #essence #LUMIACare #منتجات_المانية_أصلية"
+   },
+   "status": "waiting",
+   "cleanV": 6,
+   "ai": "Claude Haiku",
+   "aiNote": "",
+   "createdAt": "2026-12-07T11:27:45.906Z"
   }
  ],
  "robot": {
-  "lastPrepare": "2026-12-06T10:16:26.026Z",
+  "lastPrepare": "2026-12-07T11:27:45.997Z",
   "lastPrepareMade": 1,
-  "aiCostUsd": 0.0429,
+  "aiCostUsd": 0.045,
   "lastError": "",
   "lastPostCheck": "2026-12-06T23:36:49.104Z",
   "lastErrorAt": "2026-11-12T09:37:55.021Z",
