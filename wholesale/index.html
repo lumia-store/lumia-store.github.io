@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-08.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-08.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -2816,16 +2816,20 @@ function variantsHtml(p){
   if (sz.length > 1) h += `<div class="vsel"><div class="vh">${T('sizeL')}: <b dir="auto">${esc(pSize(p))}</b></div><div class="szs" role="group" aria-label="${esc(T('sizeL'))}">${sz.map(x =>
       `<button type="button" class="${avail(x).can ? '' : 'off'}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" dir="auto">${esc(pSize(x))}</button>`).join('')}</div></div>`;
   const rg = rangeSibs(p);   // the same kind of product in other scents / types
-  if (rg.length) h += `<div class="vsel"><div class="vh">${T('rangeL')}${p.variant ? `: <b dir="auto">${esc(EN() ? p.variant : (p.variantAr || p.variant))}</b>` : ''}</div><div class="rgs" role="group" aria-label="${esc(T('rangeL'))}">${[p].concat(rg).map(x =>
+  if (rg.length) h += `<div class="vsel"><div class="vh">${T('rangeL')}${p.variant ? `: <b dir="auto">${esc(EN() ? p.variant : (p.variantAr || p.variant))}</b>` : ''}</div><div class="rgs" role="group" aria-label="${esc(T('rangeL'))}">${rg.map(x =>
       `<button type="button" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" class="${avail(x).can ? '' : 'off'}">${x.image ? `<img src="${esc(imgSrc(x.image))}" alt="" loading="lazy">` : ''}<span dir="auto">${esc(EN() ? x.variant : (x.variantAr || x.variant))}</span></button>`).join('')}</div></div>`;
   return h;
 }
 /* the other scents / flavours of THIS product (same brand, same product line = same product and packaging), never other products of the same kind */
+/* all scents / types of THIS product, the current one included, in ONE fixed order (alphabetical), so the row never reshuffles when a customer taps another one */
 function rangeSibs(p){
   const f = FAMS.get(lineKey(p)); if (!f || !p.variant || p.shade) return [];
-  const seen = new Set([String(p.variant).toLowerCase()]);
-  return f.filter(x => x.id !== p.id && x.variant && !x.shade).sort((a, b) => (sizeKey(b) === sizeKey(p)) - (sizeKey(a) === sizeKey(p)) || (avail(b).can - avail(a).can))
-    .filter(x => { const v = String(x.variant).toLowerCase(); if (seen.has(v)) return false; seen.add(v); return true; }).slice(0, 12);
+  const by = new Map();
+  f.filter(x => x.variant && !x.shade).forEach(x => { const v = String(x.variant).toLowerCase(), cur = by.get(v);
+    const better = !cur || x.id === p.id || (cur.id !== p.id && sizeKey(x) === sizeKey(p) && sizeKey(cur) !== sizeKey(p));   // the shown one, else the same size as the shown one
+    if (better) by.set(v, x); });
+  const list = [...by.values()].sort((a, b) => String(a.variant).localeCompare(String(b.variant)));
+  return list.length > 1 ? list : [];
 }
 function pageHtml(){
   const p = byId(U.page), a = avail(p), q = cart[p.id] || 0, t = totals();
@@ -3271,9 +3275,11 @@ const A = {
   lang: (d, el, e) => { if (e) e.preventDefault(); setLang(EN() ? 'ar' : 'en'); },
   dec: d => setQty(d.id, (cart[d.id] || 0) - 1),
   swap: d => { if (!byId(d.id) || d.id === U.page) return; U.v3 = null;   // another shade/size: the same page, no extra Back step
-    const keep = $('pdp') ? $('pdp').scrollTop : 0;
+    const keep = $('pdp') ? $('pdp').scrollTop : 0, rows = [...document.querySelectorAll('.vsel .rgs, .vsel .sws, .vsel .szs')].map(r => r.scrollLeft);
     try { history.replaceState(history.state, '', location.pathname + location.search + '#p-' + encodeURIComponent(d.id)); } catch (e) { location.replace('#p-' + encodeURIComponent(d.id)); return; }
-    route(); if ($('pdp')) $('pdp').scrollTop = keep; const b = document.querySelector(`.vsel [data-id="${CSS.escape(d.id)}"]`); b && b.focus({ preventScroll: true }); },
+    route(); if ($('pdp')) $('pdp').scrollTop = keep;
+    document.querySelectorAll('.vsel .rgs, .vsel .sws, .vsel .szs').forEach((r, i) => { if (rows[i] != null) r.scrollLeft = rows[i]; });
+    const b = document.querySelector(`.vsel [data-id="${CSS.escape(d.id)}"]`); if (b) { b.focus({ preventScroll: true }); b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } },
   view: (d, el, e) => { if (e && el && el.tagName === 'A') e.preventDefault(); saveList(); U.fromGrid = true; location.hash = 'p-' + encodeURIComponent(d.id); },
   back: () => { if (U.fromGrid) { U.fromGrid = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); route(); } },
   // header: jump to a homepage section (below the sticky header), the search box, the top
