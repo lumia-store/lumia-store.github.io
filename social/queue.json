@@ -905,9 +905,7 @@
     "video": "",
     "cover": ""
    },
-   "files": [
-    "2026-11-20-trust-1.jpg"
-   ],
+   "files": [],
    "preview": {
     "fb": "منتجات أصلية ومغلّفة، اشتريناها من متاجر ألمانية مثل dm وRossmann.\nاخترناها بعناية، لتصلك كما خرجت من متاجرها. ✨\n\nOriginal, sealed products bought from German drugstores such as dm and Rossmann, and brought to Egypt with care.\nEach piece is chosen thoughtfully, just as it left the shelf. ✨\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 https://lumia-store.github.io/\n📲 https://wa.me/201061227556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#منتجات_المانية #منتجات_أصلية #germanbeauty #dmproducts #جمال",
     "ig": "منتجات أصلية ومغلّفة، اشتريناها من متاجر ألمانية مثل dm وRossmann.\nاخترناها بعناية، لتصلك كما خرجت من متاجرها. ✨\n\nOriginal, sealed products bought from German drugstores such as dm and Rossmann, and brought to Egypt with care.\nEach piece is chosen thoughtfully, just as it left the shelf. ✨\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#منتجات_المانية #منتجات_أصلية #germanbeauty #dmproducts #جمال #عناية_بالبشرة #skincareegypt #LUMIACare #منتجات_المانية_أصلية",
@@ -918,7 +916,8 @@
    "ai": "Claude Haiku",
    "aiNote": "",
    "createdAt": "2026-11-18T08:29:31.827Z",
-   "note": "Not approved in time"
+   "note": "Not approved in time",
+   "mediaRemoved": true
   },
   {
    "id": "2026-11-21-spotlight",
@@ -2547,11 +2546,12 @@
     "ig": "بصوا يا بنات، ليكم مقارنة سريعة 😍✨\nماسك الفحم المنشط بيساعد على تنظيف المسام، وبيتنزع بعد ما يجف 🖤\nلاصقات الحبوب بتتلزق فوق الحبة عشان تساعد على تهدئتها 🌸\nالماسك ليه دور للمسام، واللاصقة ليها دور للحبة الظاهرة 💗\nتختاري أنهي واحد لروتينك؟ 😍\n\nQuick comparison, girls 😍✨\nThe Activated Charcoal Peel-Off Mask helps clean pores and peels off once it dries 🖤\nSpot Squad Patches stick on top of a pimple to help calm it 🌸\nOne works on your pores, the other on the spot you can see 💗\nWhich one fits your routine? 😍\n\n• Balea · قناع الفحم المنشط للتقشير · Activated Charcoal Peel-Off Mask · 100 ml\n• essence · لاصقات الحبوب بتصاميم مرحة · Spot Squad Anti-Pimple Patches · 32 pieces\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #نضارة_البشرة #منتجات_المانية #منتجات_أصلية #skincare #essence #LUMIACare #منتجات_المانية_أصلية",
     "igTail": "Quick comparison, girls 😍✨\nThe Activated Charcoal Peel-Off Mask helps clean pores and peels off once it dries 🖤\nSpot Squad Patches stick on top of a pimple to help calm it 🌸\nOne works on your pores, the other on the spot you can see 💗\nWhich one fits your routine? 😍\n\n• Balea · قناع الفحم المنشط للتقشير · Activated Charcoal Peel-Off Mask · 100 ml\n• essence · لاصقات الحبوب بتصاميم مرحة · Spot Squad Anti-Pimple Patches · 32 pieces\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#عناية_بالبشرة #روتين_العناية #نضارة_البشرة #منتجات_المانية #منتجات_أصلية #skincare #essence #LUMIACare #منتجات_المانية_أصلية"
    },
-   "status": "waiting",
+   "status": "expired",
    "cleanV": 6,
    "ai": "Claude Haiku",
    "aiNote": "",
-   "createdAt": "2026-12-07T11:27:45.906Z"
+   "createdAt": "2026-12-07T11:27:45.906Z",
+   "note": "Not approved in time"
   },
   {
    "id": "2026-12-10-offer",
@@ -2922,12 +2922,104 @@
    "ai": "Claude Haiku",
    "aiNote": "",
    "createdAt": "2026-12-11T18:02:38.476Z"
+  },
+  {
+   "id": "2026-12-14-routine",
+   "date": "2026-12-14",
+   "postAt": "2026-12-14T18:30:00.000Z",
+   "type": "routine",
+   "title": "Routine (carousel)",
+   "occasion": null,
+   "products": [
+    "xpd3lypqkt",
+    "y1w3kq36jy",
+    "lgqodfu583"
+   ],
+   "snapshot": {
+    "xpd3lypqkt": {
+     "price": 860,
+     "was": 0,
+     "avail": "pre"
+    },
+    "y1w3kq36jy": {
+     "price": 120,
+     "was": 0,
+     "avail": "pre"
+    },
+    "lgqodfu583": {
+     "price": 400,
+     "was": 0,
+     "avail": "pre"
+    }
+   },
+   "words": {
+    "chosen": [
+     "xpd3lypqkt",
+     "y1w3kq36jy",
+     "lgqodfu583"
+    ],
+    "title": "روتين ليلي بسيط للترطيب",
+    "when": "مساءً",
+    "steps": [
+     {
+      "id": "xpd3lypqkt",
+      "step": "عناية العين",
+      "why": "بيساعد على تقليل مظهر الانتفاخ حوالين العين 💧"
+     },
+     {
+      "id": "y1w3kq36jy",
+      "step": "قناع الشفايف",
+      "why": "ترطيب مكثف وريحة توت خفيفة وناعمة 🍓"
+     },
+     {
+      "id": "lgqodfu583",
+      "step": "ستيك الفازلين",
+      "why": "بيدي إحساس بالنعومة للمناطق الجافة 🤍"
+     }
+    ],
+    "caption": "بصوا يا بنات، روتين مسائي بسيط ومريح 😍✨\nكريم العين بالكافيين بيدي مظهر منتعش لمنطقة العين 💧\nقناع الشفايف بالتوت بيرطب الشفايف وريحته خفيفة وناعمة 🍓\nوستيك الفازلين بيدي إحساس بالنعومة للمناطق الجافة 🤍\nضيفيهم لروتينك بالليل 🌸\nأصلي من المانيا 🇩🇪",
+    "hashtags": [
+     "#روتين_العناية",
+     "#عناية_بالبشرة",
+     "#ترطيب",
+     "#منتجات_المانية",
+     "#منتجات_أصلية",
+     "#skincare",
+     "#germanbeauty"
+    ],
+    "alt_en": "Three products on a soft light background: The INKEY List Caffeine Eye Cream, a Balea berry lip mask and a Balea Vaseline Stick, arranged for a simple evening skincare routine.",
+    "title_en": "A Simple Night Routine for Hydration",
+    "caption_en": "Okay girls, here's a simple, relaxing night routine 😍✨\nThe Caffeine Eye Cream gives the eye area a fresher look 💧\nThe berry Lip Mask hydrates your lips with a light, soft scent 🍓\nThe Vaseline Stick gives dry areas a smooth, soft feel 🤍\nAdd them to your night routine 🌸\nOriginal from Germany 🇩🇪"
+   },
+   "media": {
+    "images": [
+     "https://lumia-store.github.io/media/social/2026-12-14-routine-1.jpg",
+     "https://lumia-store.github.io/media/social/2026-12-14-routine-2.jpg"
+    ],
+    "story": "",
+    "video": "",
+    "cover": ""
+   },
+   "files": [
+    "2026-12-14-routine-1.jpg",
+    "2026-12-14-routine-2.jpg"
+   ],
+   "preview": {
+    "fb": "بصوا يا بنات، روتين مسائي بسيط ومريح 😍✨\nكريم العين بالكافيين بيدي مظهر منتعش لمنطقة العين 💧\nقناع الشفايف بالتوت بيرطب الشفايف وريحته خفيفة وناعمة 🍓\nوستيك الفازلين بيدي إحساس بالنعومة للمناطق الجافة 🤍\nضيفيهم لروتينك بالليل 🌸\nأصلي من المانيا 🇩🇪\n\nOkay girls, here's a simple, relaxing night routine 😍✨\nThe Caffeine Eye Cream gives the eye area a fresher look 💧\nThe berry Lip Mask hydrates your lips with a light, soft scent 🍓\nThe Vaseline Stick gives dry areas a smooth, soft feel 🤍\nAdd them to your night routine 🌸\nOriginal from Germany 🇩🇪\n\n• The INKEY List · كريم العين بالكافيين · Caffeine Eye Cream · 15 ml\n• Balea · قناع الشفاه الهيدروجيل بالتوت · Hydrogel Frozen Berries Lip Mask · 1 piece\n• Balea · ستيك الفازلين · Vaseline Stick · 40 g\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 https://lumia-store.github.io/\n📲 https://wa.me/201061227556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#روتين_العناية #عناية_بالبشرة #ترطيب #منتجات_المانية #منتجات_أصلية",
+    "ig": "بصوا يا بنات، روتين مسائي بسيط ومريح 😍✨\nكريم العين بالكافيين بيدي مظهر منتعش لمنطقة العين 💧\nقناع الشفايف بالتوت بيرطب الشفايف وريحته خفيفة وناعمة 🍓\nوستيك الفازلين بيدي إحساس بالنعومة للمناطق الجافة 🤍\nضيفيهم لروتينك بالليل 🌸\nأصلي من المانيا 🇩🇪\n\nOkay girls, here's a simple, relaxing night routine 😍✨\nThe Caffeine Eye Cream gives the eye area a fresher look 💧\nThe berry Lip Mask hydrates your lips with a light, soft scent 🍓\nThe Vaseline Stick gives dry areas a smooth, soft feel 🤍\nAdd them to your night routine 🌸\nOriginal from Germany 🇩🇪\n\n• The INKEY List · كريم العين بالكافيين · Caffeine Eye Cream · 15 ml\n• Balea · قناع الشفاه الهيدروجيل بالتوت · Hydrogel Frozen Berries Lip Mask · 1 piece\n• Balea · ستيك الفازلين · Vaseline Stick · 40 g\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#روتين_العناية #عناية_بالبشرة #ترطيب #منتجات_المانية #منتجات_أصلية #skincare #germanbeauty #LUMIACare #منتجات_المانية_أصلية",
+    "igTail": "Okay girls, here's a simple, relaxing night routine 😍✨\nThe Caffeine Eye Cream gives the eye area a fresher look 💧\nThe berry Lip Mask hydrates your lips with a light, soft scent 🍓\nThe Vaseline Stick gives dry areas a smooth, soft feel 🤍\nAdd them to your night routine 🌸\nOriginal from Germany 🇩🇪\n\n• The INKEY List · كريم العين بالكافيين · Caffeine Eye Cream · 15 ml\n• Balea · قناع الشفاه الهيدروجيل بالتوت · Hydrogel Frozen Berries Lip Mask · 1 piece\n• Balea · ستيك الفازلين · Vaseline Stick · 40 g\n\n🛍️ للطلب عبر الموقع أو واتساب · Order on our website or WhatsApp:\n🌐 lumia-store.github.io (الرابط في البايو · link in bio)\n📲 +20 10 6122 7556\n🚚 التوصيل لجميع المحافظات · الدفع عند الاستلام\n🚚 Delivery all over Egypt · Cash on delivery\n\n#روتين_العناية #عناية_بالبشرة #ترطيب #منتجات_المانية #منتجات_أصلية #skincare #germanbeauty #LUMIACare #منتجات_المانية_أصلية"
+   },
+   "status": "waiting",
+   "cleanV": 6,
+   "ai": "Claude Haiku",
+   "aiNote": "",
+   "createdAt": "2026-12-12T16:50:25.578Z"
   }
  ],
  "robot": {
-  "lastPrepare": "2026-12-11T18:02:38.690Z",
+  "lastPrepare": "2026-12-12T16:50:25.640Z",
   "lastPrepareMade": 1,
-  "aiCostUsd": 0.0516,
+  "aiCostUsd": 0.0537,
   "lastError": "",
   "lastPostCheck": "2026-12-12T08:56:27.436Z",
   "lastErrorAt": "2026-11-12T09:37:55.021Z",
