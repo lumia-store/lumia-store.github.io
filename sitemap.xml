@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://lumia-store.github.io/</loc><lastmod>2026-12-12</lastmod>
+  <url><loc>https://lumia-store.github.io/</loc><lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lumia-store.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumia-store.github.io/?lang=en"/>
   </url>
-  <url><loc>https://lumia-store.github.io/?lang=en</loc><lastmod>2026-12-12</lastmod>
+  <url><loc>https://lumia-store.github.io/?lang=en</loc><lastmod>2026-12-15</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://lumia-store.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumia-store.github.io/?lang=en"/>
   </url>
@@ -244,6 +244,15 @@
   <url><loc>https://lumia-store.github.io/p/balea-vaseline-stick-lgqod/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-vaseline-stick-1eca89.jpg</image:loc></image:image></url>
   <url><loc>https://lumia-store.github.io/p/difeel-pomegranate-manuka-honey-hair-oil-blend-dag0g/</loc><image:image><image:loc>https://lumia-store.github.io/images/difeel-pomegranate-manuka-honey-hair-o-s-8d3522.jpg</image:loc></image:image></url>
   <url><loc>https://lumia-store.github.io/p/balea-haarmilch-feuchtigkeit-008dn/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-haarmilch-feuchtigkeit-355545.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-med-ultra-sensitive-waschgel-66hi9/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-med-ultra-sensitive-waschgel-1a19b2.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-hautrein-gesichtswasser-ckqxy/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-hautrein-gesichtswasser-703417.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-men-antitranspirant-deospray-extra-dry-dynqs/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-men-antitranspirant-deospray-extra-99019f.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-fussbutter-sheabutter-pfirsichkernol-hftgb/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-fu-butter-sheabutter-pfirsichker-31d0fa.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-med-urea-15-sofortpflege-milch-v1b78/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-med-urea-15-sofortpflege-milch-cbd450.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-intensiv-fusscreme-io84g/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-intensiv-fusscreme-8d8a34.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-men-antitranspirant-deospray-fresh-jgwth/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-men-antitranspirant-deospray-fresh-7cb5e9.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-men-power-effect-coffein-boost-tonic-sirx9/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-men-power-effect-coffein-boost-ton-3c9a1c.jpg</image:loc></image:image></url>
+  <url><loc>https://lumia-store.github.io/p/balea-2in1-hyaluron-pflegelotion-1d5bh/</loc><image:image><image:loc>https://lumia-store.github.io/images/balea-2in1-hyaluron-pflegelotion-dea150.jpg</image:loc></image:image></url>
   <url><loc>https://lumia-store.github.io/c/body-care/</loc></url>
   <url><loc>https://lumia-store.github.io/c/hair-care/</loc></url>
   <url><loc>https://lumia-store.github.io/c/weight-management/</loc></url>
@@ -279,6 +288,7 @@
   <url><loc>https://lumia-store.github.io/b/kiko-milano/</loc></url>
   <url><loc>https://lumia-store.github.io/b/the-inkey-list/</loc></url>
   <url><loc>https://lumia-store.github.io/b/the-ordinary/</loc></url>
+  <url><loc>https://lumia-store.github.io/b/balea-med/</loc></url>
   <url><loc>https://lumia-store.github.io/returns/</loc></url>
   <url><loc>https://lumia-store.github.io/delivery/</loc></url>
   <url><loc>https://lumia-store.github.io/terms/</loc></url>
