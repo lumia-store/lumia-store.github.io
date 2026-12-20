@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-08.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-21.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -1610,6 +1610,10 @@ a.fby[href]:hover .mnv{color:#fff}
 .szs button{min-width:64px;padding:8px 14px;border:1px solid var(--line);background:var(--tile);color:var(--ink);border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
 .szs button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);font-weight:600}
 .szs button.off{color:var(--muted);text-decoration:line-through}
+.done.placed{text-align:center}
+.done.placed .ok{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#e7f4ea;color:#2f7a45;font-size:28px;margin:4px auto 10px}
+.ghost.wa-opt{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px}
+.ghost.wa-opt svg{width:18px;height:18px}
 </style>
 </head>
 <body>
@@ -1710,7 +1714,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
     <h2 data-t="howH">طريقة الطلب</h2>
     <ol class="steps">
       <li><b data-t="how1b">اختيار المنتجات</b><span data-t="how1s">تُسلَّم المنتجات المتوفرة فوراً، أما منتجات الطلب المسبق فتُحضَر مع أول شحنة قادمة.</span></li>
-      <li><b data-t="how2b">إرسال الطلب عبر واتساب</b><span data-t="how2s">تُكتب رسالة الطلب تلقائياً بكامل التفاصيل، ولا يلزم سوى الضغط على «إرسال».</span></li>
+      <li><b data-t="how2b">تأكيد الطلب من الموقع</b><span data-t="how2s">اكتب اسمك ورقم هاتفك وعنوانك ثم اضغط «تأكيد الطلب»؛ يصلنا طلبك فوراً ونتواصل معك لتأكيده.</span></li>
       <li><b data-t="how3b">التأكيد والتوصيل</b><span data-t="how3s">نتواصل معك لتأكيد الإجمالي وموعد التوصيل.</span></li>
     </ol>
     <h2 class="dp-h" id="dpH" data-t="dpH">التوصيل والدفع</h2>
@@ -1796,7 +1800,7 @@ const I18N = {
     searchPh: 'ابحث عن منتج أو علامة تجارية', searchAria: 'البحث', loading: 'جارٍ التحميل…',
     howH: 'طريقة الطلب',
     how1b: 'اختيار المنتجات', how1s: 'تُسلَّم المنتجات المتوفرة فوراً، أما منتجات الطلب المسبق فتُحضَر مع أول شحنة قادمة.',
-    how2b: 'إرسال الطلب عبر واتساب', how2s: 'تُكتب رسالة الطلب تلقائياً بكامل التفاصيل، ولا يلزم سوى الضغط على «إرسال».',
+    how2b: 'تأكيد الطلب من الموقع', how2s: 'اكتب اسمك ورقم هاتفك وعنوانك ثم اضغط «تأكيد الطلب»؛ يصلنا طلبك فوراً ونتواصل معك لتأكيده.',
     how3b: 'التأكيد والتوصيل', how3s: 'نتواصل معك لتأكيد الإجمالي وموعد التوصيل.',
     dpH: 'التوصيل والدفع',
     dpDelivB: 'التوصيل إلى جميع محافظات مصر', dpDelivS: 'تُحدَّد رسوم التوصيل بحسب منطقتك، ونؤكدها معك قبل الشحن.',
@@ -1827,6 +1831,10 @@ const I18N = {
     total: 'الإجمالي', totalNote: '(دون المنتجات التي يُحدَّد سعرها عند الطلب)', preNote: 'تُحضَر منتجات الطلب المسبق مع أول شحنة قادمة.',
     fName: 'الاسم', fPhone: 'رقم الهاتف', fAddr: 'العنوان', fAddrPh: 'المحافظة، المنطقة، الشارع', fNotes: 'ملاحظات', optional: '(اختيارية)',
     send: 'إرسال الطلب عبر واتساب', sendNote: 'سيُفتح واتساب برسالة جاهزة تتضمن جميع التفاصيل.', checkout: 'إتمام الطلب',
+    place: 'تأكيد الطلب', placing: 'جارٍ إرسال طلبك…', placeNote: 'يصلنا طلبك مباشرةً من الموقع، ونتواصل معك لتأكيد الإجمالي وموعد التوصيل. الدفع عند الاستلام.',
+    placedB: 'تم استلام طلبك بنجاح', placedS: 'وصلنا طلبك ولا حاجة لإرسال أي شيء آخر. سنتواصل معك قريباً عبر واتساب أو هاتفياً لتأكيد الطلب وموعد التوصيل.',
+    waOpt: 'إرسال نسخة من الطلب عبر واتساب (اختياري)', waOptNote: 'طلبك مسجَّل لدينا بالفعل. استخدم واتساب فقط إذا رغبت في مراسلتنا بخصوصه.',
+    placeErr: 'تعذّر إرسال الطلب الآن. تحقق من الإنترنت ثم حاول مرة أخرى، أو أرسله عبر واتساب.', sendWaAlt: 'أو أرسل الطلب عبر واتساب', newOrder2: 'بدء طلب جديد', placedTitle: 'تم الطلب',
     delivFee: 'تُضاف رسوم التوصيل بحسب منطقتك، ونؤكدها معك عبر واتساب.',
     promoPh: 'كود الخصم', apply: 'تطبيق', remove: 'إزالة', promoBad: 'الكود غير صحيح أو انتهت صلاحيته', promoExp: 'انتهت صلاحية هذا الكود',
     promoMin: (m, more) => `يُطبَّق هذا الكود على الطلبات بقيمة ${m} ج.م أو أكثر — أضف منتجات بقيمة ${more} ج.م لتحصل على الخصم`,
@@ -1841,7 +1849,7 @@ const I18N = {
     addToOrder: 'إضافة إلى الطلب', v3: 'عرض 3D ↻', photos: 'الصور', drag: 'اسحبي لتدوير المنتج', photoN: i => `صورة ${i}`,
     priceLater: 'يُحدَّد السعر عند تأكيد الطلب', saleUntil: (p, d) => `خصم ${p}%${d ? ` · العرض ساري حتى ${d}` : ''}`,
     storeEUR: 'سعر المتجر في المانيا:', weight: 'الوزن التقريبي:', g: 'جم', origin: '🇩🇪 أصلي من المانيا',
-    viaWa: 'يُرسَل الطلب عبر واتساب، ونؤكد معك الإجمالي وموعد التوصيل.', moreFrom: b => `المزيد من ${b}`, mayLike: 'قد يعجبك أيضاً',
+    viaWa: 'يصلنا طلبك مباشرةً من الموقع، ونؤكد معك الإجمالي وموعد التوصيل.', moreFrom: b => `المزيد من ${b}`, mayLike: 'قد يعجبك أيضاً',
     perL: 'لتر', perKg: 'كجم', ml: 'مل', gr: 'جم',
     tags: { vegan: 'نباتي بالكامل', natural: 'مكونات طبيعية', sensitive: 'للبشرة الحساسة', nofragrance: 'خالٍ من العطور', noparaben: 'خالٍ من البارابين', nosilicone: 'خالٍ من السيليكون', kids: 'مناسب للأطفال' },
     msgNew: s => `🛍️ طلب جديد — ${s}`, msgWs: s => `🛍️ طلب جملة — ${s}`, msgName: '👤 الاسم: ', msgPhone: '📱 رقم الهاتف: ', msgAddr: '📍 العنوان: ',
@@ -1896,7 +1904,7 @@ const I18N = {
     searchPh: 'Search for a product or brand', searchAria: 'Search', loading: 'Loading…',
     howH: 'How to order',
     how1b: 'Choose your products', how1s: 'Products in stock are delivered right away; pre-order products come with the next shipment.',
-    how2b: 'Send your order on WhatsApp', how2s: 'The order message is written for you with all the details — just press “Send”.',
+    how2b: 'Place your order on the website', how2s: 'Write your name, phone number and address, then press “Place order” — it reaches us at once and we contact you to confirm it.',
     how3b: 'Confirmation & delivery', how3s: 'We contact you to confirm the total and the delivery time.',
     dpH: 'Delivery & payment',
     dpDelivB: 'Delivery all over Egypt', dpDelivS: 'The delivery fee depends on your area; we confirm it with you before shipping.',
@@ -1927,6 +1935,10 @@ const I18N = {
     total: 'Total', totalNote: '(excluding products priced on request)', preNote: 'Pre-order products come with the next shipment.',
     fName: 'Name', fPhone: 'Phone number', fAddr: 'Address', fAddrPh: 'Governorate, area, street', fNotes: 'Notes', optional: '(optional)',
     send: 'Send order on WhatsApp', sendNote: 'WhatsApp opens with a ready message that includes all the details.', checkout: 'Checkout',
+    place: 'Place order', placing: 'Sending your order…', placeNote: 'Your order reaches us straight from the website. We contact you to confirm the total and the delivery time. Payment on delivery.',
+    placedB: 'Your order has been received', placedS: 'We have your order — there is nothing else to send. We will contact you soon on WhatsApp or by phone to confirm it and the delivery time.',
+    waOpt: 'Send a copy on WhatsApp (optional)', waOptNote: 'Your order is already with us. Use WhatsApp only if you would like to message us about it.',
+    placeErr: 'Your order could not be sent right now. Check your internet and try again, or send it on WhatsApp.', sendWaAlt: 'Or send the order on WhatsApp', newOrder2: 'Start a new order', placedTitle: 'Order placed',
     delivFee: 'The delivery fee depends on your area; we confirm it with you on WhatsApp.',
     promoPh: 'Discount code', apply: 'Apply', remove: 'Remove', promoBad: 'This code is not valid or has expired', promoExp: 'This code has expired',
     promoMin: (m, more) => `This code applies to orders of ${m} EGP or more — add ${more} EGP more to get the discount`,
@@ -1941,7 +1953,7 @@ const I18N = {
     addToOrder: 'Add to order', v3: '3D view ↻', photos: 'Photos', drag: 'Drag to rotate', photoN: i => `Photo ${i}`,
     priceLater: 'Price confirmed with your order', saleUntil: (p, d) => `${p}% off${d ? ` · offer valid until ${d}` : ''}`,
     storeEUR: 'Store price in Germany:', weight: 'Approx. weight:', g: 'g', origin: '🇩🇪 Original from Germany',
-    viaWa: 'Your order is sent on WhatsApp and we confirm the total and delivery time with you.', moreFrom: b => `More from ${b}`, mayLike: 'You may also like',
+    viaWa: 'Your order reaches us straight from the website, and we confirm the total and delivery time with you.', moreFrom: b => `More from ${b}`, mayLike: 'You may also like',
     perL: 'L', perKg: 'kg', ml: 'ml', gr: 'g',
     tags: { vegan: 'Vegan', natural: 'Natural ingredients', sensitive: 'For sensitive skin', nofragrance: 'Fragrance-free', noparaben: 'Paraben-free', nosilicone: 'Silicone-free', kids: 'Suitable for kids' },
     msgNew: s => `🛍️ New order — ${s}`, msgWs: s => `🛍️ Wholesale order — ${s}`, msgName: '👤 Name: ', msgPhone: '📱 Phone: ', msgAddr: '📍 Address: ',
@@ -2729,7 +2741,8 @@ function renderCart(){
 /* ---------- sheets ---------- */
 /* phone back button: the basket and the chat window count as a "page", so Back closes them instead of leaving the site */
 const ovState = () => (history.state && history.state.ov) || '';
-function doCloseSheet(){ U.sheet = null; $('sheet').innerHTML = ''; syncLock(); renderCart(); if (U.page) renderPage(); }
+function doCloseSheet(){ if (U.placed) { U.placed = false; U.sent = false; U.orderNo = ''; U.mailed = false; U.lastMsg = ''; }   // the order is done: the basket starts fresh
+  U.sheet = null; $('sheet').innerHTML = ''; syncLock(); renderCart(); if (U.page) renderPage(); }
 function doChatClose(){ $('chat').hidden = true; $('chatFab').hidden = false; syncLock(); }
 window.addEventListener('popstate', () => {
   if (U.sheet && ovState() !== 'sheet') doCloseSheet();
@@ -2747,6 +2760,12 @@ function renderSheet(){
 function cartHtml(){
   const ids = Object.keys(cart), t = totals();
   const X = `<button class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button>`;
+  if (U.placed && ids.length) { U.placed = false; U.sent = false; U.orderNo = ''; U.mailed = false; U.lastMsg = ''; }   // something added after an order: a new order
+  if (U.placed) return `<div class="grab"></div><div class="sh-top"><h2>${T('placedTitle')}</h2>${X}</div>
+    <div class="done placed"><span class="ok" aria-hidden="true">✓</span><b>${T('placedB')}</b>${U.orderNo ? `<div class="small" style="margin-top:6px">${tA('orderNo')}: <b dir="ltr">${esc(U.orderNo)}</b></div>` : ''}<div class="small" style="margin-top:6px">${T('placedS')}</div>${U.mailed ? `<div class="small">${tA('mailSent')}</div>` : ''}</div>
+    <button class="cta" data-a="close">${T('newOrder2')}</button>
+    <button class="ghost wa-opt" data-a="send">${IC.wa} ${T('waOpt')}</button>
+    <div class="small" style="text-align:center;margin-top:8px">${T('waOptNote')}</div>`;
   if (!ids.length && !U.sent) return `<div class="grab"></div><div class="sh-top"><h2>${T('order')}</h2>${X}</div><div class="empty"><b>${T('emptyB')}</b>${T('emptyS')}</div>`;
   if (U.sent) return `<div class="grab"></div><div class="sh-top"><span></span>${X}</div>
     <div class="done"><b>${T('sentB')}</b><div class="small">${T('sentS')}</div>${U.orderNo ? `<div class="small" style="margin-top:6px">${tA('orderNo')}: <b dir="ltr">${esc(U.orderNo)}</b></div>` : ''}${U.mailed ? `<div class="small">${tA('mailSent')}</div>` : ''}</div>
@@ -2770,8 +2789,11 @@ function cartHtml(){
     ${D.mailUrl && !ACC.user ? `<label class="fl" for="fe">${tA('mailOpt')} <span class="small">${T('optional')}</span></label><input class="f" id="fe" data-f="email" type="email" dir="ltr" inputmode="email" autocomplete="email" value="${esc(form.email || '')}"><div class="small" style="margin-top:4px">${tA('mailHint')}</div>` : ''}
     ${accOn() && !ACC.user ? `<button type="button" class="tbtn accnudge" data-a="acct">${ICA.user} ${tA('nudge')}</button>` : ''}
     <label class="fl" for="fo">${T('fNotes')} <span class="small">${T('optional')}</span></label><textarea class="f" id="fo" data-f="notes" rows="2">${esc(form.notes)}</textarea>
-    <button class="cta" data-a="send">${IC.wa} ${T('send')}</button>
-    <div class="small" style="text-align:center;margin-top:10px">${T('sendNote')}</div>`;
+    ${D.mailUrl ? `<button class="cta" data-a="place" ${U.placing ? 'disabled' : ''}>${U.placing ? T('placing') : T('place')}</button>
+    <div class="small" style="text-align:center;margin-top:10px">${T('placeNote')}</div>
+    ${U.placeErr ? `<div class="note" style="margin-top:10px">${T('placeErr')}</div><button class="ghost wa-opt" data-a="send">${IC.wa} ${T('sendWaAlt')}</button>` : ''}`
+    : `<button class="cta" data-a="send">${IC.wa} ${T('send')}</button>
+    <div class="small" style="text-align:center;margin-top:10px">${T('sendNote')}</div>`}`;
 }
 
 /* ---------- product page ---------- */
@@ -3236,6 +3258,7 @@ const newOrderNo = () => { const d = new Date(), p = n => String(n).padStart(2, 
 
 /* after "Send on WhatsApp": keep the order in the account, save the details, ask for the email confirmation */
 async function accAfterSend(no){
+  let sentOk = !D.mailUrl;
   const items = Object.entries(cart).map(([id, q]) => { const p = byId(id); return { id, qty: q, name: p ? p.name : id, price: p ? +p.price || 0 : 0 }; });
   // the order script knows only real products: a set goes as its products, and the set itself as a mark in the notes
   const mailItems = [], setMarks = [];
@@ -3250,11 +3273,11 @@ async function accAfterSend(no){
     try { if (ACC.user && okMail) idToken = await ACC.user.getIdToken(); } catch (e) { /* send as guest */ }
     try {
       // a simple request (no custom headers), so the browser sends it straight to the Google script; keepalive: it still goes if WhatsApp takes over the screen
-      await fetch(D.mailUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      sentOk = false; await fetch(D.mailUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify({ v: 2, wholesale: WS ? 1 : 0, idToken, email: idToken || !okMail ? '' : mail, lang: EN() ? 'en' : 'ar', no, name: form.name.trim().slice(0, 60), phone: form.phone.trim().slice(0, 30),
           addr: form.addr.trim().slice(0, 300), notes: [...setMarks, String(form.notes || '').trim()].filter(Boolean).join(' ').slice(0, 300), items: mailItems.map(i => ({ id: i.id, qty: i.qty, name: WS ? String(i.name || '').slice(0, 80) : undefined })), promo: (pr && pr.code) || '' }) });
-      if (okMail) U.mailed = true;
-    } catch (e) { /* no email this time */ }
+      sentOk = true; if (okMail) U.mailed = true;
+    } catch (e) { /* not sent: the customer is told and can send it on WhatsApp */ }
   }
   if (ACC.user && ACC.fb) {
     const F = ACC.fb.F;
@@ -3264,6 +3287,7 @@ async function accAfterSend(no){
       ACC.profile = Object.assign({}, ACC.profile, { name: form.name.trim(), phone: form.phone.trim(), addr: form.addr.trim() }); ACC.orders = null;
     } catch (e) { /* the order itself went to WhatsApp; keeping history is a bonus */ }
   }
+  return sentOk;
 }
 
 const A = {
@@ -3400,7 +3424,27 @@ const A = {
   av: d => { U.av = d.k; renderFilters(); renderGrid(); if (!d.go) listTop(); if (d.go) $('shop').scrollIntoView({ behavior: 'smooth' }); else keepFocus('#filters', d); },
   cat: d => { U.cat = d.k; renderFilters(); renderGrid(); if (!d.go) listTop(); if (d.go) $('shop').scrollIntoView({ behavior: 'smooth' }); else keepFocus('#filters', d); },
   clear: () => { U.promo = ''; store.set('lumia_promo', ''); cart = {}; store.set(CART_KEY, cart); U.sent = false; U.orderNo = ''; U.mailed = false; closeSheet(); renderGrid(); if (U.list) { listGrid(); listBag(); } toast(T('thanks')); },
+  /* the website order: it reaches the shop at once (the shop's order script), then a clear "received" page; WhatsApp is only an optional copy */
+  place: async () => {
+    if (U.placing) return;
+    if (!form.name.trim()) { toast(T('needName')); $('fn')?.focus(); return; }
+    if (String(form.phone || '').replace(/\D/g, '').length < 8) { toast(T('needPhone')); $('fp')?.focus(); return; }
+    if (!Object.keys(cart).length) { toast(T('emptyOrder')); return; }
+    store.set('lumia_me', form);
+    if (!U.orderNo) U.orderNo = newOrderNo();
+    U.placing = true; U.placeErr = false; renderSheet();
+    const msg = orderMessage(), t = totals(), ids = Object.keys(cart), contents = Object.entries(cart).map(([id, quantity]) => ({ id, quantity }));
+    let ok = false; try { ok = await accAfterSend(U.orderNo); } catch (e) { ok = false; }
+    U.placing = false;
+    if (!ok) { U.placeErr = true; renderSheet(); toast(T('placeErr')); return; }
+    px('Purchase', { content_ids: ids, contents, content_type: 'product', num_items: t.count, value: t.sum || 0, currency: 'EGP', order_id: U.orderNo });
+    U.lastMsg = msg; U.placed = true; U.sent = true; U.promo = ''; store.set('lumia_promo', '');
+    cart = {}; store.set(CART_KEY, cart); renderGrid(); renderCart(); if (U.list) { listGrid(); listBag(); } renderSheet();
+    try { document.querySelector('.sheet').scrollTop = 0; } catch (e) { /* ignore */ }
+  },
   send: () => {
+    if (U.placed && U.lastMsg) {   // the order is already with the shop: WhatsApp only sends a copy
+      window.open('https://wa.me/' + String(D.whatsapp || '').replace(/\D/g, '') + '?text=' + encodeURIComponent(U.lastMsg), '_blank'); return; }
     if (!form.name.trim()) { toast(T('needName')); $('fn')?.focus(); return; }
     if (!Object.keys(cart).length) { toast(T('emptyOrder')); return; }
     store.set('lumia_me', form);
