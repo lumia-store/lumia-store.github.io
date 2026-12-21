@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-21.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-21.3"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -18,7 +18,7 @@
 <link rel="alternate" hreflang="en" href="https://lumia-store.github.io/">
 <link rel="alternate" hreflang="x-default" href="https://lumia-store.github.io/">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"OnlineStore","name":"LUMIA Care","alternateName":"LUMIA – Imported Gems","url":"https://lumia-store.github.io/","logo":"https://lumia-store.github.io/icon-512.png","description":"Original German and European beauty, care and wellness products imported to Egypt. Orders on WhatsApp.","areaServed":{"@type":"Country","name":"Egypt"},"currenciesAccepted":"EGP","paymentAccepted":"Cash on delivery, InstaPay, e-wallets"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"OnlineStore","name":"LUMIA Care","alternateName":"LUMIA – Imported Gems","url":"https://lumia-store.github.io/","logo":"https://lumia-store.github.io/icon-512.png","description":"Original German and European beauty, care and wellness products imported to Egypt. Order online, cash on delivery.","areaServed":{"@type":"Country","name":"Egypt"},"currenciesAccepted":"EGP","paymentAccepted":"Cash on delivery, InstaPay, e-wallets"}</script>
 <script>/* language before the page draws, so Arabic/English and right/left are right from the start */
 (function(){var d=(window.SHOP_MODE==='wholesale'||/\/wholesale\//.test(location.pathname))?'ar':'en',l=d;try{var q=new URLSearchParams(location.search).get('lang');var s=JSON.parse(localStorage.getItem('lumia_lang'));l=q==='en'||q==='ar'?q:(s==='en'||s==='ar'?s:d);}catch(e){}if(l==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}})();</script>
 <link rel="icon" type="image/png" href="../icon-192.png">
@@ -1614,6 +1614,7 @@ a.fby[href]:hover .mnv{color:#fff}
 .done.placed .ok{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#e7f4ea;color:#2f7a45;font-size:28px;margin:4px auto 10px}
 .ghost.wa-opt{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px}
 .ghost.wa-opt svg{width:18px;height:18px}
+@media (max-width:699px){.chatfab{padding:13px;gap:0}.chatfab span[data-t]{display:none}.chatfab .dot{top:4px;left:4px}}
 </style>
 <meta name="robots" content="noindex, nofollow">
 <script>window.SHOP_MODE = "wholesale";</script>
@@ -2004,8 +2005,11 @@ const T = (k, ...a) => { let own = txOwn(k);
   const v = k in I18N[LANG] ? I18N[LANG][k] : I18N.ar[k]; return typeof v === 'function' ? v(...a) : v; };
 const catName = c => { c = String(c || '').trim(); return EN() ? ((D && D.catEn && D.catEn[c]) || CAT_EN[c] || c) : c; };
 /* product names in the shopper's language (AI-written, checked in the app); the original name stays for orders and as a small line */
-const pName = p => (EN() ? p.nameEn : p.nameAr) || p.name;
-const pOrig = p => { const t = EN() ? p.nameEn : p.nameAr; return t && t !== p.name ? p.name : ''; };
+/* the brand is shown above the name (logo), so a name never starts with it again: "CATRICE Soft Glam Baked Blush" → "Soft Glam Baked Blush" */
+const rxEsc = t => String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const noBrand = (t, b) => { t = String(t || ''); if (!b) return t; const r = t.replace(new RegExp('^\\s*' + rxEsc(String(b).trim()) + '[\\s:·–-]+', 'i'), ''); return r.trim().length > 2 ? r : t; };
+const pName = p => noBrand((EN() ? p.nameEn : p.nameAr) || p.name, p.brand);
+const pOrig = p => { const t = EN() ? p.nameEn : p.nameAr; return t && t !== p.name && !(lineKey(p) && (p.shade || p.variant)) ? p.name : ''; };   // shades / scents show their own row instead
 /* sizes in the shopper's language: "250 ml" → "250 مل", "60 Tabletten" → "60 قرص" / "60 tablets"; unknown words stay as written */
 const SIZE_UNITS = [
   [/\b(?:brause-?tabletten|effervescent tablets?)\b/gi, 'قرص فوار', 'effervescent tablets'],
@@ -2032,13 +2036,15 @@ function sizeIn(size, lang) {
 const pSize = p => sizeIn(p.size, EN() ? 'en' : 'ar');
 /* ---- shades & sizes: products of one line (same brand + p.line) ---- */
 const lineKey = p => p && p.line ? bk(p.brand) + '|' + String(p.line).toLowerCase().replace(/colour/g, 'color').replace(/[^a-z0-9\u0600-\u06ff]/g, '') : '';
-const sizeKey = p => String(p.size || '').toLowerCase().replace(/\s+/g, '');
+const normSize = s => String(s || '').trim().replace(/(\d),(\d)/g, '$1.$2').replace(/(\d+\.\d*?)0+(?=\D|$)/g, '$1').replace(/(\d)\.(?=\D|$)/g, '$1').replace(/(\d)\s*(ml|l|g|kg|mg|oz)\b/gi, (m, d, u) => d + ' ' + u.toLowerCase());
+const sizeKey = p => normSize(p.size).toLowerCase().replace(/\s+/g, '');
 let FAMS = new Map();
 function buildFams(){ FAMS = new Map(); (D.products || []).forEach(p => { const k = lineKey(p); if (!k || p.isSet) return; if (!FAMS.has(k)) FAMS.set(k, []); FAMS.get(k).push(p); }); }
 const shadeNum = sh => { const m = String(sh || '').match(/\d+/); return m ? +m[0] : 1e9; };
 /* the other shades of this product in the same size (with this one), in shade order */
-function shadeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f || !p.shade) return [];
-  return f.filter(x => x.shade && sizeKey(x) === sizeKey(p)).sort((a, b) => shadeNum(a.shade) - shadeNum(b.shade) || String(a.shade).localeCompare(String(b.shade))); }
+const looseShade = x => { if (x.shade || x.variant) return false; const f = FAMS.get(lineKey(x)); return !!f && f.some(y => y.shade && !y.variant && sizeKey(y) === sizeKey(x)); };
+function shadeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f || !(p.shade || looseShade(p))) return [];
+  return f.filter(x => (x.shade || looseShade(x)) && sizeKey(x) === sizeKey(p)).sort((a, b) => shadeNum(a.shade) - shadeNum(b.shade) || String(a.shade).localeCompare(String(b.shade))); }
 /* the sizes of this product: for each other size, the same shade if there is one, else its first shade you can order */
 function sizeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f) return [];
   const by = new Map(); f.forEach(x => { const k = sizeKey(x); if (!k) return; if (!by.has(k)) by.set(k, []); by.get(k).push(x); });
@@ -2050,9 +2056,11 @@ function sizeSibs(p){ const f = FAMS.get(lineKey(p)); if (!f) return [];
 /* lists show one card per line and size: its shades are the dots on that card */
 function oneCard(list){
   const seen = new Set();
-  return list.filter(p => { if (!p.shade || !lineKey(p)) return true; const k = lineKey(p) + '#' + sizeKey(p); if (seen.has(k)) return false; seen.add(k); return true; });
+  const k0 = p => lineKey(p) + '#' + sizeKey(p);
+  const named = new Set(list.filter(p => p.shade && lineKey(p)).map(k0));   // the card of a line is a named shade when there is one
+  return list.filter(p => { if (!lineKey(p) || !(p.shade || looseShade(p))) return true; const k = k0(p); if (!p.shade && named.has(k)) return false; if (seen.has(k)) return false; seen.add(k); return true; });
 }
-const shadeLabel = p => p.shade ? String(p.shade) : '';
+const shadeLabel = p => p.shade ? String(p.shade) : '';   // (a shade without its name shows as a plain dot until it is named in the app)
 /* the name with its shade, for the basket and the order message */
 const pFull = p => pName(p) + (p.shade ? ' – ' + p.shade : '');
 
@@ -2485,7 +2493,8 @@ function start(d){
   pixelStart(d);
   setTimeout(() => { accHeader(); if (accOn() && store.get('lumia_acc', 0)) fb().catch(() => {}); }, 0);   // a signed-in customer stays signed in
   const todayIso = new Date().toISOString().slice(0, 10);
-  for (const p of d.products || []) if (p.was && p.saleUntil && p.saleUntil < todayIso) { p.price = p.was; delete p.was; }
+  for (const p of d.products || []) { if (p.was && p.saleUntil && p.saleUntil < todayIso) { p.price = p.was; delete p.was; }
+    if (p.size) p.size = normSize(p.size); }   // one way of writing a size: "4,5 ml" and "4.5 ml" are one size
   if (!WS) addSets(d);
   D = d; buildFams(); applyLang(); renderBanners(); brandStrip(); showStrip(); renderSections(); setTimeout(initChat, 400);
   document.documentElement.classList.remove('ld');
@@ -2815,7 +2824,7 @@ function unitPrice(p){
   const m = /([\d.,]+)\s*(ml|g|l|kg|مل|جم|جرام|لتر|كجم)\b/i.exec(p.size);
   if (!m) return '';
   let v = parseFloat(m[1].replace(',', '.')), u = m[2].toLowerCase();
-  if (!v) return '';
+  if (!v || ((u === 'ml' || u === 'g' || u === 'مل' || u === 'جم' || u === 'جرام') && v < 20)) return '';   // make-up sizes (4.5 ml, 5.6 g): a price per 100 g only confuses
   if (u === 'l' || u === 'لتر') { v *= 1000; u = 'ml'; }
   if (u === 'kg' || u === 'كجم') { v *= 1000; u = 'g'; }
   const isMl = u === 'ml' || u === 'مل';
