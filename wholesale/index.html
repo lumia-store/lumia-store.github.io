@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-21.4"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-25.3"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#f3ebde">
@@ -393,7 +393,8 @@ details.acc .c.lat{direction:ltr;text-align:left;font-size:13.5px;line-height:1.
 .buybar .price{font-size:19px}
 .buybar .cta{margin:0;flex:1;padding:13px}
 @media (min-width:860px){ .buybar{display:none} }
-.toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--page);padding:10px 18px;border-radius:999px;font-size:14px;max-width:88vw;text-align:center}
+.toast button{pointer-events:auto}
+.toast{pointer-events:none;position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--page);padding:10px 18px;border-radius:999px;font-size:14px;max-width:88vw;text-align:center}
 .loading{padding:70px 0;text-align:center;color:var(--muted)}
 /* ---------- chat assistant ---------- */
 .chatfab{position:fixed;z-index:30;left:max(16px,env(safe-area-inset-left));bottom:calc(18px + env(safe-area-inset-bottom));transition:bottom .2s;display:flex;align-items:center;gap:8px;padding:12px 16px 12px 14px;border:0;border-radius:999px;cursor:pointer;
@@ -1616,6 +1617,71 @@ a.fby[href]:hover .mnv{color:#fff}
 .ghost.wa-opt svg{width:18px;height:18px}
 @media (max-width:699px){.chatfab{padding:13px;gap:0}.chatfab span[data-t]{display:none}.chatfab .dot{top:4px;left:4px}}
 .fseo{grid-column:1/-1;font-size:12.5px;line-height:2;opacity:.85;border-top:1px solid rgba(255,255,255,.12);padding-top:12px}.fseo b{font-weight:600;margin-inline-end:6px}.fseo a{white-space:nowrap}
+/* ================= the living podium + shorter home page (Dec 2026) ================= */
+.hero.ed{--sh:clamp(380px,calc(100svh - 238px),660px);--tone:#efe6da;container-type:normal}
+.hero.ed .hmedia{overflow:hidden;container-type:size;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.stgi{position:absolute;left:50%;bottom:0;width:128%;width:max(100cqw,85.4cqh);aspect-ratio:1080/1265;transform:translateX(-50%)}
+.hero.ed .stgi .sc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.stgi .pr{position:absolute;left:50%;bottom:28.6%;z-index:2;transform:translate(-50%,0);transform-origin:50% 100%}
+.stgi .pr::before{content:"";position:absolute;left:-9%;right:-9%;bottom:-2.6cqh;height:6cqh;border-radius:50%;background:radial-gradient(closest-side,rgba(52,36,30,.42),rgba(52,36,30,.16) 55%,transparent)}
+.hero.ed .stgi .pr img{position:relative;display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 .4cqh .5cqh rgba(52,36,30,.12))}
+.hero.ed .stgi .pr .rf{position:absolute;inset:100% 0 auto;transform:scaleY(-1);opacity:.18;-webkit-mask-image:linear-gradient(to top,#000,transparent 9%);mask-image:linear-gradient(to top,#000,transparent 9%)}
+.scn{position:relative;overflow:hidden;container-type:size}
+.scn .stgi{width:100cqw;bottom:-7cqw}
+.pdp .track .scn img{mix-blend-mode:normal}
+.scn .sc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scn .stgi .pr img{position:relative;display:block;width:100%;height:100%;object-fit:contain;padding:0}
+.scn .stgi .pr .rf{position:absolute;inset:100% 0 auto;transform:scaleY(-1);opacity:.18;-webkit-mask-image:linear-gradient(to top,#000,transparent 9%);mask-image:linear-gradient(to top,#000,transparent 9%)}
+@media (prefers-reduced-motion:no-preference){.scn.in .pr{animation:stgIn .4s ease both}}
+/* the podium at the top is a picture, not a control: nothing on it can be tapped, the page scrolls straight through it */
+.hero.ed .hmedia{pointer-events:none}
+.stgi .pset{position:absolute;inset:0;z-index:2;transition:opacity .7s ease}
+.stgi .pset .pr{transform:var(--at)}
+/* podium and products appear together, as one picture; a slow connection never waits longer than 2.6 s for the podium itself */
+@keyframes stgIn{from{opacity:0}to{opacity:1}}
+.stgw .hero.ed .stgi{animation:stgIn .5s ease 2.6s both}
+.stgw.stgr .hero.ed .stgi{animation-delay:0s}
+@media (max-width:699px){
+  .hero.ed{background:var(--lm-porcelain)}
+  .hero.ed .hmedia{inset:0 0 auto;height:var(--sh)}
+  .hero.ed .hero-in{min-height:0!important;padding-block:0 18px!important;gap:0}
+  .hero.ed .hcopy{height:var(--sh);margin:0;padding:22px 0 0;pointer-events:none}
+  .hero.ed .ctas{margin-top:14px!important}
+  .hero.ed .hsoc{position:static!important;transform:none!important;margin:14px auto 0!important}
+  .hero.ed .hero-in{position:relative}
+
+}
+@media (min-width:700px){
+  .hero.ed{background:linear-gradient(var(--tone),var(--tone)),var(--page);transition:background-color .8s}
+  .hero.ed .stgi{bottom:auto;top:50%;transform:translate(-50%,-59%)}
+  .hero.ed .hero-in{gap:26px}
+  .hero.ed .ctas a{min-width:0!important}
+  .hero.ed .ctas{margin-inline:0!important;padding-inline:0!important;justify-content:start!important;justify-items:start;align-self:flex-start}
+}
+@media (max-width:699px) and (max-height:740px){.hero.ed{--sh:clamp(340px,calc(100svh - 238px),500px)}.hero.ed .eyebrow{display:none}.hero.ed .hcopy{padding-top:12px}.hero.ed .hh{margin-top:0!important}.stgi{bottom:-28px}}
+@media (min-width:900px){.hero.ed .hh{font-size:44px!important}html[lang=en] .hero.ed .hh{font-size:54px!important}.hero.ed .hero-in{min-height:700px}.hero.ed .tag{margin-top:14px!important}}
+.morebtn{display:flex;align-items:center;justify-content:center;width:min(340px,100%);min-height:50px;margin:18px auto 0;border:1px solid var(--lm-ink);border-radius:2px;background:none;color:var(--lm-ink);font:500 14.5px/1.2 var(--f-body);cursor:pointer}
+.morebtn:hover{background:var(--lm-ink);color:var(--lm-porcelain)}
+#grid>.morebtn{margin:26px auto 34px}
+.note.near{margin:0 0 14px}
+/* small links and icons: the finger gets more room than the eye sees */
+.vall,.crumbs a,.linkish,.hib,.tbtn{position:relative}.vall::after,.crumbs a::after,.linkish::after,.hib::after,.tbtn::after{content:"";position:absolute;inset:-9px -4px}
+@media (max-width:699px){
+  .ctiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .ctile,.ctile.np{aspect-ratio:auto;grid-template-columns:1fr!important;align-content:start}
+  .ctile .cim{aspect-ratio:5/4}
+  .ctile .ctx{padding:10px 12px 12px}
+  .ctile b{font-size:18px}
+  .promise{padding:26px 0}
+}
+.ctile[hidden],.btile[hidden]{display:none!important}
+.price,.was{unicode-bidi:isolate}
+html[dir=rtl] .strack .sl{direction:rtl}html[dir=rtl] .strack .sl .b,html[dir=rtl] .p .brand{text-align:right;justify-self:start}
+html[dir=rtl] .strack .sl .b{direction:rtl}
+.show{padding-top:clamp(28px,5vw,56px)}
+.fe{margin:6px 0 0;font-size:13px;color:var(--lm-rose)}.f.bad{border-color:var(--lm-rose)}
+details.opt{margin-top:14px;border-block:1px solid var(--line)}details.opt>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--ink);list-style:none}
+details.opt>summary::-webkit-details-marker{display:none}details.opt>summary::after{content:"+";font-size:20px;color:var(--lm-ink-2)}details.opt[open]>summary::after{content:"−"}details.opt[open]{padding-bottom:16px}
 </style>
 <meta name="robots" content="noindex, nofollow">
 <script>window.SHOP_MODE = "wholesale";</script>
@@ -1625,6 +1691,7 @@ a.fby[href]:hover .mnv{color:#fff}
    Until it is there, the parts under the header stay invisible (they keep their place), so nothing the visitor
    already sees jumps when the banners, brands and categories arrive. Never longer than 4 seconds. */
 document.documentElement.classList.add('ld'); setTimeout(function(){ document.documentElement.classList.remove('ld'); }, 4000);
+try { if (parent !== window && parent.LUMIA_PREVIEW && /[?&]preview\b/.test(location.search)) { window.LUMIA_PREVIEW = true; window.SHOP_DATA = JSON.parse(JSON.stringify(parent.LUMIA_PREVIEW.data)); window.STAGE_DATA = parent.LUMIA_PREVIEW.stage; if (STAGE_DATA && STAGE_DATA.first && STAGE_DATA.first.length && !SHOP_DATA.heroImg) window.STAGE_FIRST = { ids: STAGE_DATA.first, cuts: STAGE_DATA.cuts }; document.documentElement.classList.add('stgw'); } } catch (e) { /* a normal visit */ }
 if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s = document.createElement('script'); s.src = 'data.js?v=' + Date.now(); s.async = true; s.id = 'dataJs';
   s.onload = function(){ s.dataset.st = 'ok'; }; s.onerror = function(){ s.dataset.st = 'err'; }; document.head.appendChild(s); })(); }</script>
 <div class="ann" id="ann"><div class="wrap"><span data-t="ann1">التوصيل إلى جميع محافظات مصر، والدفع عند الاستلام</span></div></div>
@@ -1645,7 +1712,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
 </header>
 <div class="appbar" id="appBar" hidden><div class="wrap"><svg class="ab-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M12 7v7M9.2 11.4 12 14.2l2.8-2.8M10.5 18.5h3"/></svg><span class="ab-t" data-t="abT">Get the LUMIA app on your phone</span><button class="ab-btn" id="installBtn4" type="button" data-t="install">Install app</button><button class="ab-x" id="appBarX" type="button" data-ta="abX" aria-label="Hide">×</button></div></div>
 <section class="hero ed" id="top">
-  <div class="hmedia" aria-hidden="true"><img src="../hero-home-2.webp" alt="" width="1080" height="1341" fetchpriority="high"></div>
+  <div class="hmedia" id="stg"><div class="stgi" id="stgi"><img class="sc" src="../hero-home-2.webp" alt="" width="1080" height="1265" fetchpriority="high"></div></div>
   <div class="wrap hero-in">
     <div class="hcopy">
       <span class="eyebrow" data-t="heroEyebrow">مستوردة من المانيا · أصلية 100%</span>
@@ -1662,6 +1729,13 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
 
 <section class="bnr" id="bnr" hidden></section>
 
+<section class="show reveal" id="show" data-ta="showAria" aria-label="منتجات مختارة" hidden>
+  <div class="wrap"><div class="shead"><div><h2 id="showTitle" class="sec-h">اكتشفي منتجاتنا</h2></div><a class="vall" href="#shop" data-a="goSec" data-k="allH" data-t="viewAll">عرض الكل</a></div>
+    <div class="showwrap"><div class="strack" id="strack" dir="ltr"></div>
+      <button class="snav prev" type="button" data-a="strip" data-d="-1" data-ta="prev" aria-label="السابق">‹</button><button class="snav next" type="button" data-a="strip" data-d="1" data-ta="next" aria-label="التالي">›</button></div>
+    <div class="sdots" id="sdots"></div></div>
+</section>
+
 <section class="promise" data-ta="promiseAria" aria-label="لماذا LUMIA"><div class="wrap">
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b data-t="trust1">منتجات أصلية 100%</b><span data-t="pr1">نشتريها بأنفسنا من المتاجر الالمانية</span></div>
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b data-t="trust3">التوصيل إلى جميع محافظات مصر</b><span data-t="pr3">تُحدَّد الرسوم بحسب منطقتك</span></div>
@@ -1669,24 +1743,17 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg><b data-t="trust5">نوفّر أي منتج بطلب خاص</b><button type="button" class="linkish" data-a="special" data-t="pr5">اطلب منتجاً غير موجود</button></div>
 </div></section>
 
+<section class="cats-sec reveal" id="catsSec" data-ta="catsAria" aria-label="الأقسام" hidden>
+  <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
+</section>
+
 <section class="brands" id="brandsSec" data-ta="brandsAria" aria-label="العلامات التجارية">
   <div class="wrap"><h2 class="bh"><span data-t="brandsK">علاماتنا</span><small data-t="brandsH">من dm وRossmann وأشهر العلامات الالمانية والاوروبية</small></h2></div>
   <div class="mqv"><div class="marq" id="marq"></div></div>
 </section>
 
-<section class="cats-sec reveal" id="catsSec" data-ta="catsAria" aria-label="الأقسام" hidden>
-  <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
-</section>
-
 <section class="btiles-sec reveal" id="brandTiles" data-ta="brandsAria" aria-label="العلامات التجارية" hidden>
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="btH">تسوّق حسب العلامة</h2></div></div><div class="btiles" id="btiles"></div></div>
-</section>
-
-<section class="show reveal" id="show" data-ta="showAria" aria-label="منتجات مختارة" hidden>
-  <div class="wrap"><div class="shead"><div><h2 id="showTitle" class="sec-h">اكتشفي منتجاتنا</h2></div><a class="vall" href="#shop" data-a="goSec" data-k="allH" data-t="viewAll">عرض الكل</a></div>
-    <div class="showwrap"><div class="strack" id="strack" dir="ltr"></div>
-      <button class="snav prev" type="button" data-a="slide" data-d="-1" data-ta="prev" aria-label="السابق">‹</button><button class="snav next" type="button" data-a="slide" data-d="1" data-ta="next" aria-label="التالي">›</button></div>
-    <div class="sdots" id="sdots"></div></div>
 </section>
 
 <section class="story" id="storySec" data-ta="storyKick" aria-label="قصتنا" hidden></section>
@@ -1797,6 +1864,7 @@ const I18N = {
     de: 'المانيا', eg: 'مصر', shopNow: 'تسوّق المنتجات', waContact: 'تواصل عبر واتساب',
     trust1: 'منتجات أصلية 100%', trust2: 'شحن مباشر من المانيا', trust3: 'التوصيل إلى جميع محافظات مصر', trust4: 'الدفع عند الاستلام أو InstaPay', trust5: 'نوفّر أي منتج بطلب خاص',
     brandsH: 'منتجات من dm وRossmann وأشهر العلامات الالمانية والاوروبية', brandsAria: 'العلامات التجارية',
+    allCatsN: n => `كل الأقسام (${n})`, allBrandsN: n => `كل العلامات (${n})`, moreN: (a, b) => `عرض المزيد (${a} من ${b})`, badPhone: 'اكتب رقم موبايل صحيح، مثل 01012345678', needAddr: 'اكتب العنوان: المحافظة والمنطقة والشارع', optMore: 'كود خصم أو ملاحظة أو بريد إلكتروني', unsureB: 'أرسلنا طلبك، ولم نتلقَّ تأكيد وصوله بعد', unsureS: 'الاتصال كان ضعيفاً. للاطمئنان، أرسل نسخة من الطلب عبر واتساب. إذا كان الطلب قد وصل فلن يتكرر.', unsureBtn: 'أرسل نسخة عبر واتساب', closest: q => `لم نجد «${q}» بالضبط، وهذه أقرب النتائج`,
     catsH: 'تسوّق حسب القسم', catsAria: 'الأقسام', catCount: n => `${n} منتج`,
     showAria: 'منتجات مختارة', wlTag: 'جواهر الجمال الاوروبي، من المانيا إلى باب بيتك', wlBtn: 'ادخل المتجر', wlFollow: 'تابع LUMIA', wlContact: 'تواصل معنا', wlAria: 'مرحباً بكِ في LUMIA', wlBy: 'تصميم وتطوير الموقع والأنظمة', wlByAria: 'Minova: تصميم وتطوير المواقع والأنظمة — تواصل عبر واتساب',
     storyKick: 'قصتنا', storyH: 'نختار كل منتج بأنفسنا من *المانيا*', storyP: 'LUMIA متجر مصري. نشتري منتجاتنا بأنفسنا من المتاجر الالمانية مثل dm وRossmann، ونشحنها إلى مصر، ثم نوصلها إلى جميع المحافظات. لم تجدي ما تبحثين عنه؟ اطلبيه ونحضره لكِ مع الشحنة القادمة.', storyBtn: 'اعرفي المزيد عنّا', setsH: 'باقات التوفير', setsSub: 'منتجات تُستخدم معاً، بسعر أقل من شرائها منفردة', setsCat: 'مجموعات', setIn: 'تضم: ', setSave: n => `توفير ${n}`, setOf: n => `باقة من ${n} منتجات`, showTitle: 'اكتشفي منتجاتنا', showTitleSale: 'منتجات مختارة وعروض', newH: 'وصل حديثاً',
@@ -1901,6 +1969,7 @@ const I18N = {
     de: 'Germany', eg: 'Egypt', shopNow: 'Shop products', waContact: 'Chat on WhatsApp',
     trust1: '100% original products', trust2: 'Shipped directly from Germany', trust3: 'Delivery all over Egypt', trust4: 'Cash on delivery or InstaPay', trust5: 'Any product on special request',
     brandsH: 'Products from dm, Rossmann and well-known German and European brands', brandsAria: 'Brands',
+    allCatsN: n => `All categories (${n})`, allBrandsN: n => `All brands (${n})`, moreN: (a, b) => `Show more (${a} of ${b})`, badPhone: 'Please write a correct mobile number, like 01012345678', needAddr: 'Please write your address: governorate, area and street', optMore: 'Discount code, note or email', unsureB: 'Your order was sent, but we have no confirmation yet that it arrived', unsureS: 'The connection was weak. To be safe, send a copy of the order on WhatsApp. If it did arrive, it will not be repeated.', unsureBtn: 'Send a copy on WhatsApp', closest: q => `Nothing matches “${q}” exactly. These are the closest`,
     catsH: 'Shop by category', catsAria: 'Categories', catCount: n => `${n} product${n === 1 ? '' : 's'}`,
     showAria: 'Featured products', wlTag: 'European beauty gems, from Germany to your door', wlBtn: 'Enter the store', wlFollow: 'Follow LUMIA', wlContact: 'Contact us', wlAria: 'Welcome to LUMIA', wlBy: 'Website & systems by', wlByAria: 'Minova: websites and systems — chat on WhatsApp',
     storyKick: 'Our story', storyH: 'We pick every product ourselves in *Germany*', storyP: 'LUMIA is an Egyptian shop. We buy our products ourselves from German stores such as dm and Rossmann, ship them to Egypt and deliver to every governorate. Can’t find what you want? Ask, and we’ll bring it with the next shipment.', storyBtn: 'More about us', setsH: 'Saving bundles', setsSub: 'Products made to be used together, for less than buying them one by one', setsCat: 'Sets', setIn: 'Includes: ', setSave: n => `Save ${n}`, setOf: n => `Bundle of ${n} products`, showTitle: 'Discover our products', showTitleSale: 'Featured products & offers', newH: 'New arrivals',
@@ -2218,14 +2287,14 @@ function showStrip(){
   const step = () => { const c = tr.firstElementChild; return c ? c.getBoundingClientRect().width + 14 : 0; };
   const idx = () => Math.round(tr.scrollLeft / (step() || 1));
   tr.onscroll = () => { const i = idx(); document.querySelectorAll('#sdots i').forEach((d, k) => d.classList.toggle('on', k === i)); };
-  A.slide = d => { const max = tr.scrollWidth - tr.clientWidth, n = +d.d || 1; tr.scrollTo({ left: n > 0 && tr.scrollLeft >= max - 4 ? 0 : tr.scrollLeft + n * step(), behavior: 'smooth' }); };
+  A.strip = d => { const max = tr.scrollWidth - tr.clientWidth, n = +d.d || 1; tr.scrollTo({ left: n > 0 && tr.scrollLeft >= max - 4 ? 0 : tr.scrollLeft + n * step(), behavior: 'smooth' }); };
   ['pointerenter', 'pointerdown', 'focusin'].forEach(ev => tr.addEventListener(ev, () => { paused = true; }));
   ['pointerleave', 'focusout'].forEach(ev => tr.addEventListener(ev, () => { paused = false; }));
   tr.addEventListener('pointerup', () => setTimeout(() => { paused = false; }, 4000));
   clearInterval(showTimer);
   if (false) showTimer = setInterval(() => {
     if (paused || document.hidden || U.page || U.sheet || el.getBoundingClientRect().bottom < 0 || el.getBoundingClientRect().top > innerHeight) return;
-    A.slide({ d: 1 });
+    A.strip({ d: 1 });
   }, 3200);
 }
 /* the first of a product's key points, shown as one short line under its name (Aevi-style cards) */
@@ -2246,6 +2315,101 @@ function collage(list, cls, name, eager, n = 4){
 }
 /* category photo uploaded in the app (Settings → catImg = {"العناية بالبشرة": "images/cat-….webp"}), or '' */
 const catPhoto = c => { const m = (D && D.catImg) || {}, k = String(c || '').trim(); return String(m[k] || (k === 'باقات التوفير' ? 'media/cats/bundles.webp' : '')); };   // saving bundles: built-in photo unless one is uploaded
+/* ---------- the podium (first screen) ----------
+   One marble podium that never changes. Three products of one kind stand on it; every few seconds they fade softly into three of the next kind.
+   It is only a display: no price, no button, nothing to tap. A set is shown only when all its pictures are completely loaded, so nothing ever arrives late.
+   stage.json lists the products that have a cut-out photo. The first set is written into the page when it is published (STAGE_FIRST), so it is there at once. */
+const ST = { on: false, cuts: {}, sets: [], at: 0, grp: null, busy: false };
+const ST_EVERY = 5500;
+/* the kinds that take turns, and which products belong (new products join by their name) */
+const ST_KINDS = [
+  [(t, p) => t === 'lips' && p.hex],
+  [(t, p, n) => t === 'faceserum' && !/vitamin ?c/.test(n)],
+  [t => t === 'hairoil' || t === 'hairserum'],
+  [(t, p) => t === 'blush' && p.hex],
+  [(t, p, n) => /vitamin ?c/.test(n) && ['faceserum', 'facemask', 'facecream', 'facewash'].includes(t)],
+  [t => t === 'sun'],
+  [(t, p, n) => t === 'mascara' && /mascara/.test(n)],
+  [(t, p, n) => /parfum|perfume|eau de/.test(n) && t !== 'deo' && t !== 'hairperfume'],
+  [t => t === 'hand']];
+const cutSrc = id => { const f = (ST.cuts[id] || [])[2] || id + '.webp'; return /[:/]/.test(f) ? f : asset('stage/c/' + f); };
+/* the sets of one kind: three that belong together (shades of one product, else the same brand), in stock first */
+function stageSets(pool){
+  const ar = p => ST.cuts[p.id][0] / ST.cuts[p.id][1], out = [];
+  for (const [is] of ST_KINDS) {
+    let left = pool.filter(p => ar(p) <= 1.1 && is((PTYPES[ptype(p)] || [''])[0], p, [p.nameEn, p.name].join(' ').toLowerCase())); const trios = [], take = t => { left = left.filter(x => !t.includes(x)); trios.push(t); };
+    // three shades of one product belong together best; then the same brand and a similar shape
+    const lines = new Map(); left.forEach(p => { if (p.hex && lineKey(p)) lines.set(lineKey(p), [...(lines.get(lineKey(p)) || []), p]); });
+    lines.forEach(l => { const pics = new Set(), d = l.filter(p => !pics.has(p.image) && pics.add(p.image)); for (let i = 0; i + 3 <= d.length && i < 6; i += 3) take(d.slice(i, i + 3)); });
+    while (left.length > 1 && trios.length < 6) {
+      const a = left[0], near = x => (x.brand === a.brand ? 2 : 0) + (x.stock > 0 ? 1 : 0) + (Math.abs(ar(x) - ar(a)) < .15 ? 1 : 0);
+      const mates = left.slice(1).filter(x => x.image !== a.image && (Math.abs(ar(x) - ar(a)) < .4)).map((x, i) => [near(x), -i, x]).sort((x, y) => y[0] - x[0] || y[1] - x[1]).slice(0, 2).map(x => x[2]);
+      if (mates.length === 2 || (mates.length && !trios.length)) take([a, ...mates]); else left = left.slice(1); }
+    const inStock = t => t.filter(p => p.stock > 0).length;
+    trios.sort((x, y) => inStock(y) - inStock(x)); trios.forEach((t, i) => { trios[i] = t.sort((x, y) => (y.stock > 0) - (x.stock > 0)).map(p => p.id); });
+    if (trios.length) out.push({ trios, r: 0 });
+  }
+  return out.length ? out : pool.slice(0, 6).map(p => ({ trios: [[p.id]], r: 0 }));
+}
+async function stageInit(){
+  if (WS || D.heroImg || ST.on || !$('stgi')) return document.documentElement.classList.remove('stgw');   // the owner's own top photo wins
+  const still = () => { const i = document.querySelector('#stgi .sc'); if (i && !ST.grp) i.src = asset('hero-home-2.webp'); document.documentElement.classList.add('stgr'); };   // no podium list: the still picture with products
+  let j = window.STAGE_DATA; if (!j) try { const r = await fetch('stage.json'); if (!r.ok) return still(); j = await r.json(); } catch (e) { return still(); }
+  ST.cuts = j.cuts || {}; ST.on = true;
+  const ok = p => p && ST.cuts[p.id] && p.price && avail(p).can;
+  const pool = D.products.filter(p => ok(p) && !p.isSet).sort((a, b) => (b.stock > 0) - (a.stock > 0) || !!b.was - !!a.was);
+  if (!pool.length) return still();
+  ST.sets = stageSets(pool);
+  const first = (j.first || []).filter(id => ok(byId(id)));   // the opening set, the same one that is written into the page
+  if (first.length === 3) { const S = ST.sets.find(x => x.trios.some(t => t.includes(first[0]))); if (S) { S.trios = [first, ...S.trios.filter(t => !t.some(id => first.includes(id)))]; ST.sets = [S, ...ST.sets.filter(x => x !== S)]; } }
+  if (!ST.grp) await stageShow(ST.sets[0].trios[0]);
+  ST.sets[0].r = 1;
+  if (ST.sets.length < 2 && ST.sets[0].trios.length < 2) return;
+  setTimeout(() => stageLoad(1), 1200);
+  setInterval(async () => {
+    if (ST.busy || document.hidden || U.page || U.list || U.sheet || reduceMotion() || scrollY > innerHeight * .5) return;
+    const i = (ST.at + 1) % ST.sets.length, S = ST.sets[i];
+    ST.busy = true; await stageShow(S.trios[S.r % S.trios.length]); S.r++; ST.at = i; ST.busy = false; stageLoad(i + 1);
+  }, ST_EVERY);
+}
+/* the next set is fetched quietly while the present one stands */
+const stageLoad = i => { const S = ST.sets[i % ST.sets.length]; S.trios[S.r % S.trios.length].forEach(id => { new Image().src = cutSrc(id); }); };
+/* loads and unpacks a picture completely; false when it cannot be shown */
+const picture = src => new Promise(ok => { const i = new Image(); i.onload = () => (i.decode ? i.decode() : Promise.resolve()).then(() => ok(i), () => ok(i)); i.onerror = () => ok(null); setTimeout(() => ok(null), 12000); i.src = src; });
+/* shows a set: first everything is loaded, then the old products fade out and the new ones in, on the same podium */
+async function stageShow(ids){
+  const box = $('stgi'), sc = box.querySelector('.sc');
+  const [pics] = await Promise.all([Promise.all(ids.map(id => picture(cutSrc(id)))), sc.complete ? 0 : new Promise(r => { sc.addEventListener('load', r); sc.addEventListener('error', r); })]);
+  if (pics.some(x => !x)) return document.documentElement.classList.add('stgr');   // a picture is missing: what stands there stays
+  const old = ST.grp, G = document.createElement('div'); G.className = 'pset'; G.setAttribute('aria-hidden', 'true');
+  ids.forEach((id, i) => { const c = ST.cuts[id], el = document.createElement('div'), m = pics[i].cloneNode(); el.className = 'pr'; el.dataset.id = id; el.style.aspectRatio = c[0] + '/' + c[1]; pics[i].alt = m.alt = ''; m.className = 'rf'; el.append(m, pics[i]); G.append(el); });
+  ST.grp = G; if (old) G.style.opacity = 0; box.append(G); stageLay();
+  document.documentElement.classList.add('stgr');
+  if (old) { G.getBoundingClientRect(); G.style.opacity = 1; old.style.opacity = 0; setTimeout(() => old.remove(), 750); }
+}
+/* places the set: the front one in the middle, the others a step behind it, never wider than the marble and never under the headline */
+function stageLay(){
+  const G = ST.grp; if (!G) return;
+  const box = $('stgi'), g = $('stg').getBoundingClientRect(), u = box.getBoundingClientRect().width / 1080, hh = document.querySelector('.hero.ed .hh').getBoundingClientRect(), foot = box.getBoundingClientRect().bottom - .286 * 1265 * u;
+  const top = hh.bottom > g.top && hh.left < g.right - 10 && hh.right > g.left + 10 ? hh.bottom + 4 : g.top + 40, room = Math.min(560, Math.max(210, (foot - top) / (u || 1)));
+  const els = [...G.children], f = 0, wide = e => { const c = ST.cuts[e.dataset.id]; return Math.min(room * c[0] / c[1], 430); };
+  const F = wide(els[f]), sides = els.filter((e, i) => i !== f), off = e => Math.max(118, F / 2 + wide(e) * .8 / 2 - wide(e) * .8 * .16);
+  const half = sides.length ? Math.max(...sides.map(e => off(e) + wide(e) * .4)) : F / 2, k = Math.min(1, 335 / half);
+  els.forEach(e => { const w = wide(e), n = sides.indexOf(e), x = n < 0 ? 0 : (n ? 1 : -1) * off(e) * k, z = n < 0 ? k : k * .8;
+    e.style.width = (w / 10.8).toFixed(2) + '%'; e.style.zIndex = n < 0 ? 3 : 2;
+    e.style.setProperty('--at', `translate(calc(-50% + ${(x / w * 100).toFixed(1)}%),${n < 0 ? 0 : (-2200 / (w * ST.cuts[e.dataset.id][1] / ST.cuts[e.dataset.id][0])).toFixed(1)}%) scale(${z.toFixed(3)})`); });
+}
+{ let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(stageLay, 150); }); }   // phone turned: the size fits again
+/* the opening set, before the product list has arrived */
+function stageFirst(){ const f = window.STAGE_FIRST; if (!f || WS || !$('stgi')) return; ST.cuts = f.cuts; ST.busy = true; stageShow(f.ids).finally(() => { ST.busy = false; }); }
+
+/* a long row of tiles shows the first ones and one button for the rest */
+function foldBox(id, total, keep, label){
+  const box = $(id), old = $(id + 'More'); if (old) old.remove();
+  const open = !!(U.open && U.open[id]); box.classList.toggle('fold', total > keep && !open); box.style.setProperty('--keep', keep);
+  [...box.children].forEach((c, i) => { c.hidden = !open && i >= keep; });
+  if (total > keep && !open) box.insertAdjacentHTML('afterend', `<button type="button" class="morebtn" id="${id}More" data-a="unfold" data-k="${id}">${T(label, total)}</button>`);
+}
 /* homepage sections built from the real catalogue: categories (with a real product photo each), offers, new arrivals, video */
 function renderSections(){
   if (!D || !D.products) return;
@@ -2255,14 +2419,14 @@ function renderSections(){
   const tiles = Object.entries(cats).sort((a, b) => b[1].length - a[1].length).map(([c, list]) => {
     const ph = catPhoto(c), tints = ['#ecdcd8', '#e6ddce', '#dee2dd', '#e8dcd2', '#e3dbe0'];
     return `<a class="ctile${ph ? '' : ' np'}" href="#c-${encodeURIComponent(c)}" data-a="catPage" data-k="${esc(c)}"${ph ? '' : ` style="--c:${tints[c.length % tints.length]}"`}>${ph ? `<span class="cim"><img src="${esc(asset(ph))}" alt="" loading="lazy" decoding="async"></span>` : ''}<span class="ctx"><b dir="auto">${esc(catName(c))}</b><small>${T('catCount', list.length)}</small></span></a>`; });
-  $('catsSec').hidden = tiles.length < 2; $('ctiles').innerHTML = tiles.join('');
+  $('catsSec').hidden = tiles.length < 2; $('ctiles').innerHTML = tiles.join(''); foldBox('ctiles', tiles.length, 6, 'allCatsN');
   // brands: one tile per brand that has products (most products first), with its logo
   const brs = new Map(); ps.forEach(p => { const k = bk(p.brand); if (!k) return; const g = brs.get(k) || { list: [], names: {} }; g.list.push(p); const nm = String(p.brand).trim(); g.names[nm] = (g.names[nm] || 0) + 1; brs.set(k, g); });
   // every brand that has products gets a tile (a new brand appears by itself), most products first
   const bt = [...brs.values()].sort((a, b) => b.list.length - a.list.length).map(g => {
     const name = Object.entries(g.names).sort((a, b) => b[1] - a[1])[0][0];
     return `<a class="btile" href="#b-${encodeURIComponent(name)}" data-a="brandPage" data-k="${esc(name)}"><span class="blg${!brandLogo(name) && name.split(/\s+/).some(w => w.length > 9) ? ' long' : ''}" dir="ltr">${brandMark(name, 'lg')}</span><small>${T('catCount', g.list.length)}</small></a>`; });
-  if ($('brandTiles')) { $('brandTiles').hidden = bt.length < 2; $('btiles').innerHTML = bt.join(''); }
+  if ($('brandTiles')) { $('brandTiles').hidden = bt.length < 2; $('btiles').innerHTML = bt.join(''); foldBox('btiles', bt.length, 12, 'allBrandsN'); }
   document.querySelectorAll('.navSale').forEach(a => { a.hidden = !ps.some(p => p.was && p.price); });
   document.querySelectorAll('.hnav a[data-k=brandTiles],.mnav a[data-k=brandTiles]').forEach(a => { a.hidden = bt.length < 2; });
   // offers banner: only when real discounts exist
@@ -2417,7 +2581,7 @@ function bnrGo(i, dir){
 }
 /* discounts: the old price is shown crossed out; a discount whose end date has passed is ignored */
 const pct = p => p.was && p.price ? Math.round((1 - p.price / p.was) * 100) : 0;
-const discTag = p => pct(p) >= 1 ? `<span class="disc">${T('off', pct(p))}</span>` : '';
+const discTag = p => pct(p) >= 1 ? `<span class="disc" dir="auto">${T('off', pct(p))}</span>` : '';
 const priceHtml = p => `<span class="price${p.was ? ' sale' : ''}">${money(p.price)}<small>${cur()}</small></span>${p.was ? `<span class="was">${money(p.was)} ${cur()}</span>` : ''}`;
 /* ---------- Meta Pixel (only when set in the app; never on the wholesale page) ----------
    measures what visitors coming from the ads do: product opened, added to the order, order sent on WhatsApp */
@@ -2510,7 +2674,7 @@ function start(d){
   if ($('wlSoc')) { $('wlSoc').innerHTML = socialLinks().map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}">${l.icon}</a>`).join(''); $('wlWa').textContent = $('wa').textContent; $('wlWa').href = num ? 'https://wa.me/' + num : '#'; $('wlWa').hidden = !num; }
   Object.keys(cart).forEach(id => { if (!byId(id) || !avail(byId(id)).can) delete cart[id]; });
   store.set(CART_KEY, cart);
-  renderFilters(); renderGrid(); renderCart(); route();
+  renderFilters(); renderGrid(); renderCart(); route(); stageInit();
 }
 /* text that depends on the language and on the shop settings (WhatsApp links, notes, footer) */
 const hasAr = t => /[\u0600-\u06FF]/.test(String(t || ''));
@@ -2533,6 +2697,9 @@ function fillStatic(){
   $('hsoc').hidden = WS || !socs.length;
   setTitle();
 }
+/* the product's own page (made at publishing): WhatsApp and Facebook then show its photo, name and price */
+const slugOf = v => String(v || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'item';
+const shareUrl = p => WS || !p || p.isSet ? location.href : new URL(`${EN() ? 'en/' : ''}p/${slugOf(p.name)}-${String(p.id).slice(0, 5).toLowerCase()}/`, location.origin + location.pathname.replace(/[^/]*$/, '')).href;
 const byId = id => D.products.find(p => p.id === id);
 function imgSrc(u){ u = String(u || ''); if (u.startsWith('drive:')) return 'https://lh3.googleusercontent.com/d/' + u.slice(6) + '=w800'; return u; }
 const pic = (p, cls = '') => p.image
@@ -2630,15 +2797,30 @@ function renderFilters(){
     + sortHtml(U.sort, 'sort');
 }
 /* one filter + sort for every product list. f = { q, cat, brand, av, sort } (empty = no limit) */
-function filterList(src, f){ return oneCard(filterList0(src, f)); }
+function filterList(src, f){ const l = filterList0(src, f), o = oneCard(l); if (l.near) o.near = true; return o; }
+/* search ignores hamza and ة/ه, ى/ي, so «ألمانيا» finds «المانيا»; each product's words are prepared once */
+const fold = t => String(t || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[\u064B-\u0652\u0640]/g, '');
+const SDOC = new WeakMap(), SWORD = new WeakMap();
+function searchDoc(p){ let d = SDOC.get(p); if (d == null) SDOC.set(p, d = fold([p.name, p.nameAr, p.nameEn, ...(p.terms || []), p.brand, p.shade, p.line, p.category, catName(p.category), (D.catEn || {})[p.category] || '', CAT_EN[p.category] || '', p.description, p.en && p.en.description].join(' '))); return d; }
+function searchWords(p){ let w = SWORD.get(p); if (!w) SWORD.set(p, w = [...new Set(fold([p.name, p.nameAr, p.nameEn, ...(p.terms || []), p.brand, p.shade, p.category, CAT_EN[p.category] || ''].join(' ')).split(/[^a-z0-9\u0600-\u06ff]+/).filter(x => x.length > 2))]); return w; }
+/* one or two wrong letters: "mascra" → mascara, "balae" → balea */
+function closeTo(w, list){
+  if (w.length < 4) return list.some(x => x.startsWith(w));
+  const max = w.length < 7 ? 1 : 2;
+  return list.some(x => { x = x.length > w.length + max ? x.slice(0, w.length + (max > 1 ? 1 : 0)) : x; if (Math.abs(x.length - w.length) > max) return false;
+    let a = null, prev = Array.from({ length: x.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= w.length; i++) { const cur = [i]; let low = i; for (let j = 1; j <= x.length; j++) { let v = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (w[i - 1] === x[j - 1] ? 0 : 1)); if (a && j > 1 && w[i - 1] === x[j - 2] && w[i - 2] === x[j - 1]) v = Math.min(v, a[j - 2] + 1); cur[j] = v; if (v < low) low = v; } if (low > max) return false; a = prev; prev = cur; }
+    return prev[x.length] <= max; });
+}
 function filterList0(src, f){
-  /* search ignores hamza and ة/ه, ى/ي, so «المانيا» finds «المانيا» */
-  const fold = t => String(t || '').toLowerCase().replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[\u064B-\u0652\u0640]/g, '');
-  const q = fold(String(f.q || '').trim());
-  let list = src.filter(p => (!f.cat || p.category === f.cat) && (!f.brand || bk(p.brand) === bk(f.brand)) && (!q || fold([p.name, p.nameAr, p.nameEn, ...(p.terms || []), p.brand, p.shade, p.line, p.category, catName(p.category), (D.catEn || {})[p.category] || '', CAT_EN[p.category] || '', p.description, p.en && p.en.description].join(' ')).includes(q)));
+  const q = fold(String(f.q || '').trim()), words = q.split(/\s+/).filter(Boolean);
+  const inScope = p => (!f.cat || p.category === f.cat) && (!f.brand || bk(p.brand) === bk(f.brand));
+  let near = false, list = src.filter(p => inScope(p) && (!q || (d => d.includes(q) || words.every(w => d.includes(w)))(searchDoc(p))));
+  if (!list.length && q.length > 2) { list = src.filter(p => inScope(p) && words.every(w => closeTo(w, searchWords(p)))); near = list.length > 0; }
   if (f.av === 'now') list = list.filter(p => p.stock > 0);
   if (f.av === 'pre') list = list.filter(p => p.stock <= 0 && (p.preorder || p.incoming > 0));
   if (f.av === 'sale') list = list.filter(p => p.was);
+  list.near = near;
   const rank = p => p.stock > 0 ? 0 : p.incoming > 0 ? 1 : p.preorder ? 2 : 3;
   const price = p => p.price || (f.sort === 'low' ? Infinity : -1);
   if (f.sort === 'low') return list.sort((a, b) => price(a) - price(b) || rank(a) - rank(b));
@@ -2673,11 +2855,11 @@ const PMATCH = ['toothpaste', 'floss', 'gum', 'wipes', 'tools', 'dryshampoo', 's
 const ptype = p => { const t = (String(p.nameEn || '') + ' ' + String(p.name || '')).toLowerCase(); const k = PMATCH.find(k => PTYPES.find(x => x[0] === k)[1].test(t)); return k ? PTYPES.findIndex(x => x[0] === k) : 99; };
 const visible = () => filterList(D.products, U);
 /* product cards with group headings (by category, or by brand inside one category) — used by every list */
-function gridHtml(list, f){
+function gridHtml(list, f, max = Infinity){
   const key = f.sort === 'group' ? (!f.cat ? 'category' : !f.brand ? 'brand' : '') : f.sort === 'brand' && !f.brand ? 'brand' : '';
   const counts = {}; if (key) list.forEach(p => { const k = p[key] || ''; counts[k] = (counts[k] || 0) + 1; });
   let last = null;
-  return list.map(p => { const k = key ? (p[key] || '') : null; let h = '';
+  return list.slice(0, max).map(p => { const k = key ? (p[key] || '') : null; let h = '';
     if (key && k !== last && Object.keys(counts).length > 1) h = `<div class="grp" dir="auto">${esc(key === 'category' ? catName(k) || T('other') : k || T('other'))} <small>${counts[k]}</small></div>`;
     last = k; return h + card(p); }).join('');
 }
@@ -2735,7 +2917,8 @@ function renderGrid(){
   const list = visible(), ch = mainChips();
   const head = chipRow(ch, 'unf', 'unfAll', T('showAll')) + `<div class="count" id="cnt" tabindex="-1">${ch.length ? T('countOf', list.length, oneCard(D.products).length) : T('count', list.length)}</div>`;
   if (!list.length) { $('grid').innerHTML = head + specialHtml(U.q.trim()); return; }
-  $('grid').innerHTML = head + `<div class="grid">${gridHtml(list, U)}</div>` + specialHtml('');
+  const fk = [U.q, U.cat, U.av, U.sort].join('|'); if (U.fk !== fk) { U.fk = fk; U.show = 24; }   // a new search or filter starts from the top again
+  $('grid').innerHTML = head + (list.near ? `<div class="note near">${esc(T('closest', U.q.trim()))}</div>` : '') + `<div class="grid">${gridHtml(list, U, U.show)}</div>` + (list.length > U.show ? `<button type="button" class="morebtn" data-a="more">${T('moreN', U.show, list.length)}</button>` : '') + specialHtml('');
 }
 
 /* ---------- cart ---------- */
@@ -2761,7 +2944,7 @@ window.addEventListener('popstate', () => {
   if (U.sheet && ovState() !== 'sheet') doCloseSheet();
   const c = $('chat'); if (c && !c.hidden && ovState() !== 'chat') doChatClose();
 });
-function openSheet(s){ if (!U.sheet) { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } U.sheet = s; renderSheet(); renderCart(); syncLock(); }
+function openSheet(s){ if (!U.sheet) { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
 function closeSheet(){ if (U.sheet && ovState() === 'sheet') history.back(); else doCloseSheet(); }
 function renderSheet(){
   const keep = document.querySelector('.sheet')?.scrollTop;
@@ -2775,10 +2958,10 @@ function cartHtml(){
   const X = `<button class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button>`;
   if (U.placed && ids.length) { U.placed = false; U.sent = false; U.orderNo = ''; U.mailed = false; U.lastMsg = ''; }   // something added after an order: a new order
   if (U.placed) return `<div class="grab"></div><div class="sh-top"><h2>${T('placedTitle')}</h2>${X}</div>
-    <div class="done placed"><span class="ok" aria-hidden="true">✓</span><b>${T('placedB')}</b>${U.orderNo ? `<div class="small" style="margin-top:6px">${tA('orderNo')}: <b dir="ltr">${esc(U.orderNo)}</b></div>` : ''}<div class="small" style="margin-top:6px">${T('placedS')}</div>${U.mailed ? `<div class="small">${tA('mailSent')}</div>` : ''}</div>
-    <button class="cta" data-a="close">${T('newOrder2')}</button>
+    <div class="done placed"><span class="ok" aria-hidden="true">${U.unsure ? '!' : '✓'}</span><b>${T(U.unsure ? 'unsureB' : 'placedB')}</b>${U.orderNo ? `<div class="small" style="margin-top:6px">${tA('orderNo')}: <b dir="ltr">${esc(U.orderNo)}</b></div>` : ''}<div class="small" style="margin-top:6px">${T(U.unsure ? 'unsureS' : 'placedS')}</div>${U.mailed ? `<div class="small">${tA('mailSent')}</div>` : ''}</div>
+    ${U.unsure ? `<button class="cta" data-a="send">${IC.wa} ${T('unsureBtn')}</button><button class="ghost" data-a="close">${T('newOrder2')}</button>` : `<button class="cta" data-a="close">${T('newOrder2')}</button>
     <button class="ghost wa-opt" data-a="send">${IC.wa} ${T('waOpt')}</button>
-    <div class="small" style="text-align:center;margin-top:8px">${T('waOptNote')}</div>`;
+    <div class="small" style="text-align:center;margin-top:8px">${T('waOptNote')}</div>`}`;
   if (!ids.length && !U.sent) return `<div class="grab"></div><div class="sh-top"><h2>${T('order')}</h2>${X}</div><div class="empty"><b>${T('emptyB')}</b>${T('emptyS')}</div>`;
   if (U.sent) return `<div class="grab"></div><div class="sh-top"><span></span>${X}</div>
     <div class="done"><b>${T('sentB')}</b><div class="small">${T('sentS')}</div>${U.orderNo ? `<div class="small" style="margin-top:6px">${tA('orderNo')}: <b dir="ltr">${esc(U.orderNo)}</b></div>` : ''}${U.mailed ? `<div class="small">${tA('mailSent')}</div>` : ''}</div>
@@ -2793,15 +2976,16 @@ function cartHtml(){
     ${(() => { const sv = ids.reduce((a, id) => { const p = byId(id); return a + (p && p.was && p.price ? (p.was - p.price) * cart[id] : 0); }, 0);
       return sv > 0 ? `<div class="sumrows"><div class="r"><span>${T('subtotalN', t.count)}</span><span>${money(t.sum + sv)} ${cur()}</span></div><div class="r save"><span>${T('savingsRow')}</span><span dir="ltr">− ${money(sv)} ${cur()}</span></div></div>` : ''; })()}
     <div class="tot"><span>${T('total')}${t.unpriced ? ` <span class="small">${T('totalNote')}</span>` : ''}</span><span class="price">${money(t.sum)}<small>${cur()}</small></span></div>
-    ${promoHtml()}
     ${later ? `<div class="note">${esc((EN() ? D.preorderNoteEn : D.preorderNote) || T('preNote'))}</div>` : ''}
     <div class="note">${[`<b>${T('deliveryLbl')}</b> ` + esc(noteFor('deliveryNote', 'deliveryNoteEn') || T('delivFee')), `<b>${T('paymentLbl')}</b> ` + esc(noteFor('paymentNote', 'paymentNoteEn') || T('dpPayS'))].join('<br>')}</div>
-    <label class="fl" for="fn">${T('fName')}</label><input class="f" id="fn" data-f="name" value="${esc(form.name)}" autocomplete="name">
-    <label class="fl" for="fp">${T('fPhone')}</label><input class="f" id="fp" data-f="phone" inputmode="tel" dir="ltr" style="text-align:${EN() ? 'left' : 'right'}" value="${esc(form.phone)}" placeholder="01xxxxxxxxx" autocomplete="tel">
-    <label class="fl" for="fa">${T('fAddr')}</label><input class="f" id="fa" data-f="addr" value="${esc(form.addr)}" placeholder="${esc(T('fAddrPh'))}" autocomplete="street-address">
-    ${D.mailUrl && !ACC.user ? `<label class="fl" for="fe">${tA('mailOpt')} <span class="small">${T('optional')}</span></label><input class="f" id="fe" data-f="email" type="email" dir="ltr" inputmode="email" autocomplete="email" value="${esc(form.email || '')}"><div class="small" style="margin-top:4px">${tA('mailHint')}</div>` : ''}
+    <label class="fl" for="fn">${T('fName')}</label><input class="f${U.ferr && U.ferr.fn ? ' bad' : ''}" id="fn" data-f="name" value="${esc(form.name)}" autocomplete="name">${U.ferr && U.ferr.fn ? `<p class="fe" id="fnE" role="alert">${esc(U.ferr.fn)}</p>` : ''}
+    <label class="fl" for="fp">${T('fPhone')}</label><input class="f${U.ferr && U.ferr.fp ? ' bad' : ''}" id="fp" data-f="phone" inputmode="tel" dir="ltr" style="text-align:${EN() ? 'left' : 'right'}" value="${esc(form.phone)}" placeholder="01xxxxxxxxx" autocomplete="tel">${U.ferr && U.ferr.fp ? `<p class="fe" id="fpE" role="alert">${esc(U.ferr.fp)}</p>` : ''}
+    <label class="fl" for="fa">${T('fAddr')}</label><input class="f${U.ferr && U.ferr.fa ? ' bad' : ''}" id="fa" data-f="addr" value="${esc(form.addr)}" placeholder="${esc(T('fAddrPh'))}" autocomplete="street-address">${U.ferr && U.ferr.fa ? `<p class="fe" id="faE" role="alert">${esc(U.ferr.fa)}</p>` : ''}
     ${accOn() && !ACC.user ? `<button type="button" class="tbtn accnudge" data-a="acct">${ICA.user} ${tA('nudge')}</button>` : ''}
-    <label class="fl" for="fo">${T('fNotes')} <span class="small">${T('optional')}</span></label><textarea class="f" id="fo" data-f="notes" rows="2">${esc(form.notes)}</textarea>
+    <details class="opt" id="optBox" ${U.opt || promoNow() || form.notes ? 'open' : ''}><summary>${T('optMore')}</summary>
+    ${promoHtml()}
+    ${D.mailUrl && !ACC.user ? `<label class="fl" for="fe">${tA('mailOpt')} <span class="small">${T('optional')}</span></label><input class="f" id="fe" data-f="email" type="email" dir="ltr" inputmode="email" autocomplete="email" value="${esc(form.email || '')}"><div class="small" style="margin-top:4px">${tA('mailHint')}</div>` : ''}
+    <label class="fl" for="fo">${T('fNotes')} <span class="small">${T('optional')}</span></label><textarea class="f" id="fo" data-f="notes" rows="2">${esc(form.notes)}</textarea></details>
     ${D.mailUrl ? `<button class="cta" data-a="place" ${U.placing ? 'disabled' : ''}>${U.placing ? T('placing') : T('place')}</button>
     <div class="small" style="text-align:center;margin-top:10px">${T('placeNote')}</div>
     ${U.placeErr ? `<div class="note" style="margin-top:10px">${T('placeErr')}</div><button class="ghost wa-opt" data-a="send">${IC.wa} ${T('sendWaAlt')}</button>` : ''}`
@@ -2867,7 +3051,10 @@ function rangeSibs(p){
 function pageHtml(){
   const p = byId(U.page), a = avail(p), q = cart[p.id] || 0, t = totals();
   const imgs = (p.images && p.images.length ? p.images : (p.image ? [p.image] : []));
-  const slides = imgs.length ? imgs.map((u, i) => `<img src="${esc(imgSrc(u))}" alt="${esc(pName(p))} – ${T('photoN', i + 1)}" ${i ? 'loading="lazy"' : ''}>`).join('') : `<div class="noimg">${esc(p.brand || 'LUMIA')}</div>`;
+  const cut = ST.on && !D.noPodium && ST.cuts[p.id], inn = cut && lastPage !== p.id;   // products with a cut-out photo stand on the podium
+  const onStage = () => { const [w, h] = cut, k = Math.min(560 / w, 690 / h);
+    return `<div class="scn${inn ? ' in' : ''}"><div class="stgi"><img class="sc" src="${esc(asset('hero-scene.webp'))}" alt=""><div class="pr" style="width:${(w * k / 10.8).toFixed(2)}%;aspect-ratio:${w}/${h}"><img class="rf" src="${esc(cutSrc(p.id))}" alt="" aria-hidden="true"><img src="${esc(cutSrc(p.id))}" alt="${esc(pFull(p))}"></div></div></div>`; };
+  const slides = imgs.length ? imgs.map((u, i) => !i && cut ? onStage() : `<img src="${esc(imgSrc(u))}" alt="${esc(pName(p))} – ${T('photoN', i + 1)}" ${i ? 'loading="lazy"' : ''}>`).join('') : `<div class="noimg">${esc(p.brand || 'LUMIA')}</div>`;
   const up = unitPrice(p), rel = related(p);
   const delivery = a.k === 'in' ? T('dIn')
     : a.k === 'way' ? T('dWay')
@@ -3269,6 +3456,26 @@ function renderHearts(){
 /* order number shown in the WhatsApp message, the account and the email */
 const newOrderNo = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return `LUM-${String(d.getFullYear()).slice(2)}${p(d.getMonth() + 1)}${p(d.getDate())}-${Math.floor(1000 + Math.random() * 9000)}`; };
 
+/* Send the order and read the shop's answer. 'yes' / 'mail' = it is kept, 'no' = it is not (the basket stays), 'maybe' = it left, but no answer came back.
+   A second try uses the same order number, and the shop keeps an order number only once, so nothing is ever doubled. */
+let triedNo = '';
+async function postOrder(no, body){
+  const go = async (mode, ms) => { const c = new AbortController(), t = setTimeout(() => c.abort(), ms);
+    try { const r = await fetch(D.mailUrl, { method: 'POST', mode, keepalive: true, signal: c.signal, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body }); return mode === 'cors' ? { ok: r.ok, t: (await r.text()).trim() } : null; } finally { clearTimeout(t); } };
+  const again = triedNo === no;
+  try {
+    const r = await go('cors', 30000);
+    if (r.ok && r.t === 'sent') return 'mail';
+    if (r.ok && /^(ok|daily limit|address limit)$/.test(r.t)) return 'yes';
+    if (r.ok && r.t === 'seen' && again) return 'yes';
+    if (!r.ok || !/^(seen|full|bad order|no items)$/.test(r.t)) triedNo = no;
+    return 'no';
+  } catch (e) {
+    triedNo = no; if (navigator.onLine === false) return 'no';
+    try { await go('no-cors', 20000); return 'maybe'; } catch (e2) { return 'no'; }
+  }
+}
+
 /* after "Send on WhatsApp": keep the order in the account, save the details, ask for the email confirmation */
 async function accAfterSend(no){
   let sentOk = !D.mailUrl;
@@ -3284,13 +3491,9 @@ async function accAfterSend(no){
     const okMail = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail || '');
     let idToken = '';
     try { if (ACC.user && okMail) idToken = await ACC.user.getIdToken(); } catch (e) { /* send as guest */ }
-    try {
-      // a simple request (no custom headers), so the browser sends it straight to the Google script; keepalive: it still goes if WhatsApp takes over the screen
-      sentOk = false; await fetch(D.mailUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify({ v: 2, wholesale: WS ? 1 : 0, idToken, email: idToken || !okMail ? '' : mail, lang: EN() ? 'en' : 'ar', no, name: form.name.trim().slice(0, 60), phone: form.phone.trim().slice(0, 30),
-          addr: form.addr.trim().slice(0, 300), notes: [...setMarks, String(form.notes || '').trim()].filter(Boolean).join(' ').slice(0, 300), items: mailItems.map(i => ({ id: i.id, qty: i.qty, name: WS ? String(i.name || '').slice(0, 80) : undefined })), promo: (pr && pr.code) || '' }) });
-      sentOk = true; if (okMail) U.mailed = true;
-    } catch (e) { /* not sent: the customer is told and can send it on WhatsApp */ }
+    const how = await postOrder(no, JSON.stringify({ v: 2, wholesale: WS ? 1 : 0, idToken, email: idToken || !okMail ? '' : mail, lang: EN() ? 'en' : 'ar', no, name: form.name.trim().slice(0, 60), phone: form.phone.trim().slice(0, 30),
+          addr: form.addr.trim().slice(0, 300), notes: [...setMarks, String(form.notes || '').trim()].filter(Boolean).join(' ').slice(0, 300), items: mailItems.map(i => ({ id: i.id, qty: i.qty, name: String(i.name || (byId(i.id) || {}).name || '').slice(0, 80), price: WS ? undefined : +(byId(i.id) || {}).price || 0 })), promo: (pr && pr.code) || '', seen: total }));
+    sentOk = how !== 'no'; U.unsure = how === 'maybe'; if (how === 'mail') U.mailed = true;
   }
   if (ACC.user && ACC.fb) {
     const F = ACC.fb.F;
@@ -3303,6 +3506,12 @@ async function accAfterSend(no){
   return sentOk;
 }
 
+/* an Egyptian mobile (typed in any usual way, Arabic digits too), or a number with a country code; '' = not a phone number */
+function phoneOk(v){
+  let t = String(v || '').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[^\d+]/g, '');
+  const eg = /^(?:\+?20|0020)?0?(1[0125]\d{8})$/.exec(t); if (eg) return '0' + eg[1];
+  return /^(\+|00)[1-9]\d{7,14}$/.test(t) && !/^(\+|00)20/.test(t) ? t : '';
+}
 const A = {
   inc: (d, el) => { const first = !cart[d.id], fx = first && !U.sheet ? flyFrom(el) : null; setQty(d.id, (cart[d.id] || 0) + 1); if (first && cart[d.id] && !U.sheet) { toast(T('added')); flyTo(fx); } },
   enterStore: () => { const w = $('welcome'); try { sessionStorage.setItem('lumia_in', '1'); } catch (e) {} if (!w || w.hidden) return;
@@ -3319,7 +3528,9 @@ const A = {
   back: () => { if (U.fromGrid) { U.fromGrid = false; history.back(); } else { history.replaceState(null, '', location.pathname + location.search); route(); } },
   // header: jump to a homepage section (below the sticky header), the search box, the top
   goSec: (d, el, e) => { if (e) e.preventDefault(); const t = $(d.k); if (t && !t.hidden) t.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' }); },
-  goSearch: () => { const q = $('q'); $('allH').scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'start' }); setTimeout(() => q && q.focus({ preventScroll: true }), reduceMotion() ? 0 : 450); },
+  unfold: d => { (U.open = U.open || {})[d.k] = true; const b = $(d.k + 'More'); if (b) b.remove(); const kids = [...$(d.k).children], first = kids.find(c => c.hidden); kids.forEach(c => { c.hidden = false; }); if (first) first.focus({ preventScroll: true }); },
+  more: () => { const n = U.show; U.show += 24; renderGrid(); const c = document.querySelectorAll('#grid .p')[n]; const a = c && c.querySelector('.nm a'); if (a) a.focus({ preventScroll: true }); },
+  goSearch: () => { const q = $('q'); $('allH').scrollIntoView({ behavior: 'auto', block: 'start' }); if (q) q.focus({ preventScroll: true }); },
   goTop: (d, el, e) => { if (e) e.preventDefault(); scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' }); },
   vplay: () => { const v = $('vidSec').querySelector('video'); if (!v) return; v.controls = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); },
   special: () => { const el = $('special'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' }); },
@@ -3349,7 +3560,7 @@ const A = {
   v3d: () => { U.v3 = U.v3 === U.page ? null : U.page; renderPage(); },
   slide: d => { const tr = $('track'); tr.scrollTo({ left: tr.clientWidth * +d.i, behavior: 'smooth' }); },
   share: async () => {
-    const p = byId(U.page), url = location.href;
+    const p = byId(U.page), url = shareUrl(p);
     try { if (navigator.share) { await navigator.share({ title: pName(p) + ' · LUMIA', url }); return; } } catch (e) { return; }
     try { await navigator.clipboard.writeText(url); toast(T('copied')); } catch (e) { toast(url); }
   },
@@ -3440,8 +3651,13 @@ const A = {
   /* the website order: it reaches the shop at once (the shop's order script), then a clear "received" page; WhatsApp is only an optional copy */
   place: async () => {
     if (U.placing) return;
-    if (!form.name.trim()) { toast(T('needName')); $('fn')?.focus(); return; }
-    if (String(form.phone || '').replace(/\D/g, '').length < 8) { toast(T('needPhone')); $('fp')?.focus(); return; }
+    if (window.LUMIA_PREVIEW) { toast(EN() ? 'Preview: no order is sent' : 'معاينة فقط: لا يُرسل أي طلب'); return; }
+    U.ferr = {};
+    if (form.name.trim().length < 2) U.ferr.fn = T('needName');
+    const tel = phoneOk(form.phone); if (!tel) U.ferr.fp = String(form.phone || '').trim() ? T('badPhone') : T('needPhone'); else form.phone = tel;
+    if (!WS && form.addr.trim().length < 8) U.ferr.fa = T('needAddr');
+    const bad = Object.keys(U.ferr)[0];
+    if (bad) { renderSheet(); const el = $(bad); if (el) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'center', behavior: reduceMotion() ? 'auto' : 'smooth' }); } return; }
     if (!Object.keys(cart).length) { toast(T('emptyOrder')); return; }
     store.set('lumia_me', form);
     if (!U.orderNo) U.orderNo = newOrderNo();
@@ -3456,6 +3672,7 @@ const A = {
     try { document.querySelector('.sheet').scrollTop = 0; } catch (e) { /* ignore */ }
   },
   send: () => {
+    if (window.LUMIA_PREVIEW) { toast(EN() ? 'Preview: no order is sent' : 'معاينة فقط: لا يُرسل أي طلب'); return; }
     if (U.placed && U.lastMsg) {   // the order is already with the shop: WhatsApp only sends a copy
       window.open('https://wa.me/' + String(D.whatsapp || '').replace(/\D/g, '') + '?text=' + encodeURIComponent(U.lastMsg), '_blank'); return; }
     if (!form.name.trim()) { toast(T('needName')); $('fn')?.focus(); return; }
@@ -3556,7 +3773,9 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { if (U.sheet) closeSheet(); else if (U.page) A.back(); else if (U.list) A.lback(); }
 });
+document.addEventListener('toggle', e => { if (e.target.id === 'optBox') U.opt = e.target.open; }, true);
 document.addEventListener('input', e => { const f = e.target.dataset.f; if (f) form[f] = e.target.value;
+  if (f && U.ferr && U.ferr[e.target.id]) { delete U.ferr[e.target.id]; e.target.classList.remove('bad'); const m = $(e.target.id + 'E'); if (m) m.remove(); }
   if (e.target.id === 'lq' && U.list) { U.list.q = e.target.value; listGrid(); } });   // search inside a category/brand page
 $('q').addEventListener('input', e => { U.q = e.target.value; renderGrid(); listTop(); });
 document.addEventListener('change', e => { if (e.target.id === 'sort') { U.sort = e.target.value; renderGrid(); listTop(); } if (e.target.id === 'lsort' && U.list) { U.list.sort = e.target.value; listGrid(); } });
@@ -3586,7 +3805,7 @@ const standalone = () => ['standalone', 'fullscreen', 'minimal-ui', 'window-cont
 const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const inAppBrowser = /FBAN|FBAV|Instagram|WhatsApp|Line\//i.test(navigator.userAgent);
 const markInstalled = () => { store.set(INSTALLED_KEY, Date.now()); showInstall(false); };
-if (!WS && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if (!WS && !window.LUMIA_PREVIEW && 'serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 if (!WS && standalone()) store.set(INSTALLED_KEY, Date.now());
 window.addEventListener('beforeinstallprompt', e => {
   e.preventDefault(); installEvt = e;
@@ -3642,6 +3861,7 @@ $('goShop').addEventListener('click', e => { e.preventDefault(); $('allH').scrol
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 })();
 applyLang();
+stageFirst();
 load();
 </script>
 </body>
