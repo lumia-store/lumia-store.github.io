@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-28.3"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-28.5"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2110,6 +2110,39 @@ html[dir=rtl] .fxd .pn{transform:translateX(102%)}html[dir=ltr] .fxd .pn{transfo
 @media (prefers-reduced-motion:reduce){.fxd .pn,.fxd .sc{transition:none}}
 #filters .cats{margin:0!important;padding:0!important;overflow-x:auto;scrollbar-width:none}
 @media (min-width:1000px){#filters,#lpf{align-items:center}.fbar .sortw{margin:0!important}#gx:not([hidden]){top:186px;max-height:calc(100vh - 200px)}}
+/* ---- customer reviews and product videos ---- */
+.st{display:inline-block;width:5.5em;height:1.1em;flex:none;--d:90deg;background:linear-gradient(var(--d),var(--lq) var(--v),#E4D9E0 var(--v));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z'/%3E%3C/svg%3E") 0 50%/1.1em 1.1em repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z'/%3E%3C/svg%3E") 0 50%/1.1em 1.1em repeat-x;font-size:15px}html[dir=rtl] .st{--d:270deg}.st.one{width:1.1em}
+.rtg{position:absolute;bottom:0;inset-inline-start:0;display:inline-flex;align-items:center;gap:4px;background:#fff;border-radius:999px;padding:3px 8px 3px 6px;font:500 12px/1.4 var(--f-num);color:var(--ink);pointer-events:none;font-variant-numeric:tabular-nums}.rtg .st{font-size:12px}.rtg b{font-weight:500}.rtg small{font-size:11.5px;color:var(--ink2)}
+.rtl{display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:0;min-height:44px;margin:2px 0 0;cursor:pointer;font:400 14px/1 var(--f-body);color:var(--ink2)}.rtl b{font:500 15px/1 var(--f-num);color:var(--ink)}.rtl span:last-child{text-decoration:underline;text-underline-offset:4px}
+.pdp .related.revs,.pdp .related.pvid{margin-top:56px}.revs h2,.pvid h2{font-size:30px!important;line-height:1.4!important;margin:0 0 18px!important}
+.revs.none{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;background:var(--mist);border-radius:28px;padding:28px 24px!important}.revs.none>div{flex:1 1 260px}.revs.none h2{font-size:25px!important;margin:0 0 6px!important}.revs.none p{margin:0;color:var(--ink2);font-size:14.5px;line-height:1.75}@media (max-width:899px){.pdp .revs.none{margin-inline:20px!important}}
+.rvbtn{border:0;border-radius:999px;background:var(--ch);color:#fff;font:500 15px/1.2 var(--f-body);min-height:50px;padding:0 26px;cursor:pointer;transition:transform .2s var(--go)}.rvbtn:active{transform:scale(.97)}
+.rvs{display:grid;gap:18px;align-items:center}.rva{display:flex;align-items:center;gap:16px}.rva>b{font:300 64px/1 var(--f-num);letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}.rva .st{font-size:20px;display:block;margin-bottom:6px}.rva small{font-size:13.5px;color:var(--ink2)}
+.rvd{display:grid;gap:0}.rvd button{display:grid;grid-template-columns:12px 15px 1fr 28px;align-items:center;gap:8px;min-height:32px;border:0;background:none;padding:0;cursor:pointer;color:var(--ink);font:400 13.5px/1 var(--f-num)}.rvd button:disabled{cursor:default;color:var(--ink2)}.rvd .st{font-size:13px}.rvd u{display:block;height:8px;border-radius:8px;background:var(--mist);overflow:hidden;text-decoration:none}.rvd s{display:block;height:100%;border-radius:8px;background:var(--ch)}.rvd button[aria-pressed=true]{font-weight:600}.rvd .num:last-child{text-align:end;color:var(--ink2)}
+@media (min-width:900px){.rvs{grid-template-columns:auto minmax(260px,420px) auto;gap:56px;justify-content:start}}
+.rvph{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:22px -20px 0;padding:0 20px}.rvph button,.rvp{border:0;padding:0;background:var(--mist);border-radius:18px;overflow:hidden;cursor:pointer;flex:none;width:92px;height:92px}.rvph img,.rvp img{width:100%;height:100%;object-fit:cover;display:block}
+.rvf{margin-top:18px!important;display:inline-flex;align-items:center;gap:8px;cursor:pointer}.rvf svg{width:14px;height:14px}
+.rvl{margin-top:14px}.rvi{padding:20px 0;border-top:1px solid var(--hair)}.rvi:first-child{border-top:0}.rvh{display:flex;justify-content:space-between;align-items:center;gap:12px}.rvh small{font-size:12.5px;color:var(--ink2)}.rvb{display:flex;gap:14px;align-items:flex-start;margin-top:10px}.rvt{flex:1;min-width:0}.rvt p{margin:0 0 10px;font-size:15.5px;line-height:1.8;color:var(--ink);overflow-wrap:anywhere;white-space:pre-line}
+.rvw{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--ink2)}.rvw b{font-weight:500;color:var(--ink)}.rvv{color:#1F6B47;display:inline-flex;align-items:center;gap:5px;font-size:12.5px}.rvv::before{content:"";width:9px;height:5px;border:solid currentColor;border-width:0 0 1.7px 1.7px;transform:translateY(-2px) rotate(-45deg)}
+.rvr{margin-top:14px;background:var(--mist);border-radius:18px;padding:14px 18px}.rvr b{font-weight:500;font-size:13px;color:var(--ch)}.rvr p{margin:4px 0 0;font-size:14.5px;line-height:1.75}.rvn{font-size:12.5px;line-height:1.7;color:var(--ink2);margin:14px 0 0}
+@media (min-width:900px){.rvl{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}.rvi:nth-child(2){border-top:0}}
+.hrev,.hvid{padding:72px 0 0}@media (min-width:900px){.hrev,.hvid{padding-top:120px}}.hrs{display:inline-flex;align-items:center;gap:8px;margin-top:6px}.hrs b{font:500 14px/1 var(--f-num);color:var(--ink)}
+.hrt,.vtr{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:0 var(--edge,20px) 4px;scroll-padding-inline:var(--edge,20px)}.hrt::-webkit-scrollbar,.vtr::-webkit-scrollbar,.rvph::-webkit-scrollbar{display:none}@media (min-width:1240px){.hrt,.hvid .vtr{padding-inline:calc((100vw - 1200px)/2)}}
+.hrc{flex:0 0 min(80vw,320px);scroll-snap-align:start;background:var(--mist);border-radius:28px;padding:22px;display:flex;flex-direction:column;color:var(--ink);text-decoration:none}.hrc .st{font-size:16px}.hrc p{margin:12px 0 14px;font-size:16px;line-height:1.8;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}.hrp{margin:-22px -22px 18px;height:230px;border-radius:28px 28px 0 0;overflow:hidden}.hrp img{width:100%;height:100%;object-fit:cover;display:block}
+.hrw{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:13px}.hrw b{font-weight:500}.hrx{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:12px}.hrx img{width:54px;height:54px;border-radius:14px;background:#fff;object-fit:contain;flex:none}.hrx>span{min-width:0;display:grid;font-size:13px;line-height:1.5}.hrx span span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hrx small{color:var(--ink2);font-size:12px}
+.vc{flex:0 0 138px;scroll-snap-align:start;min-width:0;display:grid;align-content:start}.vc b{font:500 12px/1.5 var(--f-num);color:var(--ink2);margin-top:10px}.vc small{font-size:13px;line-height:1.5;color:var(--ink);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.pvid .vc small{margin-top:8px;color:var(--ink2);-webkit-line-clamp:1}@media (min-width:900px){.vc{flex-basis:190px}}
+.vt{border:0;padding:0;background:none;cursor:pointer;display:block;width:100%}.vi{position:relative;display:block;aspect-ratio:9/15;border-radius:24px;overflow:hidden;background:var(--ch)}.vi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--go)}.vi.own{background:var(--mist)}.vi.own img{object-fit:contain;padding:14px;mix-blend-mode:multiply}.vi i{position:absolute;inset-inline-start:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--ch);display:grid;place-items:center}.vi i svg{width:22px;height:22px}@media (hover:hover){.vt:hover .vi img{transform:scale(1.04)}}
+.pdp .pvid .vtr{margin-inline:-20px;padding-inline:20px}
+.vsh{margin-bottom:12px}.vsh small{font-size:13.5px;color:var(--ink2);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.vf{position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--ink)}.vf.tall{aspect-ratio:9/16;height:min(62vh,640px);width:auto;max-width:100%;margin:0 auto}.vf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vpr{display:flex;align-items:center;gap:12px;margin-top:14px}.vpr a{display:flex;align-items:center;gap:12px;flex:1;min-width:0;color:var(--ink);text-decoration:none}.vpr img{width:60px;height:60px;border-radius:16px;object-fit:contain;background:#fff;flex:none}.vpr a>span{min-width:0;display:grid;gap:2px}.vpr b{font-weight:400;font-size:14.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vpr .ctl{flex:0 0 118px}.vpr .add{position:static!important;display:grid;place-items:center;width:100%!important;height:46px!important;border:0!important;border-radius:999px!important;background:var(--ch)!important;color:#fff!important;box-shadow:none!important;opacity:1!important;transform:none!important}.vpr .step{position:static!important;width:100%!important;height:46px!important;border-radius:999px!important;background:var(--ch)!important;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 4px}.vpr .step button{width:40px;height:44px;border:0;background:none;color:#fff;font-size:20px;cursor:pointer}.vpr .step b{font-weight:500}
+.vno{font-size:12.5px;line-height:1.7;color:var(--ink2);margin:14px 0 0}.vno a{color:var(--ch)}
+.rphi{width:100%;max-height:62vh;object-fit:contain;border-radius:22px;background:var(--mist);display:block}
+.rfs{margin:0 0 12px;color:var(--ink2);font-size:14.5px}.rfp{display:flex;align-items:center;gap:14px;width:100%;border:0;background:var(--mist);border-radius:22px;padding:12px;text-align:start;cursor:pointer;margin-bottom:8px;color:var(--ink);font-family:inherit}.rfp img{width:64px;height:64px;border-radius:14px;background:#fff;object-fit:contain;flex:none}.rfp span{flex:1;min-width:0;display:grid}.rfp small{font-size:12.5px;color:var(--ink2);text-align:start}html[dir=rtl] .rfp small{text-align:right}.rfp b{font-weight:400;font-size:15px;line-height:1.5}.rfp em{font-style:normal;font-size:12.5px;color:#1F6B47}.rfp:disabled{opacity:.6;cursor:default}.rfp.as{background:none;padding:0;cursor:default}
+.rfst{display:flex;justify-content:center;gap:2px;margin:18px 0 0}.rfst button{border:0;background:none;padding:6px;width:56px;height:56px;cursor:pointer}.rfst i{display:block;width:100%;height:100%;background:#E4D9E0;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z'/%3E%3C/svg%3E") 50%/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z'/%3E%3C/svg%3E") 50%/contain no-repeat;transition:background .15s,transform .25s var(--go)}.rfst .on i{background:var(--lq);transform:scale(1.06)}.rfst button:focus-visible{outline:2px solid var(--ch);border-radius:14px}
+.rfw{text-align:center;margin:2px 0 14px;font-size:15px;color:var(--ink2);min-height:26px}.rfh{margin:6px 2px 0;font-size:12.5px;line-height:1.6;color:var(--ink2)}
+.rfpic{margin:14px 0 4px}.rfpic label{display:flex;align-items:center;gap:14px;border:1.5px dashed #CDBFC8;border-radius:20px;padding:14px 18px;cursor:pointer;position:relative;color:var(--ch)}.rfpic input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;min-height:0!important}.rfpic label svg{width:30px;height:30px;flex:none}.rfpic b{display:block;font-weight:500;font-size:15px}.rfpic small{font-size:13px;color:var(--ink2)}.rfpic label:focus-within{outline:2px solid var(--ch)}.rfim{position:relative;display:inline-block}.rfim img{width:128px;height:128px;object-fit:cover;border-radius:20px;display:block}.rfim button{position:absolute;top:-8px;inset-inline-end:-8px;width:40px;height:40px;border-radius:50%;border:3px solid #fff;background:var(--ch);color:#fff;display:grid;place-items:center;cursor:pointer}.rfim svg{width:14px;height:14px}
+.hp{position:absolute!important;inset-inline-start:0;width:1px!important;height:1px!important;min-height:0!important;opacity:0;pointer-events:none;padding:0!important}.rfok{margin:16px 0 14px;align-items:flex-start!important;padding:6px 0}.rfok span{font-size:13.5px;line-height:1.7}.sheet .rfok input{min-height:0!important}
+@media (prefers-reduced-motion:reduce){.vi img,.rfst i,.rvbtn{transition:none}}
 /* end of LIGHT */
 </style>
 </head>
@@ -2165,6 +2198,8 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
 </section>
 
+<section class="hvid reveal" id="hvid" hidden></section>
+
 <section class="bnr" id="bnr" hidden></section>
 
 <section class="promise" data-ta="promiseAria" aria-label="لماذا LUMIA"><div class="wrap">
@@ -2182,6 +2217,8 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
 <section class="btiles-sec reveal" id="brandTiles" data-ta="brandsAria" aria-label="العلامات التجارية" hidden>
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="btH">تسوّق حسب العلامة</h2></div></div><div class="btiles" id="btiles"></div></div>
 </section>
+
+<section class="hrev reveal" id="hrev" hidden></section>
 
 <section class="story" id="storySec" data-ta="storyKick" aria-label="قصتنا" hidden></section>
 
@@ -2345,6 +2382,11 @@ const I18N = {
     promoMin: (m, more) => `يُطبَّق هذا الكود على الطلبات بقيمة ${m} ج.م أو أكثر — أضف منتجات بقيمة ${more} ج.م لتحصل على الخصم`,
     promoFixed: v => `خصم ${v} ج.م`, promoPct: (v, max) => `خصم ${v}%${max ? ' (بحد أقصى ' + max + ' ج.م)' : ''}`,
     discount: 'الخصم', afterDisc: 'الإجمالي بعد الخصم', promoEnter: 'اكتب كود الخصم أولاً', promoDone: v => `تم تطبيق الخصم: ${v} ج.م`, promoSaved: 'تم حفظ الكود',
+    rvH: 'آراء العملاء', rvHome: 'آراء عملائنا', rvN: n => n === 1 ? 'تقييم واحد' : n === 2 ? 'تقييمان' : n < 11 ? `${n} تقييمات` : `${n} تقييماً`, rvOf: (a, n) => `${a} من 5، ${n}`, rvStar: n => `${n} من 5 نجوم`, rvW: 'اكتب تقييمك', rvFirst: 'هل جربت هذا المنتج؟', rvFirstS: 'كن أول من يشارك رأيه. نجومك وكلماتك وصورتك تساعد غيرك على الاختيار.',
+    rvV: 'شراء مؤكد', rvReply: 'رد LUMIA', rvMore: n => `عرض كل التقييمات (${n})`, rvAll: 'كل التقييمات', rvOnly: n => `${n} نجوم`, rvNote: 'نقرأ كل تقييم قبل ظهوره، ونستبعد الإساءة والبيانات الخاصة وما لا يتعلق بالمنتج.', rvPic: 'صورة من عميل', rvSee: 'شاهد المنتج', rvNone: 'لا توجد تقييمات بهذا العدد من النجوم.',
+    rfH: 'ما رأيك في المنتج؟', rfPick: 'ما رأيك في طلبك؟', rfPickS: 'اختر المنتج الذي تريد تقييمه.', rfTap: 'اضغط على النجوم', rfW: ['سيئ', 'أقل من المتوقع', 'جيد', 'جيد جداً', 'ممتاز'], rfT: 'اكتب رأيك', rfTph: 'ما الذي أعجبك؟ وما الذي لم يعجبك؟ ولمن تنصح به؟', rfP: 'أضف صورة', rfPs: 'للمنتج أو للنتيجة', rfPx: 'إزالة الصورة', rfN: 'اسمك', rfNs: 'يظهر الاسم الأول وأول حرف من اسم العائلة فقط', rfF: 'رقم الهاتف', rfFs: 'لا يظهر لأحد، نستخدمه فقط لتأكيد أنك اشتريت المنتج', rfOk: 'أوافق على عرض تقييمي واسمي الأول وصورتي على موقع LUMIA.', rfGo: 'إرسال التقييم', rfBusy: 'جارٍ الإرسال…',
+    rfE1: 'اختر عدد النجوم أولاً', rfE2: 'اكتب اسمك', rfE3: 'نحتاج إلى موافقتك لعرض التقييم', rfE4: 'تعذّر فتح هذه الصورة. جرّب صورة أخرى.', rfFail: 'لم يصل التقييم. تحقق من الإنترنت ثم حاول مرة أخرى، ما كتبته ما زال محفوظاً.', rfFull: 'وصلتنا تقييمات كثيرة اليوم. حاول مرة أخرى غداً من فضلك.', rfDone: 'شكراً لك', rfDoneS: 'وصلنا تقييمك، وسيظهر على الموقع بعد مراجعته.', rfNoPic: 'وصل تقييمك، لكن تعذّر حفظ الصورة.', rfNext: 'قيّم منتجاً آخر من طلبك', rfClose: 'تم', rfDoneTag: 'تم التقييم ✓',
+    vdH: 'شاهد المنتج على الطبيعة', vdHome: 'شاهد المنتجات على الطبيعة', vdHomeS: 'فيديوهات من العلامات ومن أشخاص جربوها', vdBy: (n, k) => `فيديو من ${n} على ${k}`, vdNo: 'هذا الفيديو من صانعه وليس من إنتاج LUMIA.', vdOpen: k => `افتحه على ${k}`, vdPlay: 'تشغيل الفيديو',
     added: 'أُضيف المنتج إلى طلبك', added2: 'أُضيف إلى طلبك', added3: 'أُضيف إلى طلبك ✓', copied: 'تم نسخ رابط المنتج', thanks: 'شكراً لك، سنتواصل معك قريباً',
     needName: 'يرجى كتابة الاسم أولاً', needPhone: 'يرجى كتابة رقم الهاتف', emptyOrder: 'طلبك فارغ',
     back: 'رجوع', share: 'مشاركة المنتج',
@@ -2454,6 +2496,11 @@ const I18N = {
     promoMin: (m, more) => `This code applies to orders of ${m} EGP or more — add ${more} EGP more to get the discount`,
     promoFixed: v => `${v} EGP off`, promoPct: (v, max) => `${v}% off${max ? ' (up to ' + max + ' EGP)' : ''}`,
     discount: 'Discount', afterDisc: 'Total after discount', promoEnter: 'Type the discount code first', promoDone: v => `Discount applied: ${v} EGP`, promoSaved: 'Code saved',
+    rvH: 'Customer reviews', rvHome: 'What our customers say', rvN: n => n === 1 ? '1 review' : `${n} reviews`, rvOf: (a, n) => `${a} out of 5, ${n}`, rvStar: n => `${n} out of 5 stars`, rvW: 'Write a review', rvFirst: 'Have you tried it?', rvFirstS: 'Be the first to share your opinion. Your stars, words and photo help others choose.',
+    rvV: 'Verified purchase', rvReply: 'Reply from LUMIA', rvMore: n => `Show all reviews (${n})`, rvAll: 'All reviews', rvOnly: n => n === 1 ? '1 star' : `${n} stars`, rvNote: 'We read every review before it appears, and leave out insults, private details and what is not about the product.', rvPic: 'Photo from a customer', rvSee: 'See the product', rvNone: 'No reviews with this number of stars.',
+    rfH: 'What do you think of it?', rfPick: 'How was your order?', rfPickS: 'Choose the product you want to review.', rfTap: 'Tap the stars', rfW: ['Bad', 'Less than expected', 'Good', 'Very good', 'Excellent'], rfT: 'Your review', rfTph: 'What did you like? What not? Who would you recommend it to?', rfP: 'Add a photo', rfPs: 'of the product or the result', rfPx: 'Remove photo', rfN: 'Your name', rfNs: 'Only your first name and the first letter of your family name are shown', rfF: 'Phone number', rfFs: 'Never shown. We only use it to confirm that you bought the product', rfOk: 'I agree that LUMIA shows my review, first name and photo on its website.', rfGo: 'Send review', rfBusy: 'Sending…',
+    rfE1: 'Choose the stars first', rfE2: 'Write your name', rfE3: 'We need your agreement to show the review', rfE4: 'This photo could not be opened. Try another one.', rfFail: 'The review did not arrive. Check your internet and try again. What you wrote is still here.', rfFull: 'We received many reviews today. Please try again tomorrow.', rfDone: 'Thank you', rfDoneS: 'We received your review. It appears on the website after we have read it.', rfNoPic: 'Your review arrived, but the photo could not be saved.', rfNext: 'Review another product from your order', rfClose: 'Done', rfDoneTag: 'Reviewed ✓',
+    vdH: 'See it in real life', vdHome: 'See them in real life', vdHomeS: 'Videos from the brands and from people who tried them', vdBy: (n, k) => `Video by ${n} on ${k}`, vdNo: 'This video belongs to its maker and was not made by LUMIA.', vdOpen: k => `Open on ${k}`, vdPlay: 'Play video',
     added: 'Added to your order', added2: 'Added to your order', added3: 'Added ✓', copied: 'Product link copied', thanks: 'Thank you — we’ll contact you soon',
     needName: 'Please write your name first', needPhone: 'Please write your phone number', emptyOrder: 'Your order is empty',
     back: 'Back', share: 'Share product',
@@ -2756,7 +2803,7 @@ function picks(list, n = 4){
 /* collage of up to 4 product photos on the ivory ground (layout set by how many there are; none → monogram) */
 function collage(list, cls, name, eager, n = 4){
   const ps = picks(list, n);
-  return `<span class="${cls} col n${ps.length}" aria-hidden="true">${ps.length ? ps.map(p => `<img src="${esc(imgSrc(p.image))}" alt=""${eager ? '' : ' loading="lazy"'} decoding="async">`).join('') : `<span class="mono">${esc(String(name || '').trim().charAt(0))}</span>`}</span>`;
+  return `<span class="${cls} col n${ps.length}" aria-hidden="true">${ps.length ? ps.map(p => `<img src="${esc(thumb(p.image))}" alt=""${eager ? '' : ' loading="lazy"'} decoding="async">`).join('') : `<span class="mono">${esc(String(name || '').trim().charAt(0))}</span>`}</span>`;
 }
 /* category photo uploaded in the app (Settings → catImg = {"العناية بالبشرة": "images/cat-….webp"}), or '' */
 const catPhoto = c => { const m = (D && D.catImg) || {}, k = String(c || '').trim(); return String(m[k] || (k === 'باقات التوفير' ? 'cats/bundles-2.webp' : '')); };   // saving bundles: built-in photo unless one is uploaded
@@ -2781,7 +2828,7 @@ const HS = { i: 0, busy: false, hold: 0, seen: true, t: 0, im: [], on: false };
 function heroSlide(box, list){
   if (HS.on) return; HS.on = true; box.classList.add('sets');
   const first = box.querySelector('img') || box.appendChild(Object.assign(new Image(), { src: list[0], alt: '' })); HS.im = [first];
-  const more = () => list.slice(1).forEach((u, k) => { const im = new Image(); im.alt = ''; im.width = 1080; im.height = 810; im.draggable = false; im.src = u; im.decode().then(() => { im.ready = true; }).catch(() => {}); im.style.visibility = 'hidden'; HS.im[k + 1] = im; box.appendChild(im); });
+  const more = async () => { for (let k = 1; k < list.length; k++) { const im = new Image(); im.alt = ''; im.width = 1080; im.height = 810; im.draggable = false; im.fetchPriority = 'low'; im.src = list[k]; im.style.visibility = 'hidden'; HS.im[k] = im; box.appendChild(im); try { await im.decode(); im.ready = true; } catch (e) { /* that group is left out */ } } };   // one after the other, so the products below are not kept waiting
   first.draggable = false; first.ready = true; const go = () => setTimeout(more, 250); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true });
   const still = reduceMotion();
   const move = d => { if (HS.busy) return; const n = HS.im.length; let j = HS.i; for (let s = 1; s < n; s++) { const c = (HS.i + d * s + n * s) % n; if (HS.im[c] && HS.im[c].ready) { j = c; break; } } if (j === HS.i) return;
@@ -2822,12 +2869,13 @@ function foldBox(id, total, keep, label){
 /* homepage sections built from the real catalogue: categories (with a real product photo each), offers, new arrivals, video */
 function renderSections(){
   if (!D || !D.products) return;
+  homeReviews(); homeVideos();
   const ps = D.products;
   // categories: one tile per category, photo = a product from it that has a photo (in-stock first)
   const cats = {}; ps.forEach(p => { const c = String(p.category || '').trim(); if (!c) return; (cats[c] = cats[c] || []).push(p); });
   const tiles = Object.entries(cats).sort((a, b) => b[1].length - a[1].length).map(([c, list]) => {
     const own = catPhoto(c), one = (coverOf(list) || {}).image, ph = own || one;
-    return `<a class="ctile${ph ? '' : ' np'}${own ? ' ppl' : ''}" href="#c-${encodeURIComponent(c)}" data-a="catPage" data-k="${esc(c)}"${''}>${ph ? `<span class="cim${own ? ' own' : ''}"><img src="${esc(own ? asset(ph) : imgSrc(ph))}" alt="" loading="lazy" decoding="async"></span>` : ''}<span class="ctx"><b dir="auto">${esc(catName(c))}</b><small>${T('catCount', oneCard(list).length)}</small></span></a>`; });
+    return `<a class="ctile${ph ? '' : ' np'}${own ? ' ppl' : ''}" href="#c-${encodeURIComponent(c)}" data-a="catPage" data-k="${esc(c)}"${''}>${ph ? `<span class="cim${own ? ' own' : ''}"><img src="${esc(own ? asset(thumb(ph)) : thumb(ph))}" alt="" loading="lazy" decoding="async"></span>` : ''}<span class="ctx"><b dir="auto">${esc(catName(c))}</b><small>${T('catCount', oneCard(list).length)}</small></span></a>`; });
   // the saving bundles always have their own wide tile right after the six biggest categories
   const bi = tiles.findIndex(t => t.includes('data-k="باقات التوفير"')), bun = bi >= 0;
   if (bun) { const t = tiles.splice(bi, 1)[0].replace('class="ctile', 'class="ctile bun'); tiles.splice(Math.min(6, tiles.length), 0, t); }
@@ -2845,7 +2893,7 @@ function renderSections(){
   const sale = ps.filter(p => p.was && p.price), maxPct = Math.max(0, ...sale.map(pct));
   $('offers').hidden = !sale.length;
   $('offers').innerHTML = sale.length ? `<div class="wrap"><div class="obox"><div class="otx"><span class="okick">${T('offersH')}</span><h2>${T('offersP', sale.length, maxPct)}</h2><button type="button" class="cta-main" data-a="av" data-k="sale" data-go="1">${T('offersBtn')}</button></div>
-    <div class="oimgs">${sale.filter(p => p.image).slice(0, 3).map(p => `<span><img src="${esc(imgSrc(p.image))}" alt="" loading="lazy"></span>`).join('')}</div></div></div>` : '';
+    <div class="oimgs">${sale.filter(p => p.image).slice(0, 3).map(p => `<span><img src="${esc(thumb(p.image))}" alt="" loading="lazy"></span>`).join('')}</div></div></div>` : '';
   // new arrivals: the last products added in the app
   const fresh = oneCard(ps.filter(p => !p.isSet && p.image && avail(p).can).slice().reverse()).slice(0, 10);
   renderSets(); renderStory();
@@ -3047,7 +3095,7 @@ function renderSets(){
   el.hidden = !sets.length; if (!sets.length) { el.innerHTML = ''; return; }
   const item = s => { const its = s.setItems.map(x => ({ p: byId(x.id), q: x.q })).filter(x => x.p);
     const ph = s.setImg ? `<img class="sph" src="${esc(imgSrc(s.setImg))}" alt="" loading="lazy" decoding="async">`
-      : `<span class="srow n${Math.min(its.length, 4)}">${its.slice(0, 4).map(x => `<img src="${esc(imgSrc(x.p.image))}" alt="" loading="lazy" decoding="async">`).join('')}</span>`;
+      : `<span class="srow n${Math.min(its.length, 4)}">${its.slice(0, 4).map(x => `<img src="${esc(thumb(x.p.image))}" alt="" loading="lazy" decoding="async">`).join('')}</span>`;
     return `<article class="setc" data-id="${s.id}">
       <a class="sim${s.setImg ? ' has' : ''}" href="#p-${encodeURIComponent(s.id)}" data-a="view" data-id="${s.id}" aria-hidden="true" tabindex="-1">${ph}${s.was ? `<i class="ssave">${T('setSave', money(s.was - s.price) + ' ' + cur())}</i>` : ''}</a>
       <div class="stx"><span class="scount">${T('setOf', its.reduce((a, x) => a + x.q, 0))}</span>
@@ -3072,7 +3120,7 @@ function start(d){
   for (const p of d.products || []) { if (p.was && p.saleUntil && p.saleUntil < todayIso) { p.price = p.was; delete p.was; }
     if (p.size) p.size = normSize(p.size); }   // one way of writing a size: "4,5 ml" and "4.5 ml" are one size
   if (!WS) addSets(d);
-  D = d; buildFams(); applyLang(); renderBanners(); brandStrip(); showStrip(); renderSections(); setTimeout(initChat, 400);
+  D = d; buildFams(); revIndex(); applyLang(); renderBanners(); brandStrip(); showStrip(); renderSections(); setTimeout(initChat, 400);
   document.documentElement.classList.remove('ld');
   if (WS) { document.body.style.overflow = ''; (document.querySelector('.hero .hcopy') || $('tag')).insertAdjacentHTML(document.querySelector('.hero .hcopy') ? 'afterbegin' : 'beforebegin', `<span class="wsbadge" data-t="wsBadge">${T('wsBadge')}</span>`); }
   fillStatic();
@@ -3084,7 +3132,7 @@ function start(d){
   if ($('wlSoc')) { $('wlSoc').innerHTML = socialLinks().map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}">${l.icon}</a>`).join(''); $('wlWa').textContent = $('wa').textContent; $('wlWa').href = num ? 'https://wa.me/' + num : '#'; $('wlWa').hidden = !num; }
   Object.keys(cart).forEach(id => { if (!byId(id) || !avail(byId(id)).can) delete cart[id]; });
   store.set(CART_KEY, cart);
-  renderFilters(); renderGrid(); renderCart(); route(); heroPic();
+  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview();
 }
 /* text that depends on the language and on the shop settings (WhatsApp links, notes, footer) */
 const hasAr = t => /[\u0600-\u06FF]/.test(String(t || ''));
@@ -3112,9 +3160,13 @@ function fillStatic(){
 const slugOf = v => String(v || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'item';
 const shareUrl = p => WS || !p || p.isSet ? location.href : new URL(`${EN() ? 'en/' : ''}p/${slugOf(p.name)}-${String(p.id).slice(0, 5).toLowerCase()}/`, location.origin + location.pathname.replace(/[^/]*$/, '')).href;
 const byId = id => D.products.find(p => p.id === id);
+/* product cards, basket and small buttons use a small copy of the photo (t/…, long side 640 px); the product page shows the full photo. No small copy → the full one. */
+function thumb(u){ u = imgSrc(u); const m = D && D.th && /^((?:\.\.\/)*)images\/([^/?#]+)\.(?:jpe?g|png|webp)$/i.exec(u); return m ? m[1] + 't/' + m[2] + '.webp' : u; }
+document.addEventListener('error', e => { const im = e.target; if (!im || im.tagName !== 'IMG' || im.dataset.full) return; const m = /^((?:\.\.\/)*)t\/([^/?#]+)\.webp$/.exec(im.getAttribute('src') || ''); if (!m || !D) return;
+  const k = 'images/' + m[2] + '.', p = D.products.find(x => String(x.image || '').includes(k)), c = p ? '' : [...Object.values(D.catImg || {}), ...(D.reviews || []).map(r => r.ph)].find(x => String(x || '').includes(k)); if (!p && !c) return; e.stopImmediatePropagation(); im.dataset.full = 1; im.src = p ? imgSrc(p.image) : asset(c); }, true);
 function imgSrc(u){ u = String(u || ''); if (u.startsWith('drive:')) return 'https://lh3.googleusercontent.com/d/' + u.slice(6) + '=w800'; return u; }
 const pic = (p, cls = '') => p.image
-  ? `<img src="${esc(imgSrc(p.image))}" alt="${esc(pName(p))}${p.brand ? ' – ' + esc(p.brand) : ''}" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'noimg',textContent:${esc(JSON.stringify(p.brand || 'LUMIA'))}}))">`
+  ? `<img src="${esc(thumb(p.image))}" alt="${esc(pName(p))}${p.brand ? ' – ' + esc(p.brand) : ''}" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'noimg',textContent:${esc(JSON.stringify(p.brand || 'LUMIA'))}}))">`
   : `<div class="noimg ${cls}">${esc(p.brand || 'LUMIA')}</div>`;
 
 /* ---------- availability ---------- */
@@ -3380,7 +3432,7 @@ const brandLink = p => bk(p.brand) ? `<a class="brand" dir="ltr" href="#b-${enco
 function card(p){
   const a = avail(p);
   return `<article class="p ${a.can ? '' : 'sold'}">
-      <div class="ph${p.setImg ? ' joint' : ''}" data-a="view" data-id="${p.id}">${pic(p)}${favHtml(p)}</div>
+      <div class="ph${p.setImg ? ' joint' : ''}" data-a="view" data-id="${p.id}">${pic(p)}${favHtml(p)}${rateTag(p)}</div>
       <a class="brand" dir="ltr" href="#b-${encodeURIComponent(String(p.brand).trim())}" data-a="brandPage" data-k="${esc(String(p.brand).trim())}">${brandTxt(p)}</a>
       <h3 class="nm" dir="auto"><a href="#p-${encodeURIComponent(p.id)}" data-a="view" data-id="${p.id}">${esc(pName(p))}</a></h3>
       ${(() => { const sh = shadeSibs(p);   // shades take the place of the one-line benefit, so every card has the same rows
@@ -3469,9 +3521,10 @@ window.addEventListener('popstate', () => {
 function openSheet(s){ if (!U.sheet && ovState() !== 'sheet') { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
 function closeSheet(){ if (U.sheet && ovState() === 'sheet') history.back(); else doCloseSheet(); }
 function renderSheet(){
+  if (U.sheet && U.sheet.type === 'vid' && $('vpf')) { const c = $('vpc'), p = byId(U.sheet.pid); if (c && p) c.innerHTML = control(p); return; }   // a playing video is never started again
   const keep = document.querySelector('.sheet')?.scrollTop;
   const fid = document.activeElement?.id;
-  $('sheet').innerHTML = `<div class="scrim" data-a="scrim"><div class="sheet" role="dialog" aria-modal="true">${U.sheet && U.sheet.type === 'acct' ? acctHtml() : cartHtml()}</div></div>`;
+  $('sheet').innerHTML = `<div class="scrim" data-a="scrim"><div class="sheet" role="dialog" aria-modal="true">${U.sheet && U.sheet.type === 'acct' ? acctHtml() : U.sheet && SHEETS2[U.sheet.type] ? SHEETS2[U.sheet.type]() : cartHtml()}</div></div>`;
   if (keep != null) document.querySelector('.sheet').scrollTop = keep;
   if (fid && $(fid)) $(fid).focus();
 }
@@ -3560,7 +3613,7 @@ function variantsHtml(p){
       `<button type="button" class="${avail(x).can ? '' : 'off'}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" dir="auto">${esc(pSize(x))}</button>`).join('')}</div></div>`;
   const rg = rangeSibs(p);   // the same kind of product in other scents / types
   if (rg.length) h += `<div class="vsel"><div class="vh">${T('rangeL')}${p.variant ? `: <b dir="auto">${esc(EN() ? p.variant : (p.variantAr || p.variant))}</b>` : ''}</div><div class="rgs" role="group" aria-label="${esc(T('rangeL'))}">${rg.map(x =>
-      `<button type="button" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" class="${avail(x).can ? '' : 'off'}">${x.image ? `<img src="${esc(imgSrc(x.image))}" alt="" loading="lazy">` : ''}<span dir="auto">${esc(EN() ? x.variant : (x.variantAr || x.variant))}</span></button>`).join('')}</div></div>`;
+      `<button type="button" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" class="${avail(x).can ? '' : 'off'}">${x.image ? `<img src="${esc(thumb(x.image))}" alt="" loading="lazy">` : ''}<span dir="auto">${esc(EN() ? x.variant : (x.variantAr || x.variant))}</span></button>`).join('')}</div></div>`;
   return h;
 }
 /* the other scents / flavours of THIS product (same brand, same product line = same product and packaging), never other products of the same kind */
@@ -3577,7 +3630,7 @@ function rangeSibs(p){
 function pageHtml(){
   const p = byId(U.page), a = avail(p), q = cart[p.id] || 0, t = totals();
   const imgs = (p.images && p.images.length ? p.images : (p.image ? [p.image] : []));
-  const slides = imgs.length ? imgs.map((u, i) => `<img src="${esc(imgSrc(u))}" alt="${esc(pName(p))} – ${T('photoN', i + 1)}" ${i ? 'loading="lazy"' : ''}>`).join('') : `<div class="noimg">${esc(p.brand || 'LUMIA')}</div>`;
+  const slides = imgs.length ? imgs.map((u, i) => `<img src="${esc(imgSrc(u))}" alt="${esc(pName(p))} – ${T('photoN', i + 1)}" ${i ? 'loading="lazy"' : `fetchpriority="high"${thumb(u) !== imgSrc(u) && u === p.image ? ` style="background:url('${esc(encodeURI(thumb(u)).replace(/'/g, '%27'))}') center/contain no-repeat content-box" onload="this.style.background=''"` : ''}`}>`).join('') : `<div class="noimg">${esc(p.brand || 'LUMIA')}</div>`;
   const up = unitPrice(p), rel = related(p);
   const delivery = a.k === 'in' ? T('dIn')
     : a.k === 'way' ? T('dWay')
@@ -3605,12 +3658,13 @@ function pageHtml(){
         ${!WS && imgs.length && U.v3 === p.id ? `<div class="v3d" id="v3d"><div class="h">${T('drag')}</div></div>` : ''}
         <div class="track" id="track">${slides}</div>
         ${imgs.length > 1 ? `<div class="dots" id="dots">${imgs.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
-        <div class="thumbs" id="thumbs">${imgs.map((u, i) => `<button class="${i ? '' : 'on'}" data-a="slide" data-i="${i}" aria-label="${T('photoN', i + 1)}"><img src="${esc(imgSrc(u))}" alt=""></button>`).join('')}</div>` : ''}
+        <div class="thumbs" id="thumbs">${imgs.map((u, i) => `<button class="${i ? '' : 'on'}" data-a="slide" data-i="${i}" aria-label="${T('photoN', i + 1)}"><img src="${esc(u === p.image ? thumb(u) : imgSrc(u))}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}
       </div>
       <div class="info">
         ${p.category || bk(p.brand) ? `<nav class="crumbs" aria-label="${esc(T('crumbA'))}">${p.category ? `<a href="#c-${encodeURIComponent(p.category)}" data-a="catPage" data-k="${esc(p.category)}" dir="auto">${esc(catName(p.category))}</a>` : ''}${p.category && bk(p.brand) ? '<span aria-hidden="true">·</span>' : ''}${bk(p.brand) ? `<a href="#b-${encodeURIComponent(String(p.brand).trim())}" data-a="brandPage" data-k="${esc(String(p.brand).trim())}" dir="ltr">${brandMark(String(p.brand).trim())}</a>` : ''}</nav>` : ''}
         <h1 dir="auto">${esc(pName(p))}</h1>
         ${p.size || pOrig(p) ? `<div class="size" dir="auto">${p.size ? esc(pSize(p)) : ''}${pOrig(p) ? `<span class="orig"><bdi>${esc(pOrig(p))}</bdi></span>` : ''}</div>` : ''}
+        ${rateLine(p)}
         ${variantsHtml(p)}
         <div class="pricebox">${p.price ? `${priceHtml(p)}${up ? `<span class="unit">(${up})</span>` : ''}` : `<span class="small">${T('priceLater')}</span>`}</div>
         ${p.was ? `<span class="saleinfo">${T('saleUntil', pct(p), p.saleUntil ? p.saleUntil.split('-').reverse().join('/') : '')}</span>` : ''}
@@ -3622,6 +3676,8 @@ function pageHtml(){
         ${feats.length ? `<ul class="feat">${feats.map(f => `<li dir="auto">${esc(f)}</li>`).join('')}</ul>` : ''}
         ${accs.length ? `<div class="accs">${accs.map(([h, c, lat], i) => `<details class="acc" ${i === 0 ? 'open' : ''}><summary>${h}</summary><div class="c ${lat ? 'lat' : ''}" dir="${lat ? 'ltr' : 'auto'}">${esc(c)}</div></details>`).join('')}</div>` : ''}
       </div>
+      ${videosHtml(p)}
+      ${reviewsHtml(p)}
       ${rel.list.length ? `<section class="related"><h2>${esc(rel.title)}</h2><div class="rel">${rel.list.map(card).join('')}</div></section>` : ''}
     </div>
     <div class="buybar">${p.price ? `<span class="pp">${priceHtml(p)}</span>` : ''}${a.can ? (q ? `<button class="cta" data-a="cart">${T('checkout')} (${t.count})</button>` : `<button class="cta" data-a="inc" data-id="${p.id}">${T('addToOrder')}</button>`) : `<button class="cta" disabled>${T('offStock')}</button>`}</div>
@@ -3680,8 +3736,122 @@ function setProductLd(p){
   const d = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: p.brand ? { '@type': 'Brand', name: p.brand } : undefined,
     image: (p.images || [p.image]).filter(Boolean).map(u => new URL(imgSrc(u), location.href).href), description: String(ptx(p, 'description') || '').slice(0, 500) || undefined, sku: p.code,
     offers: p.price ? { '@type': 'Offer', priceCurrency: 'EGP', price: p.price, url: location.href, availability: 'https://schema.org/' + (p.stock > 0 ? 'InStock' : p.incoming > 0 || p.preorder ? 'PreOrder' : 'OutOfStock') } : undefined };
+  { const l = revOf(p); if (l.length) { d.aggregateRating = { '@type': 'AggregateRating', ratingValue: revSum(l).avg, reviewCount: l.length, bestRating: 5, worstRating: 1 }; d.review = l.slice(0, 5).map(r => ({ '@type': 'Review', author: { '@type': 'Person', name: r.n }, datePublished: r.d, reviewRating: { '@type': 'Rating', ratingValue: r.s, bestRating: 5, worstRating: 1 }, reviewBody: r.t || undefined })); } }
   const s = document.createElement('script'); s.type = 'application/ld+json'; s.id = 'pld'; s.textContent = JSON.stringify(d); document.head.appendChild(s);
 }
+/* ---------- customer reviews and product videos ----------
+   Reviews: written here, sent to the shop's own Google script, shown only after the owner approved them in the app. A review is about the product, so all
+   shades and sizes of one product share their reviews. Nothing is shown in place of reviews that do not exist.
+   Videos: only the official player of YouTube, TikTok or Instagram, loaded after a tap. Nothing is copied. */
+let REVS = new Map();
+function revIndex(){ REVS = new Map(); for (const r of (D && D.reviews) || []) { if (!REVS.has(r.p)) REVS.set(r.p, []); REVS.get(r.p).push(r); } }
+const famIds = p => { const f = FAMS.get(lineKey(p)); return f && f.length > 1 && (p.shade || p.variant || looseShade(p) || f.some(x => sizeKey(x) !== sizeKey(p))) ? f.map(x => x.id) : [p.id]; };
+const revOf = p => p && REVS.size ? [...new Set([p.id, ...famIds(p)])].flatMap(id => REVS.get(id) || []).sort((a, b) => String(b.d).localeCompare(String(a.d))) : [];
+const revSum = l => { const by = [0, 0, 0, 0, 0, 0]; l.forEach(r => by[r.s]++); return { n: l.length, by, avg: (l.reduce((a, r) => a + r.s, 0) / l.length).toFixed(1) }; };
+const starsHtml = (v, cls = '') => `<span class="st ${cls}" style="--v:${Math.max(0, Math.min(100, v * 20))}%" role="img" aria-label="${esc(T('rvStar', v))}"></span>`;
+const revOn = () => !!(D && D.rev && (D.mailUrl || window.LUMIA_PREVIEW));
+const rateTag = p => { const l = revOf(p); if (!l.length) return ''; const m = revSum(l); return `<span class="rtg" dir="ltr" aria-label="${esc(T('rvOf', m.avg, T('rvN', m.n)))}"><i class="st one" style="--v:100%"></i><b>${m.avg}</b><small>(${m.n})</small></span>`; };
+const rateLine = p => { const l = revOf(p); if (!l.length) return ''; const m = revSum(l); return `<button type="button" class="rtl" data-a="revGo">${starsHtml(+m.avg)}<b>${m.avg}</b><span>${T('rvN', m.n)}</span></button>`; };
+const revDate = d => { const x = new Date(String(d) + 'T12:00:00'); return isNaN(x) ? '' : x.toLocaleDateString(EN() ? 'en-GB' : 'ar-EG-u-nu-latn', { month: 'long', year: 'numeric' }); };
+function revHtml(r, p){
+  const x = byId(r.p), other = x && p && x.id !== p.id ? (x.shade || (EN() ? x.variant : x.variantAr || x.variant) || pSize(x)) : '';
+  return `<article class="rvi"><div class="rvh">${starsHtml(r.s)}<small>${esc(revDate(r.d))}</small></div>
+    <div class="rvb"><div class="rvt">${r.t ? `<p dir="auto">${esc(r.t)}</p>` : ''}<div class="rvw"><b dir="auto">${esc(r.n)}</b>${r.v ? `<span class="rvv">${T('rvV')}</span>` : ''}${other ? `<span dir="auto">${esc(other)}</span>` : ''}</div></div>
+    ${r.ph ? `<button type="button" class="rvp" data-a="revPic" data-k="${esc(r.i)}" aria-label="${T('rvPic')}"><img src="${esc(asset(thumb(r.ph)))}" alt="${T('rvPic')}" loading="lazy" decoding="async"></button>` : ''}</div>
+    ${r.r ? `<div class="rvr"><b>${T('rvReply')}</b><p dir="auto">${esc(r.r)}</p></div>` : ''}</article>`;
+}
+function reviewsHtml(p){
+  const l = revOf(p); if (p.isSet || (!l.length && !revOn())) return '';
+  const wb = revOn() ? `<button type="button" class="rvbtn" data-a="revWrite" data-id="${p.id}">${T('rvW')}</button>` : '';
+  if (!l.length) return `<section class="related revs none" id="revs"><div><h2>${T('rvFirst')}</h2><p>${T('rvFirstS')}</p></div>${wb}</section>`;
+  if (!U.rv || U.rv.p !== p.id) U.rv = { p: p.id, s: 0, all: false };
+  const m = revSum(l), f = U.rv.s ? l.filter(r => r.s === U.rv.s) : l, show = U.rv.all ? f : f.slice(0, 4), ph = l.filter(r => r.ph);
+  return `<section class="related revs" id="revs"><h2>${T('rvH')}</h2>
+    <div class="rvs"><div class="rva"><b>${m.avg}</b><div>${starsHtml(+m.avg)}<small>${T('rvN', m.n)}</small></div></div>
+      <div class="rvd">${[5, 4, 3, 2, 1].map(k => `<button type="button" data-a="revStar" data-k="${k}" aria-pressed="${U.rv.s === k}" ${m.by[k] ? '' : 'disabled'} aria-label="${esc(T('rvOnly', k))}: ${m.by[k]}"><span class="num">${k}</span><i class="st one" style="--v:100%"></i><u><s style="width:${Math.round(m.by[k] / m.n * 100)}%"></s></u><span class="num">${m.by[k]}</span></button>`).join('')}</div>${wb}</div>
+    ${ph.length > 1 ? `<div class="rvph">${ph.slice(0, 12).map(r => `<button type="button" data-a="revPic" data-k="${esc(r.i)}" aria-label="${T('rvPic')}"><img src="${esc(asset(thumb(r.ph)))}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}
+    ${U.rv.s ? `<button type="button" class="fchip rvf" data-a="revStar" data-k="0"><span>${esc(T('rvOnly', U.rv.s))}</span>${IC.x}</button>` : ''}
+    <div class="rvl">${show.map(r => revHtml(r, p)).join('')}</div>${f.length > show.length ? `<button type="button" class="morebtn" data-a="revAll">${T('rvMore', f.length)}</button>` : ''}
+    <p class="rvn">${T('rvNote')}</p></section>`;
+}
+/* homepage: the newest reviews that say something, photos first. Only when there are at least three */
+function homeReviews(){
+  const box = $('hrev'); if (!box) return; const l = ((D && D.reviews) || []).filter(r => byId(r.p));
+  const pick = l.filter(r => r.t && r.t.length > 12).sort((a, b) => (b.ph ? 1 : 0) - (a.ph ? 1 : 0) || String(b.d).localeCompare(String(a.d))).slice(0, 12);
+  box.hidden = pick.length < 3; if (box.hidden) { box.innerHTML = ''; return; }
+  const m = revSum(l);
+  box.innerHTML = `<div class="wrap"><div class="shead"><div><h2 class="sec-h">${T('rvHome')}</h2><small class="hrs">${starsHtml(+m.avg)}<b>${m.avg}</b> ${T('rvN', m.n)}</small></div></div></div>
+    <div class="hrt">${pick.map(r => { const p = byId(r.p); return `<a class="hrc" href="#p-${encodeURIComponent(p.id)}" data-a="view" data-id="${p.id}">${r.ph ? `<span class="hrp"><img src="${esc(asset(thumb(r.ph)))}" alt="${T('rvPic')}" loading="lazy" decoding="async"></span>` : ''}${starsHtml(r.s)}<p dir="auto">${esc(r.t)}</p><span class="hrw"><b dir="auto">${esc(r.n)}</b>${r.v ? `<span class="rvv">${T('rvV')}</span>` : ''}</span>
+      <span class="hrx">${p.image ? `<img src="${esc(thumb(p.image))}" alt="" loading="lazy" decoding="async">` : ''}<span><small dir="ltr">${esc(p.brand || '')}</small><span dir="auto">${esc(pName(p))}</span></span></span></a>`; }).join('')}</div>`;
+}
+/* ---- videos ---- */
+const VK = { yt: 'YouTube', tt: 'TikTok', ig: 'Instagram' };
+const VPLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>';
+const vidsOf = p => { const ids = new Set([p.id, ...famIds(p)]); return ((D && D.videos) || []).filter(v => (v.p || []).some(x => ids.has(x))); };
+const vidTile = (v, p) => `<button type="button" class="vt" data-a="vidOpen" data-k="${esc(v.k + ':' + v.v)}" data-id="${p.id}" aria-label="${T('vdPlay')}: ${esc(v.t || pName(p))}">
+    <span class="vi${v.k === 'yt' ? '' : ' own'}"><img src="${esc(v.k === 'yt' ? `https://i.ytimg.com/vi/${v.v}/hqdefault.jpg` : thumb(p.image))}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${esc(thumb(p.image))}';this.parentNode.classList.add('own')"><i>${VPLAY}</i></span></button>`;
+const videosHtml = p => { const l = vidsOf(p); return l.length ? `<section class="related pvid" id="pvid"><h2>${T('vdH')}</h2><div class="vtr">${l.slice(0, 10).map(v => `<div class="vc">${vidTile(v, p)}<small dir="auto">${esc(v.by || VK[v.k])}</small></div>`).join('')}</div></section>` : ''; };
+function homeVideos(){
+  const box = $('hvid'); if (!box) return; const seen = new Set(), l = [];
+  for (const v of (D && D.videos) || []) { const p = v.p.map(byId).filter(Boolean).sort((a, b) => (b.stock > 0) - (a.stock > 0))[0]; if (!p || !p.image || seen.has(lineKey(p) || p.id)) continue; seen.add(lineKey(p) || p.id); l.push([v, p]); }
+  box.hidden = l.length < 3; if (box.hidden) { box.innerHTML = ''; return; }
+  box.innerHTML = `<div class="wrap"><div class="shead"><div><h2 class="sec-h">${T('vdHome')}</h2><small>${T('vdHomeS')}</small></div></div></div><div class="vtr">${l.slice(0, 12).map(([v, p]) => `<div class="vc">${vidTile(v, p)}<b dir="ltr">${esc(p.brand || '')}</b><small dir="auto">${esc(pName(p))}</small></div>`).join('')}</div>`;
+}
+const vidSrc = v => v.k === 'yt' ? `https://www.youtube-nocookie.com/embed/${v.v}?autoplay=1&playsinline=1&rel=0&hl=${EN() ? 'en' : 'ar'}` : v.k === 'tt' ? `https://www.tiktok.com/player/v1/${v.v}?autoplay=1&rel=0&description=1&music_info=1` : `https://www.instagram.com/p/${v.v}/embed/`;
+const vidPage = v => v.k === 'yt' ? `https://www.youtube.com/watch?v=${v.v}` : v.k === 'tt' ? `https://www.tiktok.com/@_/video/${v.v}` : `https://www.instagram.com/p/${v.v}/`;
+const shX = () => `<button class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button>`;
+/* ---- the review form. What was written stays until it has arrived ---- */
+let RF = null;
+const rfNew = o => Object.assign({ pid: '', tok: '', ids: [], did: [], stars: 0, text: '', name: (ACC.profile && ACC.profile.name) || form.name || '', phone: '', photo: '', ok: false, err: '', busy: false, done: '', rid: '' }, o);
+const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), b => 'abcdefghijklmnopqrstuvwxyz0123456789'[b % 36]).join('');
+const rfTop = h => `<div class="grab"></div><div class="sh-top"><h2>${h}</h2>${shX()}</div>`;
+const rfRow = (p, act, tag) => `<button type="button" class="rfp" ${act}><img src="${esc(thumb(p.image))}" alt=""><span><small dir="ltr">${esc(p.brand || '')}</small><b dir="auto">${esc(pName(p))}</b></span>${tag ? `<em>${tag}</em>` : ''}</button>`;
+const SHEETS2 = {
+  vid: () => { const v = (D.videos || []).find(x => x.k + ':' + x.v === U.sheet.k), p = byId(U.sheet.pid); if (!v || !p) return rfTop('');
+    return `<div class="sh-top vsh"><small><bdi>${esc(v.by || VK[v.k])}</bdi>${v.by ? ` · <bdi>${VK[v.k]}</bdi>` : ''}</small>${shX()}</div><div class="vf ${v.s || v.k !== 'yt' ? 'tall' : ''}"><iframe id="vpf" src="${esc(vidSrc(v))}" title="${esc(v.t || T('vdPlay'))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <div class="vpr"><a href="#p-${encodeURIComponent(p.id)}" data-a="vidProd" data-id="${p.id}"><img src="${esc(thumb(p.image))}" alt=""><span><b dir="auto">${esc(pName(p))}</b><span>${p.price ? priceCard(p) : T('onRequest')}</span></span></a><span class="ctl" id="vpc">${control(p)}</span></div>
+      <p class="vno">${T('vdNo')} <a href="${esc(vidPage(v))}" target="_blank" rel="noopener">${esc(T('vdOpen', VK[v.k]))}</a></p>`; },
+  rph: () => { const r = (D.reviews || []).find(x => x.i === U.sheet.k), p = r && byId(r.p); return r && p ? `${rfTop('')}<img class="rphi" src="${esc(asset(imgSrc(r.ph)))}" alt="${T('rvPic')}">${revHtml(Object.assign({}, r, { ph: '' }), null)}` : rfTop(''); },
+  rev: () => { const f = RF; if (!f) return rfTop('');
+    if (f.done) { const left = f.ids.filter(i => !f.did.includes(i)); return `${rfTop('')}<div class="done placed rfd"><span class="ok" aria-hidden="true">✓</span><b>${T('rfDone')}</b><div class="small">${T(f.done === 'nopic' ? 'rfNoPic' : 'rfDoneS')}</div></div>${left.length ? `<p class="rfs">${T('rfNext')}</p>${left.map(i => rfRow(byId(i), `data-a="rfPick" data-id="${i}"`)).join('')}` : ''}<button class="${left.length ? 'ghost' : 'cta'}" data-a="close">${T('rfClose')}</button>`; }
+    if (!f.pid) return `${rfTop(T('rfPick'))}<p class="rfs">${T('rfPickS')}</p>${f.ids.map(i => rfRow(byId(i), f.did.includes(i) ? 'disabled' : `data-a="rfPick" data-id="${i}"`, f.did.includes(i) ? T('rfDoneTag') : '')).join('')}`;
+    const p = byId(f.pid);
+    return `${rfTop(T('rfH'))}<div class="rfp as"><img src="${esc(thumb(p.image))}" alt=""><span><small dir="ltr">${esc(p.brand || '')}</small><b dir="auto">${esc(pName(p))}</b></span></div>
+      <div class="rfst" role="radiogroup" aria-label="${T('rfTap')}">${[1, 2, 3, 4, 5].map(k => `<button type="button" role="radio" aria-checked="${f.stars === k}" class="${k <= f.stars ? 'on' : ''}" data-a="rfStar" data-k="${k}" aria-label="${esc(T('rvOnly', k))}"><i></i></button>`).join('')}</div><p class="rfw" id="rfW" aria-live="polite">${f.stars ? T('rfW')[f.stars - 1] : T('rfTap')}</p>
+      <label class="fl" for="rfT">${T('rfT')}</label><textarea class="f" id="rfT" data-rf="text" rows="4" maxlength="1000" dir="auto" placeholder="${esc(T('rfTph'))}">${esc(f.text)}</textarea>
+      <div class="rfpic">${f.photo ? `<span class="rfim"><img src="${f.photo}" alt=""><button type="button" data-a="rfNoPic" aria-label="${T('rfPx')}">${IC.x}</button></span>` : `<label><input type="file" accept="image/*" id="rfFile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span><b>${T('rfP')}</b><small>${T('rfPs')}</small></span></label>`}</div>
+      <label class="fl" for="rfN">${T('rfN')}</label><input class="f" id="rfN" data-rf="name" dir="auto" maxlength="40" autocomplete="name" value="${esc(f.name)}"><p class="rfh">${T('rfNs')}</p>
+      ${f.tok ? '' : `<label class="fl" for="rfF">${T('rfF')} <span class="small">${T('optional')}</span></label><input class="f" id="rfF" data-rf="phone" dir="ltr" inputmode="tel" maxlength="20" autocomplete="tel" style="text-align:${EN() ? 'left' : 'right'}" value="${esc(f.phone)}"><p class="rfh">${T('rfFs')}</p>`}
+      <input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true" id="rfHp">
+      <label class="fxr rfok"><input type="checkbox" id="rfOk" ${f.ok ? 'checked' : ''}><i></i><span>${T('rfOk')}</span></label>
+      ${f.err ? `<p class="fe" role="alert" id="rfE">${esc(f.err)}</p>` : ''}<button class="cta" data-a="rfSend" ${f.busy ? 'disabled' : ''}>${f.busy ? T('rfBusy') : T('rfGo')}</button>`; }
+};
+function openReview(pid, o){ if (!RF || o || RF.done || (pid && RF.pid !== pid)) RF = rfNew(Object.assign({ pid }, o)); openSheet({ type: 'rev' }); }
+/* the link in the message after a delivery: ?review=<order>.<sign>.<products> (and &s=<stars>) */
+function askedReview(){
+  let q; try { q = new URLSearchParams(location.search); } catch (e) { return; } const t = q.get('review'); if (!t) return;
+  const st = +q.get('s') || 0; q.delete('review'); q.delete('s'); try { history.replaceState(history.state, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash); } catch (e) { /* the address stays */ }
+  const ids = [...new Set(String(t).split('.')[2]?.split('_') || [])].filter(i => byId(i)); if (!ids.length || !revOn()) return;
+  setTimeout(() => openReview(ids.length === 1 ? ids[0] : '', { tok: t, ids, s0: st >= 1 && st <= 5 ? st : 0, stars: st >= 1 && st <= 5 ? st : 0 }), 350);
+}
+/* a customer's photo: turned the right way, made smaller, and without the place and phone data that photos carry */
+async function rfPhoto(file){
+  const b = await createImageBitmap(file); for (const [max, q] of [[1200, .82], [1100, .72], [900, .66], [700, .6]]) { const k = Math.min(1, max / Math.max(b.width, b.height)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(b.width * k)); c.height = Math.max(1, Math.round(b.height * k)); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(b, 0, 0, c.width, c.height); const u = c.toDataURL('image/jpeg', q); if (u.length < 480000) return u; } throw new Error('big');
+}
+async function rfSend(){
+  const f = RF; if (!f || f.busy) return; const err = m => { f.err = m; renderSheet(); $('rfE') && $('rfE').scrollIntoView({ block: 'center' }); };
+  if (!f.stars) return err(T('rfE1')); if (!f.name.trim()) return err(T('rfE2')); if (!f.ok) return err(T('rfE3'));
+  if (window.LUMIA_PREVIEW) { f.did.push(f.pid); f.done = 'yes'; f.err = ''; renderSheet(); return; }
+  const hp = ($('rfHp') || {}).value || ''; f.rid = f.rid || rid(); f.err = ''; f.busy = true; renderSheet();
+  const body = JSON.stringify({ rev: 1, rid: f.rid, tok: f.tok, pid: f.pid, stars: f.stars, text: f.text.trim().slice(0, 1000), name: f.name.trim().slice(0, 40), phone: phoneOk(f.phone) || f.phone.trim().slice(0, 20), lang: EN() ? 'en' : 'ar', photo: f.photo ? f.photo.split(',')[1] : '', site: hp });
+  const go = async mode => { const c = new AbortController(), t = setTimeout(() => c.abort(), 45000); try { const r = await fetch(D.mailUrl, { method: 'POST', mode, signal: c.signal, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body }); return mode === 'cors' ? (r.ok ? (await r.text()).trim() : 'error') : 'maybe'; } finally { clearTimeout(t); } };
+  let a = ''; try { a = await go('cors'); } catch (e) { a = navigator.onLine === false ? '' : await go('no-cors').catch(() => ''); }   // (the same review sent twice is kept once)
+  f.busy = false; if (/^(ok|maybe|ok no photo)$/.test(a)) { f.did.push(f.pid); f.done = a === 'ok no photo' ? 'nopic' : 'yes'; } else f.err = T(a === 'full' ? 'rfFull' : 'rfFail');
+  if (U.sheet && U.sheet.type === 'rev') { renderSheet(); document.querySelector('.sheet').scrollTop = f.done ? 0 : 1e5; }
+}
+document.addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.rf; if (k && RF) RF[k] = e.target.value; });
+document.addEventListener('change', async e => { if (!RF) return; if (e.target.id === 'rfOk') { RF.ok = e.target.checked; if (RF.ok && $('rfE')) { RF.err = ''; $('rfE').remove(); } return; } if (e.target.id !== 'rfFile') return; const file = e.target.files && e.target.files[0]; if (!file) return;
+  const f = RF; try { f.photo = await rfPhoto(file); f.err = ''; } catch (x) { f.err = T('rfE4'); } if (U.sheet && U.sheet.type === 'rev') renderSheet(); });
 /* ---------- category and brand pages (#c-<category>, #b-<brand>) ----------
    A full-screen list (#list, under the product page and the basket bar) drawn over the homepage. The homepage is
    never redrawn or scrolled while it is open, so closing it shows the homepage exactly where it was.
@@ -4060,6 +4230,17 @@ function phoneOk(v){
   return /^(\+|00)[1-9]\d{7,14}$/.test(t) && !/^(\+|00)20/.test(t) ? t : '';
 }
 const A = {
+  revGo: () => { const b = $('pdp'), r = $('revs'); if (b && r) b.scrollTo({ top: r.offsetTop - 70, behavior: reduceMotion() ? 'auto' : 'smooth' }); },
+  revWrite: d => openReview(d.id),
+  revStar: d => { U.rv = Object.assign({}, U.rv, { s: U.rv && U.rv.s === +d.k ? 0 : +d.k, all: false }); const r = $('revs'); if (r) r.outerHTML = reviewsHtml(byId(U.page)); },
+  revAll: () => { U.rv = Object.assign({}, U.rv, { all: true }); const r = $('revs'); if (r) r.outerHTML = reviewsHtml(byId(U.page)); },
+  revPic: d => openSheet({ type: 'rph', k: d.k }),
+  vidOpen: d => openSheet({ type: 'vid', k: d.k, pid: d.id }),
+  vidProd: (d, el, e) => { if (e) e.preventDefault(); const same = U.page === d.id; closeSheet(); if (!same) setTimeout(() => { location.hash = 'p-' + encodeURIComponent(d.id); }, 60); },
+  rfPick: d => { RF = Object.assign(RF, { pid: d.id, stars: RF.s0 || 0, text: '', photo: '', done: '', err: '', rid: '' }); renderSheet(); document.querySelector('.sheet').scrollTop = 0; },
+  rfStar: d => { RF.stars = +d.k; RF.err = ''; document.querySelectorAll('.rfst button').forEach(b => { b.classList.toggle('on', +b.dataset.k <= RF.stars); b.setAttribute('aria-checked', +b.dataset.k === RF.stars); }); $('rfW').textContent = T('rfW')[RF.stars - 1]; $('rfE') && $('rfE').remove(); },
+  rfNoPic: () => { RF.photo = ''; renderSheet(); },
+  rfSend: () => rfSend(),
   inc: (d, el) => { const first = !cart[d.id], fx = first && !U.sheet ? flyFrom(el) : null; setQty(d.id, (cart[d.id] || 0) + 1); if (first && cart[d.id] && !U.sheet) { addedNote(); flyTo(fx); } },
   enterStore: () => { const w = $('welcome'); try { sessionStorage.setItem('lumia_in', '1'); } catch (e) {} if (!w || w.hidden) return;
     w.classList.add('out'); document.documentElement.classList.remove('wl'); setTimeout(() => { w.hidden = true; w.classList.remove('out'); }, 460); scrollTo(0, 0); const t = document.querySelector('.wm'); t && t.focus({ preventScroll: true }); },
@@ -4287,7 +4468,7 @@ function shrinkPhoto(file){
 }
 function relangChat(){ if ($('chat')) { applyLang(); if (!$('chat').hidden) renderChat(); } }
 function recCard(p){
-  return `<div class="rec"><div class="im">${p.image ? `<img src="${esc(imgSrc(p.image))}" alt="" loading="lazy">` : ''}</div><div class="t">${esc(pName(p))}</div>
+  return `<div class="rec"><div class="im">${p.image ? `<img src="${esc(thumb(p.image))}" alt="" loading="lazy">` : ''}</div><div class="t">${esc(pName(p))}</div>
     <div class="pr">${p.price ? money(p.price) + ' ' + cur() : `<span style="font-weight:400;color:var(--muted)">${T('onRequest')}</span>`}</div>
     <div class="b"><button type="button" data-a="chatView" data-id="${esc(p.id)}">${T('chatView')}</button>${avail(p).can ? `<button type="button" class="radd" data-a="chatAdd" data-id="${esc(p.id)}">${T('chatAdd')}</button>` : ''}</div></div>`;
 }
