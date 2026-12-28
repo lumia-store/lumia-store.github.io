@@ -22,7 +22,7 @@
 - [Perfumes · العطور](https://lumia-store.github.io/en/c/perfumes/)
 
 ## Brands
-- [Balea](https://lumia-store.github.io/en/b/balea/) (100 products)
+- [Balea](https://lumia-store.github.io/en/b/balea/) (106 products)
 - [LANGHAARMÄDCHEN](https://lumia-store.github.io/en/b/langhaarmadchen/) (3 products)
 - [Mivolis](https://lumia-store.github.io/en/b/mivolis/) (33 products)
 - [Dontodent](https://lumia-store.github.io/en/b/dontodent/) (14 products)
@@ -31,8 +31,8 @@
 - [Doppelherz](https://lumia-store.github.io/en/b/doppelherz/) (4 products)
 - [taxofit](https://lumia-store.github.io/en/b/taxofit/) (1 products)
 - [Mara](https://lumia-store.github.io/en/b/mara/) (1 products)
-- [essence](https://lumia-store.github.io/en/b/essence/) (62 products)
-- [Sundance](https://lumia-store.github.io/en/b/sundance/) (3 products)
+- [essence](https://lumia-store.github.io/en/b/essence/) (64 products)
+- [Sundance](https://lumia-store.github.io/en/b/sundance/) (4 products)
 - [Difeel](https://lumia-store.github.io/en/b/difeel/) (3 products)
 - [ISANA](https://lumia-store.github.io/en/b/isana/) (4 products)
 - [WellMix](https://lumia-store.github.io/en/b/wellmix/) (2 products)
@@ -49,7 +49,7 @@
 - [The INKEY List](https://lumia-store.github.io/en/b/the-inkey-list/) (1 products)
 - [The Ordinary](https://lumia-store.github.io/en/b/the-ordinary/) (7 products)
 - [Balea med](https://lumia-store.github.io/en/b/balea-med/) (10 products)
-- [CATRICE](https://lumia-store.github.io/en/b/catrice/) (47 products)
+- [CATRICE](https://lumia-store.github.io/en/b/catrice/) (48 products)
 - [MAYBELLINE NEW YORK](https://lumia-store.github.io/en/b/maybelline-new-york/) (50 products)
 - [OGX](https://lumia-store.github.io/en/b/ogx/) (2 products)
 - [WELEDA](https://lumia-store.github.io/en/b/weleda/) (3 products)
@@ -71,6 +71,10 @@
 - [L'Oréal Paris](https://lumia-store.github.io/en/b/l-oreal-paris/) (2 products)
 - [Wella Professionals](https://lumia-store.github.io/en/b/wella-professionals/) (1 products)
 - [Redken](https://lumia-store.github.io/en/b/redken/) (2 products)
+- [La Roche-Posay](https://lumia-store.github.io/en/b/la-roche-posay/) (3 products)
+- [Bioderma](https://lumia-store.github.io/en/b/bioderma/) (2 products)
+- [Balea Professional](https://lumia-store.github.io/en/b/balea-professional/) (1 products)
+- [REAL TECHNIQUES](https://lumia-store.github.io/en/b/real-techniques/) (1 products)
 
 ## Policies
 - [Delivery & payment](https://lumia-store.github.io/delivery/)
