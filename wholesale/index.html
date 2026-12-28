@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-28.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-28.3"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2064,6 +2064,52 @@ input[type=search]::-webkit-search-cancel-button{filter:grayscale(1)}
 @media (min-width:800px){.ctile.bun .cim{height:400px!important;aspect-ratio:auto!important}.ctile.bun b{font-size:36px!important}}
 .ctile.ppl .ctx small{white-space:nowrap;flex:none}
 @media (max-width:389px){.ctile.ppl:nth-child(6n) b,.ctile.ppl:nth-child(6n+1) b,.ctile.bun b{font-size:24px!important}.tabbar{padding-inline:4px!important}.tabbar span:not(.orb):not(.n){font-size:10px!important;letter-spacing:0!important;overflow:visible!important;text-overflow:clip!important;white-space:nowrap}.tabbar a,.tabbar button{padding-inline:0!important;min-width:0}}
+/* first screen: groups of products slide through the circle */
+.hero.ed .hpic.sets{touch-action:pan-y;user-select:none;-webkit-user-select:none}.hero.ed .hpic.sets img{will-change:transform;-webkit-user-drag:none}
+@media (max-width:699px){.hero.ed .hpic.sets img{width:min(90vw,370px)!important;height:auto!important;aspect-ratio:4/3;top:14px!important;max-width:none}}
+@media (max-width:349px){.hero.ed .hpic.sets img{width:84vw!important;top:12px!important}}
+@media (min-width:700px){.hero.ed .hpic.sets img{width:78%!important;height:auto!important;aspect-ratio:4/3;top:9%!important;max-width:none}}
+/* ---------- filters: a drawer on phones, a column on computers ---------- */
+.fxs{display:none}.gcols{display:block}
+.fbar{display:flex;gap:6px;align-items:center;width:100%}
+.fbtn,.fbar .sortw{flex:1 1 0!important;display:flex!important;align-items:center;justify-content:center;gap:9px;height:48px!important;min-height:48px;width:auto!important;min-width:0!important;border:0!important;border-radius:999px!important;background:var(--mist)!important;color:var(--ink)!important;font:500 14.5px/1 var(--f-body)!important;position:relative;cursor:pointer;padding:0 14px!important;overflow:hidden}
+.fbtn{background:var(--ch)!important;color:#fff!important}.fbtn svg,.fbar .sortw svg{width:20px;height:20px;flex:none;color:inherit}.fbtn b{display:grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--pt);color:var(--ch);font:600 12.5px/1 var(--f-num)}
+.fbar .sortw select{position:absolute!important;inset:0;width:100%!important;height:100%!important;opacity:0;cursor:pointer}
+#lpf{display:grid;gap:10px}#filters{display:grid!important;gap:10px;min-width:0}#filters .cats{min-width:0;max-width:100%}
+.fxd{position:fixed;inset:0;z-index:40}.fxd .sc{position:absolute;inset:0;background:rgba(28,10,18,.5);opacity:0;transition:opacity .25s}.fxd.in .sc{opacity:1}
+.fxd .pn{position:absolute;inset-block:0;inset-inline-start:0;width:min(88vw,400px);background:#fff;display:flex;flex-direction:column;transition:transform .32s var(--go);border-start-end-radius:28px;border-end-end-radius:28px;overflow:hidden}
+html[dir=rtl] .fxd .pn{transform:translateX(102%)}html[dir=ltr] .fxd .pn{transform:translateX(-102%)}html .fxd.in .pn{transform:none!important}
+.fxd .hd{display:flex;align-items:center;gap:12px;padding:calc(14px + env(safe-area-inset-top,0px)) 20px 10px}.fxd .hd b{flex:1;font:300 28px/1.3 var(--f-display)}
+.fxd .cl,.fxc{border:0;background:none;color:var(--ch);font:500 13.5px/1 var(--f-body);min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}.fxd .cl[hidden]{display:none}
+.fxd .x{width:44px;height:44px;border:0;border-radius:50%;background:var(--mist);color:var(--ink);display:grid;place-items:center;flex:none;cursor:pointer}.fxd .x svg{width:18px;height:18px}
+.fxd .bd{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:0 20px 12px;-webkit-overflow-scrolling:touch}
+.fxd .ft{padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -10px 24px -18px rgba(28,10,18,.35)}.fxd .ft .cta{width:100%;margin:0!important;min-height:54px}.fxd .ft .cta:disabled{opacity:.45}
+.fxg{border-top:1px solid var(--hair)}.fxg:first-child{border-top:0}
+.fxg summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:56px;cursor:pointer;font:500 16px/1.4 var(--f-body);color:var(--ink)}.fxg summary::-webkit-details-marker{display:none}.fxg summary span{flex:none}.fxg summary b{display:grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--ch);color:#fff;font:600 11.5px/1 var(--f-num)}
+.fxg summary::after{content:"";margin-inline-start:auto;width:9px;height:9px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s;opacity:.6}.fxg[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.fxg>div{padding-bottom:14px}
+.fxr{display:flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;font:400 14.5px/1.4 var(--f-body);color:var(--ink);position:relative}.fxr input,.fxsw input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}
+.fxr i{width:22px;height:22px;flex:none;border-radius:7px;border:1.5px solid #CDBFC8;background:#fff;display:grid;place-items:center;transition:background .15s,border-color .15s}.fxr i::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg) scale(0);transition:transform .15s}
+.fxr input:checked+i{background:var(--ch);border-color:var(--ch)}.fxr input:checked+i::after{transform:translateY(-1px) rotate(45deg) scale(1)}.fxr input:checked~span{font-weight:500}.fxr input:focus-visible+i,.fxsw input:focus-visible~i{outline:2px solid var(--ch);outline-offset:3px}
+.fxr span{flex:1;min-width:0;overflow-wrap:anywhere}html[dir=rtl] .fxr span[dir=ltr]{text-align:right}.fxr small{font:400 13px/1 var(--f-num);color:var(--ink2);font-variant-numeric:tabular-nums}.fxr.nil{opacity:.4;cursor:default}
+@media (hover:hover){.fxr:not(.nil):hover span{color:var(--ch)}}
+.fxm{border:0;background:none;color:var(--ch);font:500 13.5px/1 var(--f-body);min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.fxq{width:100%;height:46px;border:0;border-radius:999px;background:var(--mist);padding:0 18px;font:400 14.5px/1 var(--f-body);color:var(--ink);margin-bottom:6px}.fxq:focus{outline:2px solid var(--ch)}
+.fxsw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;position:relative;font:400 14.5px/1.4 var(--f-body);cursor:pointer}.fxsw small{color:var(--ink2);font-family:var(--f-num);margin-inline-start:6px}.fxsw i{width:46px;height:27px;border-radius:999px;background:#D9CDD5;flex:none;position:relative;transition:background .2s}.fxsw i::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:21px;height:21px;border-radius:50%;background:#fff;transition:transform .2s}.fxsw input:checked~i{background:var(--ch)}html[dir=rtl] .fxsw input:checked~i::after{transform:translateX(-19px)}html[dir=ltr] .fxsw input:checked~i::after{transform:translateX(19px)}
+.fxp .pv{display:flex;gap:8px}.fxp .pv span{flex:1;background:var(--mist);border-radius:16px;padding:9px 14px;font:400 12px/1.5 var(--f-body);color:var(--ink2)}.fxp .pv small{display:block;font-size:11.5px}.fxp .pv b{font:500 17px/1.3 var(--f-num);color:var(--ink);font-variant-numeric:tabular-nums}
+.fxp .rg{position:relative;height:44px;margin:8px 13px 0}.fxp .rg::before,.fxp .rg i{content:"";position:absolute;top:20px;height:4px;border-radius:4px}.fxp .rg::before{inset-inline:0;background:#E6DBE2}.fxp .rg i{inset-inline-start:calc(var(--a)*100%);inset-inline-end:calc((1 - var(--b))*100%);background:var(--ch)}
+.fxp input{position:absolute;inset-inline:-13px;top:0;width:calc(100% + 26px);height:44px;margin:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none}.fxp input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid var(--ch);box-shadow:0 2px 8px rgba(28,10,18,.2);cursor:grab}.fxp input::-moz-range-thumb{pointer-events:auto;width:22px;height:22px;border-radius:50%;background:#fff;border:2px solid var(--ch)}.fxp input::-webkit-slider-runnable-track{background:none;height:44px}.fxp input::-webkit-slider-thumb{margin-top:9px}.fxp input:focus-visible::-webkit-slider-thumb{outline:2px solid var(--ch);outline-offset:3px}
+.fchips{margin:0 0 10px!important}.fchip{border:0!important;background:var(--pt)!important;color:var(--ch)!important;border-radius:999px!important;min-height:38px;padding:0 14px!important}.fchip svg{color:var(--ch)!important}
+@media (min-width:1000px){
+  .gcols:has(.fxs:not([hidden])){display:grid;grid-template-columns:268px minmax(0,1fr);gap:36px;align-items:start}.fxs:not([hidden]){display:block;position:sticky;top:150px;max-height:calc(100vh - 170px);overflow-y:auto;overscroll-behavior:contain;padding-inline-end:10px;scrollbar-width:thin;scrollbar-color:#DCCFD7 transparent}.lp .fxs:not([hidden]){top:84px;max-height:calc(100vh - 100px)}
+  .fxh{display:flex;align-items:center;justify-content:space-between;min-height:48px}.fxh b{font:300 26px/1.3 var(--f-display)}.fxr{min-height:38px}
+  .fbtn{display:none!important}.fbar{width:auto;justify-content:flex-end}.fbar .sortw{flex:none!important;width:auto!important;padding:0 18px!important}.fbar .sortw .sl0{display:none}.fbar .sortw select{position:static!important;opacity:1!important;width:auto!important;height:46px!important;background:none!important;font:500 14px/1 var(--f-body);color:var(--ink)}
+  #filters{grid-template-columns:minmax(0,1fr) auto!important}#lpf{grid-template-columns:minmax(0,1fr) auto;align-items:center}#lpf .fbar:only-child{grid-column:1/-1}.lp.s #lpf .fbar{justify-content:flex-end}
+  .gcols:has(.fxs:not([hidden])) .grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media (prefers-reduced-motion:reduce){.fxd .pn,.fxd .sc{transition:none}}
+#filters .cats{margin:0!important;padding:0!important;overflow-x:auto;scrollbar-width:none}
+@media (min-width:1000px){#filters,#lpf{align-items:center}.fbar .sortw{margin:0!important}#gx:not([hidden]){top:186px;max-height:calc(100vh - 200px)}}
 /* end of LIGHT */
 </style>
 <meta name="robots" content="noindex, nofollow">
@@ -2074,7 +2120,7 @@ input[type=search]::-webkit-search-cancel-button{filter:grayscale(1)}
    Until it is there, the parts under the header stay invisible (they keep their place), so nothing the visitor
    already sees jumps when the banners, brands and categories arrive. Never longer than 4 seconds. */
 document.documentElement.classList.add('ld'); if (window.SHOP_MODE === 'wholesale') document.documentElement.classList.add('ws'); setTimeout(function(){ document.documentElement.classList.remove('ld'); }, 4000);
-try { if (parent !== window && parent.LUMIA_PREVIEW && /[?&]preview\b/.test(location.search)) { window.LUMIA_PREVIEW = true; window.SHOP_DATA = JSON.parse(JSON.stringify(parent.LUMIA_PREVIEW.data)); window.HERO_PICK = parent.LUMIA_PREVIEW.hero || ''; } } catch (e) { /* a normal visit */ }
+try { if (parent !== window && parent.LUMIA_PREVIEW && /[?&]preview\b/.test(location.search)) { window.LUMIA_PREVIEW = true; window.SHOP_DATA = JSON.parse(JSON.stringify(parent.LUMIA_PREVIEW.data)); window.HERO_PICK = parent.LUMIA_PREVIEW.hero || ''; window.HERO_SETS = parent.LUMIA_PREVIEW.heroSets || []; } } catch (e) { /* a normal visit */ }
 if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s = document.createElement('script'); s.src = 'data.js?v=' + Date.now(); s.async = true; s.id = 'dataJs';
   s.onload = function(){ s.dataset.st = 'ok'; }; s.onerror = function(){ s.dataset.st = 'err'; }; document.head.appendChild(s); })(); }</script>
 <div class="ann" id="ann"><div class="wrap"><span data-t="ann1">التوصيل إلى جميع محافظات مصر، والدفع عند الاستلام</span></div></div>
@@ -2161,7 +2207,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
   </div>
 </div>
 
-<main class="wrap"><div id="grid"><div class="loading" data-t="loading">جارٍ التحميل…</div></div></main>
+<main class="wrap gcols"><aside class="fxs" id="gx" data-ta="fxT" aria-label="تصفية"></aside><div id="grid"><div class="loading" data-t="loading">جارٍ التحميل…</div></div></main>
 
 <section class="how reveal" id="howSec">
   <div class="wrap">
@@ -2199,6 +2245,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
 <div id="list"></div>
 <div id="page"></div>
 <div id="cartbar"></div>
+<div id="fxd"></div>
 <div id="sheet"></div>
 
 <script>
@@ -2331,7 +2378,7 @@ const I18N = {
     instDone: 'تم التثبيت', later: 'لاحقاً', installed: 'تم تثبيت تطبيق LUMIA على جهازك',
     video: 'فيديو LUMIA', play: 'تشغيل الفيديو', vidH: 'لمحة من LUMIA',
     // category / brand pages, filter chips, empty basket
-    countOf: (n, m) => `${n} من أصل ${m} منتج`, showAll: 'عرض جميع المنتجات', clearF: 'مسح عوامل التصفية',
+    countOf: (n, m) => `${n} من أصل ${m} منتج`, showAll: 'عرض جميع المنتجات', fxT: 'تصفية', fxSort: 'ترتيب', fxShow: n => n ? `عرض ${n} منتج` : 'لا توجد نتائج', fxClear: 'مسح الكل', fxA: 'التوفر', fxB: 'العلامة التجارية', fxC: 'القسم', fxTy: 'نوع المنتج', fxP: 'السعر', fxOnly: 'المنتجات المخفّضة فقط', fxFind: 'ابحث عن علامة', fxAll: n => `عرض الكل (${n})`, fxLess: 'عرض أقل', fxFrom: 'أقل سعر', fxTo: 'أعلى سعر', fxClose: 'إغلاق التصفية', clearF: 'مسح عوامل التصفية',
     rmF: x => `إزالة عامل التصفية: ${x}`, fActive: 'عوامل التصفية المطبّقة', qChip: q => `«${q}»`,
     allBrands: 'جميع العلامات', byBrand: 'التصفية حسب العلامة التجارية', byCat: 'التصفية حسب القسم', avAria: 'التوفر',
     lSearch: n => `ابحث في ${n}`, lEmptyB: 'لا توجد منتجات مطابقة', lEmptyS: 'جرّب تغيير عوامل التصفية أو مسحها.', crumbA: 'القسم والعلامة التجارية',
@@ -2439,7 +2486,7 @@ const I18N = {
     instSteps: ['Tap the Share button <b>⬆︎</b> at the bottom of Safari.', 'Choose <b>“Add to Home Screen”</b>.', 'Tap <b>“Add”</b> — the LUMIA icon appears on your screen.'],
     instDone: 'Done', later: 'Later', installed: 'The LUMIA app is installed on your device',
     video: 'LUMIA video', play: 'Play the video', vidH: 'A look at LUMIA',
-    countOf: (n, m) => `${n} of ${m} product${m === 1 ? '' : 's'}`, showAll: 'Show all products', clearF: 'Clear filters',
+    countOf: (n, m) => `${n} of ${m} product${m === 1 ? '' : 's'}`, showAll: 'Show all products', fxT: 'Filter', fxSort: 'Sort', fxShow: n => n ? `Show ${n} product${n === 1 ? '' : 's'}` : 'No results', fxClear: 'Clear all', fxA: 'Availability', fxB: 'Brand', fxC: 'Category', fxTy: 'Product type', fxP: 'Price', fxOnly: 'On sale only', fxFind: 'Find a brand', fxAll: n => `Show all (${n})`, fxLess: 'Show less', fxFrom: 'Lowest price', fxTo: 'Highest price', fxClose: 'Close filters', clearF: 'Clear filters',
     rmF: x => `Remove filter: ${x}`, fActive: 'Active filters', qChip: q => `“${q}”`,
     allBrands: 'All brands', byBrand: 'Filter by brand', byCat: 'Filter by category', avAria: 'Availability',
     lSearch: n => `Search in ${n}`, lEmptyB: 'No matching products', lEmptyS: 'Try changing or clearing the filters.', crumbA: 'Category and brand',
@@ -2723,11 +2770,34 @@ const catPhoto = c => { const m = (D && D.catImg) || {}, k = String(c || '').tri
 function heroPic(){
   const box = $('hpic'); if (!box || WS || !D) return;
   if (D.heroImg) { box.className = 'hpic own'; box.innerHTML = `<img src="${esc(asset(D.heroImg))}" alt="">`; return; }   // the owner's own top photo wins
+  if ((window.HERO_SETS || []).length > 1) return heroSlide(box, window.HERO_SETS);
   const ok = p => p && p.image && p.price && !p.isSet && avail(p).can;
   const p = [byId(window.HERO_PICK), ...D.products.filter(x => x.stock > 0)].find(ok); if (!p) { box.hidden = true; return; }
   const src = imgSrc(p.image), im = box.querySelector('img'); if (!im || im.getAttribute('src') !== src) box.innerHTML = `<img src="${esc(src)}" alt="" width="1400" height="1400" fetchpriority="high">`;
 }
 
+/* groups of products slide quickly through the circle: 1.7 s each, half a second to change. The next picture must be fully loaded before it may come,
+   so nothing arrives in pieces. It rests while a finger is on it, when it is off the screen or covered, and for people who prefer less motion.
+   A swipe goes to the next or the previous group. Only for looking at: it never waits for or delays anything else. */
+const HS = { i: 0, busy: false, hold: 0, seen: true, t: 0, im: [], on: false };
+function heroSlide(box, list){
+  if (HS.on) return; HS.on = true; box.classList.add('sets');
+  const first = box.querySelector('img') || box.appendChild(Object.assign(new Image(), { src: list[0], alt: '' })); HS.im = [first];
+  const more = () => list.slice(1).forEach((u, k) => { const im = new Image(); im.alt = ''; im.width = 1080; im.height = 810; im.draggable = false; im.src = u; im.decode().then(() => { im.ready = true; }).catch(() => {}); im.style.visibility = 'hidden'; HS.im[k + 1] = im; box.appendChild(im); });
+  first.draggable = false; first.ready = true; const go = () => setTimeout(more, 250); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true });
+  const still = reduceMotion();
+  const move = d => { if (HS.busy) return; const n = HS.im.length; let j = HS.i; for (let s = 1; s < n; s++) { const c = (HS.i + d * s + n * s) % n; if (HS.im[c] && HS.im[c].ready) { j = c; break; } } if (j === HS.i) return;
+    const a = HS.im[HS.i], b = HS.im[j], dir = (EN() ? 1 : -1) * d, X = '-50%'; HS.i = j; b.style.visibility = '';
+    if (still || !a.animate) { a.style.visibility = 'hidden'; return; }
+    HS.busy = true; const o = { duration: 480, easing: 'cubic-bezier(.6,0,.15,1)' };
+    b.animate([{ transform: `translateX(calc(${X} + ${dir * 112}%))` }, { transform: `translateX(${X})` }], o);
+    const an = a.animate([{ transform: `translateX(${X})` }, { transform: `translateX(calc(${X} - ${dir * 112}%))` }], o); an.onfinish = an.oncancel = () => { a.style.visibility = 'hidden'; HS.busy = false; }; };
+  if (window.IntersectionObserver) new IntersectionObserver(e => { HS.seen = e[e.length - 1].isIntersecting; }, { threshold: .35 }).observe(box);
+  let x0 = null; box.addEventListener('pointerdown', e => { x0 = e.clientX; HS.hold = Infinity; });
+  const up = e => { if (x0 == null) return; const dx = e.clientX - x0; x0 = null; HS.hold = Date.now() + 2600; if (Math.abs(dx) > 28) move((dx < 0 ? 1 : -1) * (EN() ? 1 : -1)); };
+  ['pointerup', 'pointercancel'].forEach(n => addEventListener(n, up));
+  let last = Date.now(); if (!still) HS.t = setInterval(() => { const now = Date.now(), rest = !HS.seen || document.hidden || now < HS.hold || document.body.classList.contains('ovl'); if (rest) { last = now; return; } if (now - last >= 2180) { last = now; move(1); } }, 120);
+}
 /* small helpers for product colours */
 const hsl = h => { const n = parseInt(String(h).slice(1), 16), r = (n >> 16) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255, x = Math.max(r, g, b), m = Math.min(r, g, b), d = x - m, l = (x + m) / 2;
   const k = !d ? 0 : x === r ? ((g - b) / d + 6) % 6 : x === g ? (b - r) / d + 2 : (r - g) / d + 4; return [k * 60, d ? d / (1 - Math.abs(2 * l - 1)) : 0, l]; };
@@ -2759,7 +2829,7 @@ function renderSections(){
   const cats = {}; ps.forEach(p => { const c = String(p.category || '').trim(); if (!c) return; (cats[c] = cats[c] || []).push(p); });
   const tiles = Object.entries(cats).sort((a, b) => b[1].length - a[1].length).map(([c, list]) => {
     const own = catPhoto(c), one = (coverOf(list) || {}).image, ph = own || one;
-    return `<a class="ctile${ph ? '' : ' np'}${own ? ' ppl' : ''}" href="#c-${encodeURIComponent(c)}" data-a="catPage" data-k="${esc(c)}"${''}>${ph ? `<span class="cim${own ? ' own' : ''}"><img src="${esc(own ? asset(ph) : imgSrc(ph))}" alt="" loading="lazy" decoding="async"></span>` : ''}<span class="ctx"><b dir="auto">${esc(catName(c))}</b><small>${T('catCount', list.length)}</small></span></a>`; });
+    return `<a class="ctile${ph ? '' : ' np'}${own ? ' ppl' : ''}" href="#c-${encodeURIComponent(c)}" data-a="catPage" data-k="${esc(c)}"${''}>${ph ? `<span class="cim${own ? ' own' : ''}"><img src="${esc(own ? asset(ph) : imgSrc(ph))}" alt="" loading="lazy" decoding="async"></span>` : ''}<span class="ctx"><b dir="auto">${esc(catName(c))}</b><small>${T('catCount', oneCard(list).length)}</small></span></a>`; });
   // the saving bundles always have their own wide tile right after the six biggest categories
   const bi = tiles.findIndex(t => t.includes('data-k="باقات التوفير"')), bun = bi >= 0;
   if (bun) { const t = tiles.splice(bi, 1)[0].replace('class="ctile', 'class="ctile bun'); tiles.splice(Math.min(6, tiles.length), 0, t); }
@@ -2769,7 +2839,7 @@ function renderSections(){
   // every brand that has products gets a tile (a new brand appears by itself), most products first
   const bt = [...brs.values()].sort((a, b) => b.list.length - a.list.length).map(g => {
     const name = Object.entries(g.names).sort((a, b) => b[1] - a[1])[0][0];
-    return `<a class="btile" href="#b-${encodeURIComponent(name)}" data-a="brandPage" data-k="${esc(name)}"><span class="blg${!brandLogo(name) && name.split(/\s+/).some(w => w.length > 9) ? ' long' : ''}" dir="ltr">${brandMark(name, 'lg')}</span><small>${T('catCount', g.list.length)}</small></a>`; });
+    return `<a class="btile" href="#b-${encodeURIComponent(name)}" data-a="brandPage" data-k="${esc(name)}"><span class="blg${!brandLogo(name) && name.split(/\s+/).some(w => w.length > 9) ? ' long' : ''}" dir="ltr">${brandMark(name, 'lg')}</span><small>${T('catCount', oneCard(g.list).length)}</small></a>`; });
   if ($('brandTiles')) { $('brandTiles').hidden = bt.length < 2; $('btiles').innerHTML = bt.join(''); foldBox('btiles', bt.length, 12, 'allBrandsN'); }
   document.querySelectorAll('.navSale').forEach(a => { a.hidden = !ps.some(p => p.was && p.price); });
   document.querySelectorAll('.hnav a[data-k=brandTiles],.mnav a[data-k=brandTiles]').forEach(a => { a.hidden = bt.length < 2; });
@@ -3090,7 +3160,7 @@ function refreshCart(){
   }
 }
 /* page scrolling is locked while any full-screen layer is open, and only then */
-function syncLock(){ const c = $('chat'), on = !!(U.page || U.list || U.sheet || (c && !c.hidden) || $('gate')); document.body.style.overflow = on ? 'hidden' : ''; bnrWhy('ovl', on);
+function syncLock(){ const c = $('chat'), on = !!(U.page || U.list || U.sheet || U.fxd || (c && !c.hidden) || $('gate')); document.body.style.overflow = on ? 'hidden' : ''; bnrWhy('ovl', on);
   document.body.classList.toggle('sheetopen', !!U.sheet); document.body.classList.toggle('ovl', on); document.body.classList.toggle('inlist', !!U.list && !U.page); tabSync(); }   // the floating chat button steps aside while the bag or account panel is open
 function setTitle(){ document.title = U.page && byId(U.page) ? byId(U.page).name + ' · LUMIA' : U.list ? lName(U.list) + ' · LUMIA' : WS ? T('wsTitle') : T('title'); }
 /* a small "pop" on the basket so adding something is clearly seen */
@@ -3135,10 +3205,8 @@ const segHtml = (av, sale, act) => `<div class="seg" role="group" aria-label="${
   .map(([k, l]) => `<button type="button" data-a="${act}" data-k="${k}" class="${av === k ? 'on' : ''} ${k === 'sale' ? 'sale' : ''}" aria-pressed="${av === k}">${FI[k]}${l}</button>`).join('')}</div>`;
 const sortHtml = (sort, id) => `<label class="sortw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16M3.5 16.5 7 20l3.5-3.5M17 20V4M13.5 7.5 17 4l3.5 3.5"/></svg><select class="sort" id="${id}" aria-label="${esc(T('sortAria'))}">${[['group', T('sGroup')], ['avail', T('sAvail')], ['low', T('sLow')], ['high', T('sHigh')], ['brand', T('sBrand')]].map(([k, l]) => `<option value="${k}" ${sort === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>`;
 function renderFilters(){
-  const cats = [...new Set(D.products.map(p => p.category).filter(Boolean))];
-  $('filters').innerHTML = segHtml(U.av, D.products.some(p => p.was), 'av')
-    + (cats.length > 1 ? `<div class="cats">${['', ...cats].map(c => `<button type="button" data-a="cat" data-k="${esc(c)}" class="${U.cat === c ? 'on' : ''}" aria-pressed="${U.cat === c}">${c ? esc(catName(c)) : T('allCats')}</button>`).join('')}</div>` : '')
-    + sortHtml(U.sort, 'sort');
+  const x = U.fx || (U.fx = fxNew()), n = {}; D.products.forEach(p => { if (p.category) n[p.category] = (n[p.category] || 0) + 1; }); const cats = Object.keys(n).sort((a, b) => n[b] - n[a]);
+  $('filters').innerHTML = (cats.length > 1 ? `<div class="cats">${['', ...cats].map(c => { const on = c ? x.c.includes(c) : !x.c.length; return `<button type="button" data-a="cat" data-k="${esc(c)}" class="${on ? 'on' : ''}" aria-pressed="${on}">${c ? esc(catName(c)) : T('allCats')}</button>`; }).join('')}</div>` : '') + fxBar(x, U.sort, 'sort');
 }
 /* one filter + sort for every product list. f = { q, cat, brand, av, sort } (empty = no limit) */
 function filterList(src, f){ const l = filterList0(src, f), o = oneCard(l); if (l.near) o.near = true; return o; }
@@ -3164,6 +3232,7 @@ function filterList0(src, f){
   const same = Object.entries(SAME).filter(([k]) => fold(k) === q).flatMap(([, v]) => v.split('|').map(fold));
   let near = false, list = src.filter(p => inScope(p) && (!q || (d => d.includes(q) || words.every(w => d.includes(w)) || same.some(x => d.includes(x)))(searchDoc(p))));
   if (!list.length && q.length > 2) { list = src.filter(p => inScope(p) && words.every(w => closeTo(w, searchWords(p)))); near = list.length > 0; }
+  if (f.fx) list = list.filter(p => fxOk(p, f.fx, f.skip));
   if (f.av === 'now') list = list.filter(p => p.stock > 0);
   if (f.av === 'pre') list = list.filter(p => p.stock <= 0 && (p.preorder || p.incoming > 0));
   if (f.av === 'sale') list = list.filter(p => p.was);
@@ -3204,7 +3273,86 @@ const PTYPES = [
 /* which type wins when a name fits several (most specific first); the list above is only the display order */
 const PMATCH = ['toothpaste', 'floss', 'gum', 'wipes', 'tools', 'dryshampoo', 'shampoo', 'conditioner', 'hairperfume', 'hairmask', 'hairoil', 'heat', 'deo', 'hand', 'foot', 'hairserum', 'hairtonic', 'facemask', 'mascara', 'blush', 'lips', 'eyeliner', 'powder2', 'face', 'sun', 'shake', 'sweetener', 'efferv', 'gummies', 'capsules', 'tablets', 'styling', 'petroleum', 'bodylotion', 'bodyoil', 'scrub', 'facewash', 'faceserum', 'facecream'];
 const ptype = p => { const t = (String(p.nameEn || '') + ' ' + String(p.name || '')).toLowerCase(); const k = PMATCH.find(k => PTYPES.find(x => x[0] === k)[1].test(t)); return k ? PTYPES.findIndex(x => x[0] === k) : 99; };
-const visible = () => filterList(D.products, U);
+const visible = () => filterList(D.products, mf());
+/* ---------- filters (side panel) ----------
+   One state for each list: b brands, c sections, t kinds of product, a availability, o only offers, p price from–to.
+   Phones: a drawer from the side. Computers: a column beside the products. Every choice shows how many products it gives, before it is tapped. */
+const fxNew = () => ({ b: [], c: [], t: [], a: [], o: 0, p: null });
+const mf = skip => { const x = U.fx || (U.fx = fxNew()); return { q: U.q, sort: U.sort, av: 'all', cat: x.c.length === 1 && skip !== 'c' ? x.c[0] : '', fx: x, skip }; };
+/* kinds of product inside each section: the first rule that fits the name wins */
+const KINDS = {
+  'المكياج': [['blush', 'أحمر خدود', 'Blush', /blush|cheek/], ['brow', 'الحواجب', 'Brows', /brow/], ['shadow', 'ظلال العيون', 'Eyeshadow', /eyeshadow/], ['liner', 'كحل وآيلاينر', 'Eyeliner', /kajal|eyeliner|eye pencil/],
+    ['mascara', 'ماسكارا', 'Mascara', /mascara/], ['lash', 'رموش', 'Lashes', /lash/], ['primer', 'برايمر ومثبت مكياج', 'Primer & setting spray', /primer|setting|fixing spray|mist/], ['found', 'كريم أساس', 'Foundation', /foundation|teint|tinted|perfection cream/],
+    ['conceal', 'كونسيلر', 'Concealer', /concealer|corrector/], ['bronze', 'برونزر وهايلايتر', 'Bronzer & highlighter', /bronzer|highlighter/], ['powder', 'بودرة', 'Powder', /powder/], ['gloss', 'ملمع شفاه', 'Lip gloss', /gloss/], ['lips', 'أحمر شفاه', 'Lipstick', /lip|double touch|stylo/]],
+  'العناية بالبشرة': [['sun', 'واقي شمس', 'Sun care', /sun|uv fluid/], ['mask', 'ماسكات ولصقات', 'Masks & patches', /mask|patch|eye pads/], ['lip', 'العناية بالشفاه', 'Lip care', /\blip\b/], ['eye', 'العناية بالعين', 'Eye care', /\beye\b(?!brow)/], ['serum', 'سيروم ومركزات', 'Serums', /serum|concentrate|corrector|peeling solution|niacinamide 10/],
+    ['clean', 'تنظيف وتونر', 'Cleansers & toners', /cleans|wash|foam|toner|micellar/], ['tools', 'أدوات', 'Tools', /shaper|remover/], ['cream', 'كريمات ومرطبات', 'Creams', /cream|moisturi|ointment|vaseline|suspension|gel|triple action|care|spray/]],
+  'العناية بالشعر': [['dry', 'شامبو جاف', 'Dry shampoo', /dry shampoo/], ['oil', 'زيوت الشعر', 'Hair oils', /oil/], ['tonic', 'تونيك فروة الرأس', 'Scalp tonics', /tonic|scalp/], ['sham', 'شامبو وبلسم', 'Shampoo & conditioner', /shampoo|conditioner/], ['mask', 'ماسكات وعلاج', 'Masks & treatments', /mask|treatment/],
+    ['serum', 'سيروم وعناية بدون شطف', 'Serums & leave-in', /serum|leave-in|fluid|milk/], ['heat', 'حماية من الحرارة', 'Heat protection', /heat/], ['perf', 'عطور الشعر', 'Hair perfume', /perfume/], ['style', 'تصفيف وأدوات', 'Styling & tools', /wax|comb|clip|remover|styl/]],
+  'العناية بالجسم': [['deo', 'مزيل عرق', 'Deodorants', /deo|antiperspirant/], ['hand', 'العناية باليدين', 'Hand care', /hand/], ['foot', 'العناية بالقدمين', 'Foot care', /foot|callus|leg/], ['body', 'لوشن وزيوت الجسم', 'Body lotions & oils', /lotion|milk|essence|oil|vaseline/], ['more', 'عناية خاصة', 'Special care', /./]],
+  'العناية بالفم والأسنان': [['paste', 'معجون أسنان', 'Toothpaste', /toothpaste/], ['gum', 'علكة', 'Chewing gum', /gum/], ['floss', 'خيط وأدوات', 'Floss & tools', /./]],
+  'الفيتامينات والمكملات': [['eff', 'أقراص فوارة', 'Effervescent', /effervescent/], ['gummy', 'للمضغ والاستحلاب', 'Gummies & chewables', /gumm|chewable|bears|pastilles|strips/], ['powder', 'بودرة', 'Powders', /powder|granules|husks/], ['tab', 'أقراص وكبسولات', 'Tablets & capsules', /./]]
+};
+const kindOf = p => { if (p._k !== undefined) return p._k; const l = KINDS[p.category], t = String(p.nameEn || p.name || '').toLowerCase(), k = l && (l.find(x => x[3].test(t)) || l.find(x => x[3].test(String(p.name || '').toLowerCase()))); Object.defineProperty(p, '_k', { value: k ? k[0] : l ? 'other' : '', enumerable: false }); return p._k; };
+const kindName = (c, k) => { const x = (KINDS[c] || []).find(y => y[0] === k); return x ? x[EN() ? 2 : 1] : T('other'); };
+const fxPre = p => p.stock <= 0 && (p.preorder || p.incoming > 0);
+function fxOk(p, x, skip){
+  if (x.b.length && skip !== 'b' && !x.b.includes(bk(p.brand))) return false;
+  if (x.c.length && skip !== 'c' && !x.c.includes(p.category)) return false;
+  if (x.t.length && skip !== 't' && !x.t.includes(kindOf(p))) return false;
+  if (x.a.length && skip !== 'a' && !((x.a.includes('now') && p.stock > 0) || (x.a.includes('pre') && fxPre(p)))) return false;
+  if (x.o && skip !== 'o' && !p.was) return false;
+  if (x.p && skip !== 'p' && !(p.price >= x.p[0] && p.price <= x.p[1])) return false;
+  return true;
+}
+const fxCount = x => x ? x.b.length + x.c.length + x.t.length + x.a.length + (x.o ? 1 : 0) + (x.p ? 1 : 0) : 0;
+/* the list a panel belongs to: the open category / brand / search page, or the long list of the home page */
+const fxCtx = () => U.list ? { l: true, x: U.list.fx || (U.list.fx = fxNew()), src: listSrc(U.list), f: s => lf(U.list, s) } : { l: false, x: U.fx || (U.fx = fxNew()), src: D.products, f: mf };
+const FXU = { shut: {}, more: {}, find: '', key: '', kx: '' };
+const fxList = (c, skip) => filterList(c.src, Object.assign(c.f(skip), { sort: 'avail' }));
+function fxBody(c){
+  const x = c.x, L = U.list, tally = (skip, of) => { const m = new Map(); fxList(c, skip).forEach(p => { const k = of(p); if (k) m.set(k, (m.get(k) || 0) + 1); }); return m; };
+  const row = (g, k, label, n, ltr) => { const on = x[g].includes(k); return `<label class="fxr${!n && !on ? ' nil' : ''}"><input type="checkbox" data-fx="${g}" value="${esc(k)}"${on ? ' checked' : ''}${!n && !on ? ' disabled' : ''}><i></i><span${ltr ? ' dir="ltr"' : ''}>${esc(label)}</span><small>${n}</small></label>`; };
+  const group = (id, title, html, n) => `<details class="fxg" data-fg="${id}"${FXU.shut[id] ? '' : ' open'}><summary><span>${title}</span>${n ? `<b>${n}</b>` : ''}</summary><div>${html}</div></details>`;
+  const cut = (id, rows, keep) => { const open = FXU.more[id]; return rows.slice(0, open ? 999 : keep).join('') + (rows.length > keep ? `<button type="button" class="fxm" data-a="fxMore" data-k="${id}">${open ? T('fxLess') : T('fxAll', rows.length)}</button>` : ''); };
+  let h = '';
+  // sections (not inside one section)
+  const cats = [...new Set(c.src.map(p => p.category).filter(Boolean))];
+  if (!(L && L.t === 'c') && cats.length > 1) { const m = tally('c', p => p.category); h += group('c', T('fxC'), cut('c', cats.sort((a, b) => (x.c.includes(b) - x.c.includes(a)) || (m.get(b) || 0) - (m.get(a) || 0)).map(k => row('c', k, catName(k), m.get(k) || 0)), 7), x.c.length); }
+  // kinds: as soon as it is clear which section
+  const one = L && L.t === 'c' ? L.k : x.c.length === 1 ? x.c[0] : cats.length === 1 ? cats[0] : '';
+  if (KINDS[one]) { const all = [...new Set(c.src.filter(p => p.category === one).map(kindOf))].filter(Boolean); if (all.length > 1) { const m = tally('t', kindOf), pos = k => k === 'other' ? 99 : 0; h += group('t', T('fxTy'), cut('t', all.sort((a, b) => pos(a) - pos(b) || (m.get(b) || 0) - (m.get(a) || 0)).map(k => row('t', k, kindName(one, k), m.get(k) || 0)), 8), x.t.length); } }
+  // brands
+  if (!(L && L.t === 'b')) { const nm = new Map(); c.src.forEach(p => { const k = bk(p.brand); if (k && !nm.has(k)) nm.set(k, String(p.brand).trim()); }); if (nm.size > 1) { const m = tally('b', p => bk(p.brand)), ks = [...nm.keys()].sort((a, b) => (x.b.includes(b) - x.b.includes(a)) || (m.get(b) || 0) - (m.get(a) || 0) || nm.get(a).localeCompare(nm.get(b)));
+    const q = fold(FXU.find), rows = ks.filter(k => !q || fold(nm.get(k)).includes(q)).map(k => row('b', k, nm.get(k), m.get(k) || 0, true));
+    h += group('b', T('fxB'), (nm.size > 9 ? `<input type="search" class="fxq" data-fxq="1" value="${esc(FXU.find)}" placeholder="${esc(T('fxFind'))}" aria-label="${esc(T('fxFind'))}" autocomplete="off">` : '') + `<div class="fxbl">${q ? rows.join('') : cut('b', rows, 7)}</div>`, x.b.length); } }
+  // price
+  const pr = fxList(c, 'p').map(p => p.price).filter(Boolean); if (pr.length > 1 || x.p) { const all = c.src.map(p => p.price).filter(Boolean), lo = Math.floor(Math.min(...all) / 50) * 50, hi = Math.ceil(Math.max(...all) / 50) * 50; if (hi - lo >= 100) { const a = x.p ? Math.max(lo, x.p[0]) : lo, b = x.p ? Math.min(hi, x.p[1]) : hi;
+    h += group('p', T('fxP'), `<div class="fxp" data-lo="${lo}" data-hi="${hi}" style="--a:${(a - lo) / (hi - lo)};--b:${(b - lo) / (hi - lo)}"><div class="pv"><span><small>${T('fxFrom')}</small><b>${money(a)}</b> ${cur()}</span><span><small>${T('fxTo')}</small><b>${money(b)}</b> ${cur()}</span></div><div class="rg"><i></i><input type="range" min="${lo}" max="${hi}" step="50" value="${a}" data-fxp="0" aria-label="${esc(T('fxFrom'))}"><input type="range" min="${lo}" max="${hi}" step="50" value="${b}" data-fxp="1" aria-label="${esc(T('fxTo'))}"></div></div>`, x.p ? 1 : 0); } }
+  // availability and offers
+  { const num = y => filterList(c.src, Object.assign(c.f(), { sort: 'avail', fx: Object.assign({}, x, y) })).length, now = num({ a: ['now'] }), pre = num({ a: ['pre'] }), off = num({ o: 1 }), some = c.src.some(p => p.was);
+    h += group('a', T('fxA'), row('a', 'now', T('fNow'), now) + row('a', 'pre', T('fPre'), pre) + (some ? `<label class="fxsw"><span>${T('fxOnly')} <small>${off}</small></span><input type="checkbox" role="switch" data-fx="o"${x.o ? ' checked' : ''}${!off && !x.o ? ' disabled' : ''}><i></i></label>` : ''), x.a.length + (x.o ? 1 : 0)); }
+  return h;
+}
+const wideFx = () => matchMedia('(min-width:1000px)').matches;
+function fxRender(force){
+  if (!D || !D.products.length) return; const c = fxCtx(), L = U.list, id = c.l ? 'lpx' : 'gx', side = $(id), key = [id, LANG, c.l ? L.t + L.k + L.q : U.q, JSON.stringify(c.x)].join('|');
+  if (!force && FXU.key === key) return; FXU.key = key;
+  const hide = L && L.t === 's' && !L.q.trim();
+  const put = (el, html) => { const y = el.scrollTop, a = document.activeElement, sel = a && el.contains(a) ? (a.dataset.fxq ? '[data-fxq]' : a.dataset.fxp ? `[data-fxp="${a.dataset.fxp}"]` : a.dataset.fx ? `[data-fx="${a.dataset.fx}"]${a.dataset.fx === 'o' ? '' : `[value="${CSS.escape(a.value)}"]`}` : '') : '', at = a && a.selectionStart; el.innerHTML = html; el.scrollTop = y; const b = sel && el.querySelector(sel); if (b) { b.focus({ preventScroll: true }); if (sel === '[data-fxq]') try { b.setSelectionRange(at, at); } catch (e) {} } };
+  if (side) { side.hidden = !!hide || !wideFx(); if (!side.hidden) put(side, `<div class="fxh"><b>${T('fxT')}</b>${fxCount(c.x) ? `<button type="button" class="fxc" data-a="fxClear">${T('fxClear')}</button>` : ''}</div>` + fxBody(c)); }
+  if (U.fxd) { const n = fxList(c).length; put(document.querySelector('.fxd .bd'), fxBody(c)); const b = document.querySelector('.fxd .go'); b.textContent = T('fxShow', n); b.disabled = !n; document.querySelector('.fxd .cl').hidden = !fxCount(c.x); }
+}
+let fxT = 0;
+function fxDo(){ const c = fxCtx(); if (c.l) { listFilters(); listGrid(); } else { renderFilters(); renderGrid(); } fxRender(true); FXU.moved = true; if (!U.fxd) fxTop(); }
+/* new results start from the top of the list */
+function fxTop(){ FXU.moved = false; if (U.list) { const lp = $('lp'), g = $('lpg'); if (lp && g) { const y = g.getBoundingClientRect().top - lp.getBoundingClientRect().top + lp.scrollTop - 130; if (lp.scrollTop > y) lp.scrollTop = Math.max(0, y); } } else listTop(); }
+function doCloseFx(){ const el = document.querySelector('.fxd'); U.fxd = false; syncLock(); if (!el) return; el.classList.remove('in'); const end = () => { if (!U.fxd) $('fxd').innerHTML = ''; }; reduceMotion() ? end() : setTimeout(end, 260); if (FXU.moved) fxTop(); const b = document.querySelector((U.list ? '#lpf' : '#filters') + ' .fbtn'); if (b) b.focus({ preventScroll: true }); }
+function closeFx(){ if (U.fxd && ovState() === 'fx') history.back(); else doCloseFx(); }
+const fxChips = x => [...x.c.map(k => ({ k: 'c:' + k, l: catName(k) })), ...x.t.map(k => ({ k: 't:' + k, l: kindName(U.list && U.list.t === 'c' ? U.list.k : x.c[0] || (Object.keys(KINDS).find(c => KINDS[c].some(y => y[0] === k)) || ''), k) })), ...x.b.map(k => ({ k: 'b:' + k, l: String((D.products.find(p => bk(p.brand) === k) || {}).brand || k).trim() })), ...x.a.map(k => ({ k: 'a:' + k, l: avName(k) })), ...(x.o ? [{ k: 'o:1', l: T('fSale') }] : []), ...(x.p ? [{ k: 'p:1', l: `${money(x.p[0])} – ${money(x.p[1])} ${cur()}` }] : [])];
+const fxDrop = (x, k) => { const g = k[0], v = k.slice(2); if (g === 'o') x.o = 0; else if (g === 'p') x.p = null; else x[g] = x[g].filter(y => y !== v); if (g === 'c') x.t = []; };
+/* the bar above a list: Filter and Sort */
+const FXI = fi('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>');
+const fxBar = (x, sort, id) => `<div class="fbar"><button type="button" class="fbtn" data-a="fxOpen" aria-haspopup="dialog">${FXI}<span>${T('fxT')}</span>${fxCount(x) ? `<b>${fxCount(x)}</b>` : ''}</button>${sortHtml(sort, id).replace('<select', `<span class="sl0">${T('fxSort')}</span><select`)}</div>`;
 /* product cards with group headings (by category, or by brand inside one category) — used by every list */
 function gridHtml(list, f, max = Infinity){
   const key = f.sort === 'group' ? (!f.cat ? 'category' : '') : f.sort === 'brand' && !f.brand ? 'brand' : '';
@@ -3262,14 +3410,15 @@ function specialHtml(term){
   </section>`;
 }
 /* active filters of the main list, as removable chips */
-const mainChips = () => [U.cat && { k: 'cat', l: catName(U.cat) }, U.av !== 'all' && { k: 'av', l: avName(U.av) }, U.q.trim() && { k: 'q', l: T('qChip', U.q.trim()) }].filter(Boolean);
+const mainChips = () => [...fxChips(U.fx || (U.fx = fxNew())), U.q.trim() && { k: 'q', l: T('qChip', U.q.trim()) }].filter(Boolean);
 function renderGrid(){
   if (!D.products.length) { $('grid').innerHTML = specialHtml(''); return; }
   const list = visible(), ch = mainChips();
   const head = chipRow(ch, 'unf', 'unfAll', T('showAll')) + `<div class="count" id="cnt" tabindex="-1">${ch.length ? T('countOf', list.length, oneCard(D.products).length) : T('count', list.length)}</div>`;
+  setTimeout(fxRender, 0);
   if (!list.length) { $('grid').innerHTML = head + specialHtml(U.q.trim()); return; }
-  const fk = [U.q, U.cat, U.av, U.sort].join('|'); if (U.fk !== fk) { U.fk = fk; U.show = 24; }   // a new search or filter starts from the top again
-  $('grid').innerHTML = head + (list.near ? `<div class="note near">${esc(T('closest', U.q.trim()))}</div>` : '') + `<div class="grid">${gridHtml(list, U, U.show)}</div>` + (list.length > U.show ? `<button type="button" class="morebtn" data-a="more">${T('moreN', U.show, list.length)}</button>` : '') + specialHtml('');
+  const fk = [U.q, JSON.stringify(U.fx), U.sort].join('|'); if (U.fk !== fk) { U.fk = fk; U.show = 24; }   // a new search or filter starts from the top again
+  $('grid').innerHTML = head + (list.near ? `<div class="note near">${esc(T('closest', U.q.trim()))}</div>` : '') + `<div class="grid">${gridHtml(list, mf(), U.show)}</div>` + (list.length > U.show ? `<button type="button" class="morebtn" data-a="more">${T('moreN', U.show, list.length)}</button>` : '') + specialHtml('');
 }
 
 /* ---------- cart ---------- */
@@ -3314,10 +3463,12 @@ function doCloseSheet(){ if (U.placed) { U.placed = false; U.sent = false; U.ord
   U.sheet = null; $('sheet').innerHTML = ''; syncLock(); renderCart(); if (U.page) renderPage(); }
 function doChatClose(){ $('chat').hidden = true; $('chatFab').hidden = false; syncLock(); }
 window.addEventListener('popstate', () => {
-  if (U.sheet && ovState() !== 'sheet') doCloseSheet();
+  // Back always closes what is open on top, also when the step before it looks the same (Back, Forward, open again)
+  if (U.fxd) { doCloseFx(); return; }
+  if (U.sheet) doCloseSheet();
   const c = $('chat'); if (c && !c.hidden && ovState() !== 'chat') doChatClose();
 });
-function openSheet(s){ if (!U.sheet) { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
+function openSheet(s){ if (!U.sheet && ovState() !== 'sheet') { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
 function closeSheet(){ if (U.sheet && ovState() === 'sheet') history.back(); else doCloseSheet(); }
 function renderSheet(){
   const keep = document.querySelector('.sheet')?.scrollTop;
@@ -3542,7 +3693,7 @@ function setProductLd(p){
    so the in-page Back can use history.back(); without it (a shared link) Back goes to the homepage. */
 const lName = L => L.t === 's' ? T('searchAria') : L.t === 'c' ? catName(L.k) : L.name;
 const listSrc = L => D.products.filter(p => L.t === 's' ? true : L.t === 'c' ? p.category === L.k : bk(p.brand) === bk(L.k));
-const lf = L => ({ cat: L.t === 'c' ? L.k : L.cat, brand: L.t === 'b' ? L.k : L.brand, av: L.av, sort: L.sort, q: L.q });
+const lf = (L, skip) => { const x = L.fx || (L.fx = fxNew()); return { cat: L.t === 'c' ? L.k : x.c.length === 1 && skip !== 'c' ? x.c[0] : '', brand: L.t === 'b' ? L.k : '', av: 'all', sort: L.sort, q: L.q, fx: x, skip }; };
 function saveList(){ if (U.list && !U.page && $('lp')) { try { history.replaceState(Object.assign({}, history.state, { lst: Object.assign({}, U.list, { top: $('lp').scrollTop }) }), ''); } catch (e) {} } }
 function setList(t, k){
   if (!t) { if (U.list) closeList(); return; }
@@ -3553,7 +3704,7 @@ function setList(t, k){
   const L = U.list;
   if (L && L.t === t && (t !== 'b' ? L.k === k : bk(L.k) === bk(k))) return;   // same page (back from a product): keep it as it is
   const s = history.state && history.state.lst, same = s && s.t === t && s.k === k;
-  U.list = Object.assign({ brand: '', cat: '', av: 'all', sort: t === 's' ? 'rel' : 'group', q: '' }, same ? s : {}, { t, k, name: t === 'b' ? String(first.brand).trim() : k });
+  FXU.find = ''; FXU.more = {}; U.list = Object.assign({ fx: fxNew(), sort: t === 's' ? 'rel' : 'group', q: '' }, same ? s : {}, { t, k, name: t === 'b' ? String(first.brand).trim() : k });
   delete U.list.top;
   renderList(); syncLock(); setTitle();
   if (same && s.top) $('lp').scrollTop = s.top;
@@ -3573,48 +3724,50 @@ function renderList(keep){
     <div class="pdp-top"><button class="ib" type="button" data-a="lback" aria-label="${T('back')}">${PI.back}</button><span class="mk">LUMIA</span>
       <button class="ib" type="button" id="lpBag" data-a="cart" aria-label="${T('order')}">${PI.bag}${t.count ? `<span class="n">${t.count}</span>` : ''}</button></div>
     <div class="wrap lp-body">
-      <div class="lp-head"${L.t === 's' ? ' hidden' : ''}>${vis}<div><h1 id="lpH" tabindex="-1" dir="${L.t === 'b' ? 'ltr' : 'auto'}">${L.t === 'b' ? brandMark(L.name, 'lg', false) : esc(n)}</h1><div class="count">${T('count', src.length)}</div></div></div>
+      <div class="lp-head"${L.t === 's' ? ' hidden' : ''}>${vis}<div><h1 id="lpH" tabindex="-1" dir="${L.t === 'b' ? 'ltr' : 'auto'}">${L.t === 'b' ? brandMark(L.name, 'lg', false) : esc(n)}</h1><div class="count">${T('count', oneCard(src).length)}</div></div></div>
       <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
         <input id="lq" type="search" value="${esc(L.q)}" placeholder="${esc(L.t === 's' ? T('searchPh') : T('lSearch', n))}" aria-label="${esc(L.t === 's' ? T('searchPh') : T('lSearch', n))}" enterkeyhint="search" autocomplete="off"></label>
       <div id="lpf"></div>
-      <div id="lpg"></div>
+      <div class="gcols"><aside class="fxs" id="lpx" aria-label="${esc(T('fxT'))}"></aside><div id="lpg"></div></div>
     </div></div>`;
   listFilters(); listGrid();
   if (top) $('lp').scrollTop = top;
 }
 /* inside a category: one chip per brand in it; inside a brand: one chip per category it has; then availability + sort */
 function listFilters(){
-  const L = U.list; if (L.t === 's') { $('lpf').innerHTML = ''; return; }
-  const src = listSrc(L), sub = L.t === 'c' ? 'brand' : 'cat', seen = new Map();
-  src.forEach(p => { const v = String((sub === 'brand' ? p.brand : p.category) || '').trim(), k = sub === 'brand' ? bk(v) : v; if (k && !seen.has(k)) seen.set(k, v); });
-  const opts = [...seen.values()].sort((a, b) => (sub === 'cat' ? catName(a) : a).localeCompare(sub === 'cat' ? catName(b) : b));
-  const on = v => sub === 'brand' ? bk(L.brand) === bk(v) : L.cat === v;
-  const chips = opts.length > 1 ? `<div class="filters"><div class="cats" role="group" aria-label="${esc(T(sub === 'brand' ? 'byBrand' : 'byCat'))}">${['', ...opts].map(v => `<button type="button" data-a="lsub" data-k="${esc(v)}" class="${on(v) ? 'on' : ''}" aria-pressed="${on(v)}"${v && sub === 'brand' ? ' dir="ltr"' : ''}>${v ? (sub === 'brand' ? brandMark(v) : esc(catName(v))) : T(sub === 'brand' ? 'allBrands' : 'allCats')}</button>`).join('')}</div></div>` : '';
-  $('lpf').innerHTML = chips + `<div class="filters">${segHtml(L.av, src.some(p => p.was), 'lav')}${sortHtml(L.sort, 'lsort')}</div>`;
+  const L = U.list, x = L.fx || (L.fx = fxNew()); if (L.t === 's') { $('lpf').innerHTML = L.q.trim() ? fxBar(x, L.sort, 'lsort') : ''; return; }
+  const src = listSrc(L), sub = L.t === 'c' ? 'b' : 'c', seen = new Map();
+  src.forEach(p => { const v = String((sub === 'b' ? p.brand : p.category) || '').trim(), k = sub === 'b' ? bk(v) : v; if (k) { const g = seen.get(k) || { v, n: 0 }; g.n++; seen.set(k, g); } });
+  const opts = [...seen].sort((a, b) => (x[sub].includes(b[0]) - x[sub].includes(a[0])) || b[1].n - a[1].n);
+  const chips = opts.length > 1 ? `<div class="filters"><div class="cats" role="group" aria-label="${esc(T(sub === 'b' ? 'byBrand' : 'byCat'))}">${[['', { v: '' }], ...opts].map(([k, g]) => { const on = k ? x[sub].includes(k) : !x[sub].length; return `<button type="button" data-a="lsub" data-k="${esc(k)}" class="${on ? 'on' : ''}" aria-pressed="${on}"${k && sub === 'b' ? ' dir="ltr"' : ''}>${k ? (sub === 'b' ? brandMark(g.v) : esc(catName(g.v))) : T(sub === 'b' ? 'allBrands' : 'allCats')}</button>`; }).join('')}</div></div>` : '';
+  const y = $('lpf').querySelector('.cats'), sx = y ? y.scrollLeft : 0; $('lpf').innerHTML = chips + fxBar(x, L.sort, 'lsort'); const z = $('lpf').querySelector('.cats'); if (z) z.scrollLeft = sx;
 }
 function listGrid(){
   const L = U.list; if (!L || !$('lpg')) return;
   if (L.t === 's') return searchGrid(L);
   const src = listSrc(L), f = lf(L), list = filterList(src, f);
-  const ch = [L.t === 'c' && L.brand && { k: 'sub', l: L.brand }, L.t === 'b' && L.cat && { k: 'sub', l: catName(L.cat) }, L.av !== 'all' && { k: 'av', l: avName(L.av) }, L.q.trim() && { k: 'q', l: T('qChip', L.q.trim()) }].filter(Boolean);
+  setTimeout(fxRender, 0);
+  const ch = [...fxChips(L.fx), L.q.trim() && { k: 'q', l: T('qChip', L.q.trim()) }].filter(Boolean);
   $('lpg').innerHTML = chipRow(ch, 'lunf', 'lunfAll', T('clearF'))
     + (ch.length ? `<div class="count" id="lcnt" tabindex="-1">${T('countOf', list.length, oneCard(src).length)}</div>` : '')
     + (list.length ? `<div class="grid">${gridHtml(list, f)}</div>` : `<div class="empty"><b>${T('lEmptyB')}</b>${T('lEmptyS')}<br><button type="button" class="fall" data-a="lunfAll">${T('clearF')}</button></div>`);
 }
 /* the search page: before typing: last searches, categories, brands. While typing: matching brands and categories, then the products, best match first */
 function searchGrid(L){
-  const q = L.q.trim(), box = $('lpg'), brands = [...D.products.reduce((m, p) => { const k = bk(p.brand); if (k) { const v = m.get(k) || { name: p.brand, n: 0 }; v.n++; m.set(k, v); } return m; }, new Map()).values()].sort((a, b) => b.n - a.n), cats = [...D.products.reduce((m, p) => m.set(p.category, (m.get(p.category) || 0) + 1), new Map())].filter(x => x[0]).sort((a, b) => b[1] - a[1]);
+  setTimeout(fxRender, 0); listFilters();
+  const all1 = oneCard(D.products), q = L.q.trim(), box = $('lpg'), brands = [...all1.reduce((m, p) => { const k = bk(p.brand); if (k) { const v = m.get(k) || { name: p.brand, n: 0 }; v.n++; m.set(k, v); } return m; }, new Map()).values()].sort((a, b) => b.n - a.n), cats = [...all1.reduce((m, p) => m.set(p.category, (m.get(p.category) || 0) + 1), new Map())].filter(x => x[0]).sort((a, b) => b[1] - a[1]);
   if (!q) { const last = store.get('lumia_q', []);
     box.innerHTML = `<div class="srx">${last.length ? `<h2>${T('sLast')}</h2><div class="chips">${last.map(x => `<button type="button" data-a="sGo" data-k="${esc(x)}" dir="auto">${esc(x)}</button>`).join('')}</div>` : ''}
       <h2>${T('navCats')}</h2><div class="chips">${cats.map(([c, n]) => `<button type="button" data-a="catPage" data-k="${esc(c)}">${esc(catName(c))}<small>${n}</small></button>`).join('')}</div>
       <h2>${T('navBrands')}</h2><div class="chips">${brands.slice(0, 12).map(b => `<button type="button" data-a="brandPage" data-k="${esc(b.name)}" dir="ltr">${esc(b.name)}<small>${b.n}</small></button>`).join('')}</div></div>`; return; }
   const fq = fold(q), hitB = fq.length > 1 ? brands.filter(b => fold(b.name).includes(fq)).slice(0, 3) : [], hitC = fq.length > 2 ? cats.filter(([c]) => fold(catName(c)).includes(fq) || fold(c).includes(fq)).slice(0, 3) : [];
   let list = filterList(D.products.slice(), Object.assign(lf(L), { sort: 'rel' })), close = false;
+  if (!list.length && fxCount(L.fx)) { box.innerHTML = chipRow(fxChips(L.fx), 'lunf', 'fxClear', T('clearF')) + `<div class="empty"><b>${T('lEmptyB')}</b>${T('lEmptyS')}<br><button type="button" class="fall" data-a="fxClear">${T('clearF')}</button></div>`; return; }
   if (!list.length) { // the closest ones: any of the words, then a similar word
     const w = fq.split(/\s+/).filter(x => x.length > 2); list = oneCard(D.products.filter(p => w.some(x => searchDoc(p).includes(x) || closeTo(x, searchWords(p))))).slice(0, 6); close = true; }
   const max = L.max || 24;
   box.innerHTML = `${hitB.length + hitC.length ? `<div class="srm">${hitB.map(b => `<button type="button" data-a="brandPage" data-k="${esc(b.name)}">${T('sBrandAll', `<b dir="ltr">${esc(b.name)}</b>`, b.n)}</button>`).join('')}${hitC.map(([c, n]) => `<button type="button" data-a="catPage" data-k="${esc(c)}">${T('sCatAll', `<b>${esc(catName(c))}</b>`, n)}</button>`).join('')}</div>` : ''}
-    ${close ? specialHtml(q) + (list.length ? `<h2 class="sec-h" style="font-size:19px;margin:24px 0 12px">${T('sClose')}</h2>` : '') : `<div class="count" id="lcnt" aria-live="polite">${T('count', list.length)}</div>`}
+    ${chipRow(fxChips(L.fx), 'lunf', 'fxClear', T('clearF'))}${close ? specialHtml(q) + (list.length ? `<h2 class="sec-h" style="font-size:19px;margin:24px 0 12px">${T('sClose')}</h2>` : '') : `<div class="count" id="lcnt" aria-live="polite">${T('count', list.length)}</div>`}
     ${list.length ? `<div class="grid">${list.slice(0, max).map(card).join('')}</div>` : ''}${list.length > max ? `<button type="button" class="morebtn" data-a="sMore">${T('moreN', max, list.length)}</button>` : ''}`;
 }
 let sSave; const sKeep = q => { clearTimeout(sSave); sSave = setTimeout(() => { q = q.trim(); if (q.length > 2) store.set('lumia_q', [q, ...store.get('lumia_q', []).filter(x => x !== q)].slice(0, 6)); }, 1800); };
@@ -3946,13 +4099,19 @@ const A = {
   brandPage: (d, el, e) => openList('b', d.k, el, e),
   brand: (d, el, e) => openList('b', d.k, el, e),
   lback: () => { if (history.state && history.state.back) history.back(); else { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} route(); } },
-  lsub: d => { const L = U.list; if (L.t === 'c') L.brand = d.k; else L.cat = d.k; listFilters(); listGrid(); keepFocus('#lpf', d); },
-  lav: d => { U.list.av = d.k; listFilters(); listGrid(); keepFocus('#lpf', d); },
-  lunf: d => { const L = U.list; if (d.k === 'sub') L.brand = L.cat = ''; if (d.k === 'av') L.av = 'all'; if (d.k === 'q') { L.q = ''; $('lq').value = ''; } listFilters(); listGrid(); chipFocus('#lpg', 'lpH'); },
-  lunfAll: () => { Object.assign(U.list, { brand: '', cat: '', av: 'all', q: '' }); $('lq').value = ''; listFilters(); listGrid(); $('lpH').focus({ preventScroll: true }); },
+  lsub: d => { const L = U.list, g = L.t === 'c' ? 'b' : 'c', x = L.fx; x[g] = !d.k || (x[g].length === 1 && x[g][0] === d.k) ? [] : [d.k]; if (g === 'c') x.t = []; listFilters(); listGrid(); keepFocus('#lpf', d); },
+  lunf: d => { const L = U.list; if (d.k === 'q') { L.q = ''; $('lq').value = ''; } else fxDrop(L.fx, d.k); listFilters(); listGrid(); chipFocus('#lpg', 'lpH'); },
+  lunfAll: () => { Object.assign(U.list, { fx: fxNew(), q: '' }); $('lq').value = ''; listFilters(); listGrid(); $('lpH').focus({ preventScroll: true }); },
+  // side panel
+  fxOpen: () => { if (U.fxd) return; U.fxd = true; FXU.moved = false; if (ovState() !== 'fx') try { history.pushState(Object.assign({}, history.state, { ov: 'fx' }), ''); } catch (e) {}
+    $('fxd').innerHTML = `<div class="fxd" role="dialog" aria-modal="true" aria-label="${esc(T('fxT'))}"><div class="sc" data-a="fxClose"></div><div class="pn"><div class="hd"><b>${T('fxT')}</b><button type="button" class="cl" data-a="fxClear">${T('fxClear')}</button><button type="button" class="x" data-a="fxClose" aria-label="${esc(T('fxClose'))}">${IC.x}</button></div><div class="bd"></div><div class="ft"><button type="button" class="cta go" data-a="fxClose"></button></div></div></div>`;
+    syncLock(); fxRender(true); const el = document.querySelector('.fxd'); el.offsetWidth; el.classList.add('in'); el.querySelector('.x').focus({ preventScroll: true }); },
+  fxClose: () => closeFx(),
+  fxClear: () => { const c = fxCtx(), n = fxNew(); if (c.l) U.list.fx = n; else U.fx = n; fxDo(); },
+  fxMore: d => { FXU.more[d.k] = !FXU.more[d.k]; fxRender(true); },
   // main list: remove one filter chip / all of them
-  unf: d => { if (d.k === 'cat') U.cat = ''; if (d.k === 'av') U.av = 'all'; if (d.k === 'q') { U.q = ''; $('q').value = ''; } renderFilters(); renderGrid(); listTop(); chipFocus('#grid', 'cnt'); },
-  unfAll: () => { U.cat = ''; U.av = 'all'; U.q = ''; $('q').value = ''; renderFilters(); renderGrid(); listTop(); $('cnt')?.focus({ preventScroll: true }); },
+  unf: d => { if (d.k === 'q') { U.q = ''; $('q').value = ''; } else fxDrop(U.fx, d.k); renderFilters(); renderGrid(); listTop(); chipFocus('#grid', 'cnt'); },
+  unfAll: () => { U.fx = fxNew(); U.q = ''; $('q').value = ''; renderFilters(); renderGrid(); listTop(); $('cnt')?.focus({ preventScroll: true }); },
   // empty the basket (name/phone/address stay); the toast offers Undo for 6 seconds
   emptyCart: () => {
     const prev = Object.assign({}, cart);
@@ -4048,8 +4207,8 @@ const A = {
   close: () => closeSheet(),
   scrim: (d, el, e) => { if (e.target === el) closeSheet(); },
   // (from the homepage tiles/banner: also jump down to the products)
-  av: d => { U.av = d.k; renderFilters(); renderGrid(); if (!d.go) listTop(); if (d.go) $('shop').scrollIntoView({ behavior: 'smooth' }); else keepFocus('#filters', d); },
-  cat: d => { U.cat = d.k; renderFilters(); renderGrid(); if (!d.go) listTop(); if (d.go) $('shop').scrollIntoView({ behavior: 'smooth' }); else keepFocus('#filters', d); },
+  av: d => { U.fx = Object.assign(fxNew(), d.k === 'sale' ? { o: 1 } : d.k === 'all' ? {} : { a: [d.k] }); renderFilters(); renderGrid(); if (!d.go) listTop(); if (d.go) $('shop').scrollIntoView({ behavior: 'smooth' }); else keepFocus('#filters', d); },
+  cat: d => { const x = U.fx || (U.fx = fxNew()); x.c = d.k ? [d.k] : []; x.t = []; renderFilters(); renderGrid(); if (!d.go) listTop(); if (d.go) $('shop').scrollIntoView({ behavior: 'smooth' }); else keepFocus('#filters', d); },
   clear: () => { U.promo = ''; store.set('lumia_promo', ''); cart = {}; store.set(CART_KEY, cart); U.sent = false; U.orderNo = ''; U.mailed = false; closeSheet(); renderGrid(); if (U.list) { listGrid(); listBag(); } toast(T('thanks')); },
   /* the website order: it reaches the shop at once (the shop's order script), then a clear "received" page; WhatsApp is only an optional copy */
   place: async () => {
@@ -4182,7 +4341,17 @@ document.addEventListener('input', e => { const f = e.target.dataset.f; if (f) {
   if (f && U.ferr && U.ferr[e.target.id]) { delete U.ferr[e.target.id]; e.target.classList.remove('bad'); const m = $(e.target.id + 'E'); if (m) m.remove(); }
   if (e.target.id === 'lq' && U.list) { U.list.q = e.target.value; delete U.list.max; if (U.list.t === 's') { $('lp').scrollTop = 0; sKeep(U.list.q); } listGrid(); } });   // search inside a category/brand page
 $('q').addEventListener('input', e => { U.q = e.target.value; renderGrid(); listTop(); });
-document.addEventListener('change', e => { if (e.target.id === 'fg') { form.gov = e.target.value; keepForm(true); if (U.ferr) delete U.ferr.fg; renderSheet(); return; } if (e.target.id === 'sort') { U.sort = e.target.value; renderGrid(); listTop(); } if (e.target.id === 'lsort' && U.list) { U.list.sort = e.target.value; listGrid(); } });
+document.addEventListener('toggle', e => { const d = e.target; if (d.dataset && d.dataset.fg) FXU.shut[d.dataset.fg] = !d.open; }, true);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && U.fxd) { e.stopImmediatePropagation(); closeFx(); } }, true);
+{ let w = null; addEventListener('resize', () => { const n = wideFx(); if (w !== n) { w = n; if (D) fxRender(true); } }); }
+document.addEventListener('input', e => { const t = e.target;
+  if (t.dataset.fxq) { FXU.find = t.value; fxRender(true); return; }
+  if (t.dataset.fxp) { const b = t.closest('.fxp'), r = [...b.querySelectorAll('input')], i = +t.dataset.fxp, lo = +b.dataset.lo, hi = +b.dataset.hi; if (i ? +t.value < +r[0].value + 50 : +t.value > +r[1].value - 50) t.value = i ? +r[0].value + 50 : +r[1].value - 50;
+    b.style.setProperty('--a', (r[0].value - lo) / (hi - lo)); b.style.setProperty('--b', (r[1].value - lo) / (hi - lo)); b.querySelectorAll('.pv b').forEach((x, k) => { x.textContent = money(+r[k].value); }); } });
+document.addEventListener('change', e => { const t = e.target;
+  if (t.dataset.fxp) { const b = t.closest('.fxp'), r = [...b.querySelectorAll('input')], x = fxCtx().x, v = [+r[0].value, +r[1].value]; x.p = v[0] <= +b.dataset.lo && v[1] >= +b.dataset.hi ? null : v; fxDo(); return; }
+  if (t.dataset.fx) { const x = fxCtx().x, g = t.dataset.fx; if (g === 'o') x.o = t.checked ? 1 : 0; else { x[g] = t.checked ? [...x[g], t.value] : x[g].filter(k => k !== t.value); if (g === 'c') x.t = []; } fxDo(); return; }
+  if (e.target.id === 'fg') { form.gov = e.target.value; keepForm(true); if (U.ferr) delete U.ferr.fg; renderSheet(); return; } if (e.target.id === 'sort') { U.sort = e.target.value; renderGrid(); listTop(); } if (e.target.id === 'lsort' && U.list) { U.list.sort = e.target.value; listGrid(); } });
 new IntersectionObserver(([en]) => $('shop').classList.toggle('stuck', !en.isIntersecting), { threshold: 0 }).observe(document.querySelector('.hero'));
 
 /* sample data, only used when the page is opened without its data file */
