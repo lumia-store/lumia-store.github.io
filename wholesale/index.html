@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-28.5"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="lumia-shop" content="2026-12-29.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2143,6 +2143,16 @@ html[dir=rtl] .fxd .pn{transform:translateX(102%)}html[dir=ltr] .fxd .pn{transfo
 .rfpic{margin:14px 0 4px}.rfpic label{display:flex;align-items:center;gap:14px;border:1.5px dashed #CDBFC8;border-radius:20px;padding:14px 18px;cursor:pointer;position:relative;color:var(--ch)}.rfpic input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;min-height:0!important}.rfpic label svg{width:30px;height:30px;flex:none}.rfpic b{display:block;font-weight:500;font-size:15px}.rfpic small{font-size:13px;color:var(--ink2)}.rfpic label:focus-within{outline:2px solid var(--ch)}.rfim{position:relative;display:inline-block}.rfim img{width:128px;height:128px;object-fit:cover;border-radius:20px;display:block}.rfim button{position:absolute;top:-8px;inset-inline-end:-8px;width:40px;height:40px;border-radius:50%;border:3px solid #fff;background:var(--ch);color:#fff;display:grid;place-items:center;cursor:pointer}.rfim svg{width:14px;height:14px}
 .hp{position:absolute!important;inset-inline-start:0;width:1px!important;height:1px!important;min-height:0!important;opacity:0;pointer-events:none;padding:0!important}.rfok{margin:16px 0 14px;align-items:flex-start!important;padding:6px 0}.rfok span{font-size:13.5px;line-height:1.7}.sheet .rfok input{min-height:0!important}
 @media (prefers-reduced-motion:reduce){.vi img,.rfst i,.rvbtn{transition:none}}
+/* like a real app: exactly as wide as the phone. Rows that are made for swiping still swipe; the page itself never moves sideways and never zooms */
+html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscroll-behavior-x:none;max-width:100%}
+.lp,#lp,.pdp,.sheet,.fxd .bd,.chat{overflow-x:hidden!important;overscroll-behavior-x:none}.hrt,.vtr,.rvph,.strack,.nstrack,.track{overscroll-behavior-x:contain}
+@supports (-webkit-touch-callout:none){input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:max(16px,1em)!important}}
+.pdp .gal{position:relative}.track[data-a=zoom] img{cursor:zoom-in}.zb{position:absolute;inset-inline-end:14px;bottom:14px;z-index:3;width:46px;height:46px;border:0;border-radius:50%;background:var(--mist);color:var(--ch);display:grid;place-items:center;cursor:pointer}.zb svg{width:22px;height:22px}
+.zv{position:fixed;inset:0;z-index:400;background:#fff;touch-action:none!important;overscroll-behavior:none;user-select:none;-webkit-user-select:none;animation:zin .22s var(--go)}@keyframes zin{from{opacity:0}}
+.zs{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:zoom-in}.zv.in .zs{cursor:grab}.zs img{width:100%;height:100%;object-fit:contain;display:block;will-change:transform;-webkit-touch-callout:none}
+.zx,.za{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:var(--ch);color:#fff;display:grid;place-items:center;cursor:pointer}.zx{top:calc(14px + env(safe-area-inset-top,0px));inset-inline-end:14px}.zx svg{width:18px;height:18px}.za{top:50%;margin-top:-24px;background:var(--mist);color:var(--ch)}.za svg{width:20px;height:20px}.za.p{left:18px}.za.n{right:18px}.zv .za.p svg{transform:scaleX(-1)!important}.zv .za.n svg{transform:none!important}@media (hover:none){.za{display:none}}
+.zn{pointer-events:none;position:absolute;top:calc(28px + env(safe-area-inset-top,0px));inset-inline-start:22px;font:500 14px/1.4 var(--f-num);color:var(--ink)}.zh{position:absolute;bottom:calc(26px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;border-radius:999px;padding:11px 20px;font-size:14px;line-height:1.5;pointer-events:none;transition:opacity .4s}.zh.off,.zv.in .zh{opacity:0}
+@media (prefers-reduced-motion:reduce){.zv{animation:none}}
 /* end of LIGHT */
 </style>
 <meta name="robots" content="noindex, nofollow">
@@ -2384,6 +2394,7 @@ const I18N = {
     promoMin: (m, more) => `يُطبَّق هذا الكود على الطلبات بقيمة ${m} ج.م أو أكثر — أضف منتجات بقيمة ${more} ج.م لتحصل على الخصم`,
     promoFixed: v => `خصم ${v} ج.م`, promoPct: (v, max) => `خصم ${v}%${max ? ' (بحد أقصى ' + max + ' ج.م)' : ''}`,
     discount: 'الخصم', afterDisc: 'الإجمالي بعد الخصم', promoEnter: 'اكتب كود الخصم أولاً', promoDone: v => `تم تطبيق الخصم: ${v} ج.م`, promoSaved: 'تم حفظ الكود',
+    zmOpen: 'تكبير الصورة', zmHint: 'قرّب بإصبعين أو اضغط مرتين', zmPrev: 'الصورة السابقة', zmNext: 'الصورة التالية',
     rvH: 'آراء العملاء', rvHome: 'آراء عملائنا', rvN: n => n === 1 ? 'تقييم واحد' : n === 2 ? 'تقييمان' : n < 11 ? `${n} تقييمات` : `${n} تقييماً`, rvOf: (a, n) => `${a} من 5، ${n}`, rvStar: n => `${n} من 5 نجوم`, rvW: 'اكتب تقييمك', rvFirst: 'هل جربت هذا المنتج؟', rvFirstS: 'كن أول من يشارك رأيه. نجومك وكلماتك وصورتك تساعد غيرك على الاختيار.',
     rvV: 'شراء مؤكد', rvReply: 'رد LUMIA', rvMore: n => `عرض كل التقييمات (${n})`, rvAll: 'كل التقييمات', rvOnly: n => `${n} نجوم`, rvNote: 'نقرأ كل تقييم قبل ظهوره، ونستبعد الإساءة والبيانات الخاصة وما لا يتعلق بالمنتج.', rvPic: 'صورة من عميل', rvSee: 'شاهد المنتج', rvNone: 'لا توجد تقييمات بهذا العدد من النجوم.',
     rfH: 'ما رأيك في المنتج؟', rfPick: 'ما رأيك في طلبك؟', rfPickS: 'اختر المنتج الذي تريد تقييمه.', rfTap: 'اضغط على النجوم', rfW: ['سيئ', 'أقل من المتوقع', 'جيد', 'جيد جداً', 'ممتاز'], rfT: 'اكتب رأيك', rfTph: 'ما الذي أعجبك؟ وما الذي لم يعجبك؟ ولمن تنصح به؟', rfP: 'أضف صورة', rfPs: 'للمنتج أو للنتيجة', rfPx: 'إزالة الصورة', rfN: 'اسمك', rfNs: 'يظهر الاسم الأول وأول حرف من اسم العائلة فقط', rfF: 'رقم الهاتف', rfFs: 'لا يظهر لأحد، نستخدمه فقط لتأكيد أنك اشتريت المنتج', rfOk: 'أوافق على عرض تقييمي واسمي الأول وصورتي على موقع LUMIA.', rfGo: 'إرسال التقييم', rfBusy: 'جارٍ الإرسال…',
@@ -2498,6 +2509,7 @@ const I18N = {
     promoMin: (m, more) => `This code applies to orders of ${m} EGP or more — add ${more} EGP more to get the discount`,
     promoFixed: v => `${v} EGP off`, promoPct: (v, max) => `${v}% off${max ? ' (up to ' + max + ' EGP)' : ''}`,
     discount: 'Discount', afterDisc: 'Total after discount', promoEnter: 'Type the discount code first', promoDone: v => `Discount applied: ${v} EGP`, promoSaved: 'Code saved',
+    zmOpen: 'Enlarge photo', zmHint: 'Pinch or double-tap to zoom', zmPrev: 'Previous photo', zmNext: 'Next photo',
     rvH: 'Customer reviews', rvHome: 'What our customers say', rvN: n => n === 1 ? '1 review' : `${n} reviews`, rvOf: (a, n) => `${a} out of 5, ${n}`, rvStar: n => `${n} out of 5 stars`, rvW: 'Write a review', rvFirst: 'Have you tried it?', rvFirstS: 'Be the first to share your opinion. Your stars, words and photo help others choose.',
     rvV: 'Verified purchase', rvReply: 'Reply from LUMIA', rvMore: n => `Show all reviews (${n})`, rvAll: 'All reviews', rvOnly: n => n === 1 ? '1 star' : `${n} stars`, rvNote: 'We read every review before it appears, and leave out insults, private details and what is not about the product.', rvPic: 'Photo from a customer', rvSee: 'See the product', rvNone: 'No reviews with this number of stars.',
     rfH: 'What do you think of it?', rfPick: 'How was your order?', rfPickS: 'Choose the product you want to review.', rfTap: 'Tap the stars', rfW: ['Bad', 'Less than expected', 'Good', 'Very good', 'Excellent'], rfT: 'Your review', rfTph: 'What did you like? What not? Who would you recommend it to?', rfP: 'Add a photo', rfPs: 'of the product or the result', rfPx: 'Remove photo', rfN: 'Your name', rfNs: 'Only your first name and the first letter of your family name are shown', rfF: 'Phone number', rfFs: 'Never shown. We only use it to confirm that you bought the product', rfOk: 'I agree that LUMIA shows my review, first name and photo on its website.', rfGo: 'Send review', rfBusy: 'Sending…',
@@ -3516,6 +3528,7 @@ function doCloseSheet(){ if (U.placed) { U.placed = false; U.sent = false; U.ord
 function doChatClose(){ $('chat').hidden = true; $('chatFab').hidden = false; syncLock(); }
 window.addEventListener('popstate', () => {
   // Back always closes what is open on top, also when the step before it looks the same (Back, Forward, open again)
+  if (ZV) { doCloseZoom(); return; }
   if (U.fxd) { doCloseFx(); return; }
   if (U.sheet) doCloseSheet();
   const c = $('chat'); if (c && !c.hidden && ovState() !== 'chat') doChatClose();
@@ -3658,7 +3671,7 @@ function pageHtml(){
       <div class="gal">
         ${true ? '' : `<button class="v3btn" data-a="v3d" id="v3btn" aria-pressed="${U.v3 === p.id}">${U.v3 === p.id ? T('photos') : T('v3')}</button>`}
         ${!WS && imgs.length && U.v3 === p.id ? `<div class="v3d" id="v3d"><div class="h">${T('drag')}</div></div>` : ''}
-        <div class="track" id="track">${slides}</div>
+        <div class="track" id="track"${imgs.length ? ` data-a="zoom"` : ''}>${slides}</div>${imgs.length ? `<button type="button" class="zb" data-a="zoom" aria-label="${T('zmOpen')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M8.5 11h5M11 8.5v5"/></svg></button>` : ''}
         ${imgs.length > 1 ? `<div class="dots" id="dots">${imgs.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>
         <div class="thumbs" id="thumbs">${imgs.map((u, i) => `<button class="${i ? '' : 'on'}" data-a="slide" data-i="${i}" aria-label="${T('photoN', i + 1)}"><img src="${esc(u === p.image ? thumb(u) : imgSrc(u))}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}
       </div>
@@ -3854,6 +3867,47 @@ async function rfSend(){
 document.addEventListener('input', e => { const k = e.target.dataset && e.target.dataset.rf; if (k && RF) RF[k] = e.target.value; });
 document.addEventListener('change', async e => { if (!RF) return; if (e.target.id === 'rfOk') { RF.ok = e.target.checked; if (RF.ok && $('rfE')) { RF.err = ''; $('rfE').remove(); } return; } if (e.target.id !== 'rfFile') return; const file = e.target.files && e.target.files[0]; if (!file) return;
   const f = RF; try { f.photo = await rfPhoto(file); f.err = ''; } catch (x) { f.err = T('rfE4'); } if (U.sheet && U.sheet.type === 'rev') renderSheet(); });
+/* ---------- the product photo, full screen ----------
+   The only thing on the website that can be zoomed: two fingers, a double tap, or the mouse wheel. It always shows the full photo (1400 px), so small print can be read.
+   Two fingers on the photo of the product page open it too, and the same movement goes on zooming. */
+let ZV = null;
+const zvImgs = p => (p.images && p.images.length ? p.images : [p.image]).filter(Boolean);
+function openZoom(i){
+  const p = byId(U.page); if (!p || ZV) return; const l = zvImgs(p); if (!l.length) return;
+  if (ovState() !== 'zv') try { history.pushState(Object.assign({}, history.state, { ov: 'zv' }), ''); } catch (e) {}
+  const d = document.createElement('div'); d.className = 'zv'; d.id = 'zv'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', pName(p));
+  d.innerHTML = `<div class="zs"><img alt="" draggable="false"></div><button type="button" class="zx" data-a="zoomClose" aria-label="${T('closeA')}">${IC.x}</button><span class="zn"><bdi class="num" dir="ltr"></bdi></span><span class="zh">${T('zmHint')}</span>${l.length > 1 ? `<button type="button" class="za p" data-a="zoomGo" data-k="-1" aria-label="${T('zmPrev')}">${PI.back}</button><button type="button" class="za n" data-a="zoomGo" data-k="1" aria-label="${T('zmNext')}">${PI.back}</button>` : ''}`;
+  document.body.appendChild(d); ZV = { el: d, im: d.querySelector('img'), l, i: 0, s: 1, x: 0, y: 0, from: document.activeElement, main: p.image };
+  zvShow(Math.max(0, Math.min(l.length - 1, i || 0)));
+  const st = d.querySelector('.zs'); st.addEventListener('touchstart', zvStart, { passive: false }); st.addEventListener('touchmove', zvMove, { passive: false }); st.addEventListener('touchend', zvEnd); st.addEventListener('touchcancel', zvEnd);
+  let m = null; st.addEventListener('mousedown', e => { m = [e.clientX - ZV.x, e.clientY - ZV.y]; e.preventDefault(); }); st.addEventListener('mousemove', e => { if (m && ZV && ZV.s > 1) { ZV.x = e.clientX - m[0]; ZV.y = e.clientY - m[1]; zvPut(); } }); addEventListener('mouseup', () => { m = null; });
+  st.addEventListener('wheel', e => { e.preventDefault(); zvTo(ZV.s * Math.exp(-e.deltaY * .0022), e.clientX, e.clientY); zvPut(); }, { passive: false }); st.addEventListener('dblclick', e => { if (!ZV.touched) zvTap(e.clientX, e.clientY); });
+  d.querySelector('.zx').focus({ preventScroll: true }); setTimeout(() => { const h = d.querySelector('.zh'); if (h) h.classList.add('off'); }, 2600);
+}
+function zvShow(i){ const z = ZV; z.i = i; z.s = 1; z.x = z.y = 0; const u = z.l[i], t = u === z.main ? thumb(u) : ''; z.im.style.background = t && t !== imgSrc(u) ? `url("${encodeURI(t)}") center/contain no-repeat` : ''; z.im.onload = () => { z.im.style.background = ''; zvPut(); }; z.im.src = imgSrc(u); z.im.alt = T('photoN', i + 1); zvPut(); z.el.querySelector('.zn bdi').textContent = z.l.length > 1 ? `${i + 1} / ${z.l.length}` : ''; }
+/* the photo never leaves the screen: it can only be moved as far as its own edge */
+function zvPut(soft){ const z = ZV; if (!z) return; const W = z.el.clientWidth, H = z.el.clientHeight, r = (z.im.naturalWidth || 1) / (z.im.naturalHeight || 1), w = Math.min(W, H * r), h = w / r, mx = Math.max(0, (w * z.s - W) / 2), my = Math.max(0, (h * z.s - H) / 2);
+  if (z.s > 1.01) { z.x = Math.max(-mx, Math.min(mx, z.x)); z.y = Math.max(-my, Math.min(my, z.y)); } else if (!z.swipe) z.x = z.y = 0;
+  z.im.style.transition = soft && !reduceMotion() ? 'transform .28s cubic-bezier(.2,.8,.2,1)' : 'none'; z.im.style.transform = `translate3d(${z.x}px,${z.y}px,0) scale(${z.s})`; z.el.classList.toggle('in', z.s > 1.01); }
+function zvTo(s, cx, cy){ const z = ZV, o = z.s, W = z.el.clientWidth / 2, H = z.el.clientHeight / 2; s = Math.max(1, Math.min(6, s)); z.x = cx - W - (cx - W - z.x) * s / o; z.y = cy - H - (cy - H - z.y) * s / o; z.s = s; }
+const zvTap = (x, y) => { if (ZV.s > 1.01) { ZV.s = 1; } else zvTo(2.8, x, y); zvPut(true); };
+const zvTwo = t => ({ d: Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY) || 1, x: (t[0].clientX + t[1].clientX) / 2, y: (t[0].clientY + t[1].clientY) / 2 });
+function zvStart(e){ const z = ZV; if (!z) return; if (e.cancelable) e.preventDefault(); z.touched = true; const t = e.touches; if (t.length >= 2) { z.g = Object.assign(zvTwo(t), { s: z.s }); z.one = null; z.moved = true; } else { z.one = { x: t[0].clientX, y: t[0].clientY, ox: z.x, oy: z.y }; z.moved = false; } }
+function zvMove(e){ const z = ZV; if (!z) return; if (e.cancelable) e.preventDefault(); const t = e.touches;
+  if (t.length >= 2) { if (!z.g) z.g = Object.assign(zvTwo(t), { s: z.s }); const n = zvTwo(t); zvTo(z.g.s * n.d / z.g.d, n.x, n.y); z.x += n.x - z.g.x; z.y += n.y - z.g.y; z.g.x = n.x; z.g.y = n.y; zvPut(); return; }
+  if (!z.one) { z.one = { x: t[0].clientX, y: t[0].clientY, ox: z.x, oy: z.y }; return; } const dx = t[0].clientX - z.one.x, dy = t[0].clientY - z.one.y; if (Math.hypot(dx, dy) > 8) z.moved = true;
+  if (z.s > 1.01) { z.x = z.one.ox + dx; z.y = z.one.oy + dy; zvPut(); } else if (z.l.length > 1 && z.moved) { z.swipe = true; z.x = dx; z.y = 0; zvPut(); } }
+function zvEnd(e){ const z = ZV; if (!z) return; const left = e.touches ? e.touches.length : 0; z.g = null; if (left) { z.one = null; return; }
+  if (z.swipe) { z.swipe = false; const go = Math.abs(z.x) > 56 ? (z.x < 0 ? 1 : -1) : 0, j = z.i + go; if (go && j >= 0 && j < z.l.length) zvShow(j); else { z.x = 0; zvPut(true); } z.last = 0; return; }
+  if (!z.moved && z.one) { const now = Date.now(), c = z.one; if (z.last && now - z.last < 320 && Math.hypot(c.x - z.lx, c.y - z.ly) < 40) { z.last = 0; zvTap(c.x, c.y); } else { z.last = now; z.lx = c.x; z.ly = c.y; } } }
+function doCloseZoom(){ const z = ZV; if (!z) return; ZV = null; z.el.remove(); const tr = $('track'); if (tr && z.i !== (U.slide || 0)) tr.scrollLeft = tr.clientWidth * z.i; if (z.from && z.from.isConnected) z.from.focus({ preventScroll: true }); }
+function closeZoom(){ if (ZV && ovState() === 'zv') history.back(); else doCloseZoom(); }
+/* two fingers on the photo of the product page */
+document.addEventListener('touchstart', e => { if (ZV || e.touches.length !== 2 || !e.target.closest) return; const tr = e.target.closest('#track'); if (!tr || !tr.querySelector('img')) return;
+  openZoom(U.slide || 0); if (!ZV) return; zvStart(e); const mv = x => zvMove(x), en = x => { zvEnd(x); if (!x.touches.length) { e.target.removeEventListener('touchmove', mv); e.target.removeEventListener('touchend', en); e.target.removeEventListener('touchcancel', en); } };
+  e.target.addEventListener('touchmove', mv, { passive: false }); e.target.addEventListener('touchend', en); e.target.addEventListener('touchcancel', en); }, { passive: false });
+document.addEventListener('keydown', e => { if (!ZV) return; if (e.key === 'Escape') { e.stopPropagation(); closeZoom(); } else if (/^Arrow(Left|Right)$/.test(e.key)) A.zoomGo({ k: e.key === 'ArrowRight' ? 1 : -1 }); }, true);
+addEventListener('resize', () => { if (ZV) zvPut(); });
 /* ---------- category and brand pages (#c-<category>, #b-<brand>) ----------
    A full-screen list (#list, under the product page and the basket bar) drawn over the homepage. The homepage is
    never redrawn or scrolled while it is open, so closing it shows the homepage exactly where it was.
@@ -4173,6 +4227,9 @@ function renderHearts(){
 }
 
 /* order number shown in the WhatsApp message, the account and the email */
+/* like a real app: the page always has exactly the width of the phone. Two fingers never zoom it (iPhones ignore the setting in the page's head, so here too) */
+if ('GestureEvent' in window) { for (const t of ['gesturestart', 'gesturechange', 'gestureend']) document.addEventListener(t, e => e.preventDefault(), { passive: false });
+  document.addEventListener('touchmove', e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false }); }
 const newOrderNo = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return `LUM-${String(d.getFullYear()).slice(2)}${p(d.getMonth() + 1)}${p(d.getDate())}-${Math.floor(1000 + Math.random() * 9000)}`; };
 
 /* Send the order and read the shop's answer. 'yes' / 'mail' = it is kept, 'no' = it is not (the basket stays), 'maybe' = it left, but no answer came back.
@@ -4232,6 +4289,9 @@ function phoneOk(v){
   return /^(\+|00)[1-9]\d{7,14}$/.test(t) && !/^(\+|00)20/.test(t) ? t : '';
 }
 const A = {
+  zoom: () => openZoom(U.slide || 0),
+  zoomClose: () => closeZoom(),
+  zoomGo: d => { if (!ZV) return; const j = ZV.i + +d.k; if (j >= 0 && j < ZV.l.length) zvShow(j); },
   revGo: () => { const b = $('pdp'), r = $('revs'); if (b && r) b.scrollTo({ top: r.offsetTop - 70, behavior: reduceMotion() ? 'auto' : 'smooth' }); },
   revWrite: d => openReview(d.id),
   revStar: d => { U.rv = Object.assign({}, U.rv, { s: U.rv && U.rv.s === +d.k ? 0 : +d.k, all: false }); const r = $('revs'); if (r) r.outerHTML = reviewsHtml(byId(U.page)); },
