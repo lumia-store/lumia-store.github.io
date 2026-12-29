@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-29.3"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-29.4"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care – Original German Beauty &amp; Care Products in Egypt | لوميا</title>
 <meta name="description" content="منتجات dm وRossmann الأصلية من المانيا في مصر: Balea، essence، Maybelline New York، CATRICE، Mivolis، KIKO Milano وغيرها. اطلب أونلاين والدفع عند الاستلام. Original German drugstore products in Egypt — Balea, essence, Maybelline New York, CATRICE.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2184,6 +2184,17 @@ html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscrol
 .rel .p .nm,.rel .p .nm a{-webkit-line-clamp:3!important}html[lang=ar] .rel .p .nm{min-height:67px}html[lang=en] .rel .p .nm{min-height:61px}
 /* wide computer screens: the picture stands a little further out, so it never covers the end of the headline */
 @media (min-width:1500px){html[dir=rtl] .hero.ed .hpic{left:15%}html[dir=ltr] .hero.ed .hpic{left:85%}}
+
+/* the top line: still when it fits, moving when it is longer */
+.ann .run{display:flex;justify-content:center;min-width:0;max-width:100%}.ann .run span{min-width:0;flex:0 1 auto;letter-spacing:0}
+.ann.mv{cursor:pointer}.ann.mv .wrap{justify-content:flex-start;padding-inline:0;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent);mask-image:linear-gradient(90deg,transparent,#000 20px,#000 calc(100% - 20px),transparent)}
+.ann.mv .run{width:max-content;max-width:none;flex:none;animation:annL 30s linear 1.6s infinite}[dir=rtl] .ann.mv .run{animation-name:annR}
+.ann.mv .run span{flex:none;overflow:visible;text-overflow:clip;padding-inline:20px 60px}
+.ann.stop .run{animation-play-state:paused}@media (hover:hover){.ann.mv:hover .run{animation-play-state:paused}}
+.ann.full .wrap{height:auto;min-height:34px;white-space:normal;padding-block:8px;line-height:1.6}.ann.full .run span{overflow:visible;white-space:normal}
+@keyframes annL{to{transform:translateX(-50%)}}@keyframes annR{to{transform:translateX(50%)}}
+.ann button{all:unset;cursor:pointer;display:inline-block;padding-block:8px;-webkit-tap-highlight-color:transparent}.ann button b{font-weight:600;border:1px dashed currentColor;border-radius:6px;padding:1px 7px;margin-inline-start:4px;letter-spacing:.02em}.ann button:focus-visible{outline:2px solid currentColor;outline-offset:-4px}.ann.mv .run span,.ann .run span{line-height:34px}.ann.full .run span{line-height:1.8}
+.bnr .wrap{max-width:1114px!important;padding-inline:18px!important}.bnr .bs,.bnr .bs img{border-radius:20px}
 /* end of LIGHT */
 </style>
 <link rel="preload" as="image" href="cats/hero-lips.webp" fetchpriority="high"></head>
@@ -2194,7 +2205,7 @@ html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscrol
 document.documentElement.classList.add('ld'); if (window.SHOP_MODE === 'wholesale') document.documentElement.classList.add('ws'); setTimeout(function(){ document.documentElement.classList.remove('ld'); }, 4000);
 try { if (parent !== window && parent.LUMIA_PREVIEW && /[?&]preview\b/.test(location.search)) { window.LUMIA_PREVIEW = true; window.SHOP_DATA = JSON.parse(JSON.stringify(parent.LUMIA_PREVIEW.data)); window.HERO_PICK = parent.LUMIA_PREVIEW.hero || ''; window.HERO_SETS = parent.LUMIA_PREVIEW.heroSets || []; } } catch (e) { /* a normal visit */ }
 if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElementById('dataJs')) askList();</script>
-<div class="ann" id="ann"><div class="wrap"><span data-t="ann1">التوصيل إلى جميع محافظات مصر، والدفع عند الاستلام</span></div></div>
+<div class="ann" id="ann"><div class="wrap"><div class="run"><span data-t="ann1">التوصيل إلى جميع محافظات مصر، والدفع عند الاستلام</span></div></div></div>
 <header class="site onhero" id="siteHd">
   <div class="wrap shd">
     <nav class="hnav" data-ta="navAria" aria-label="أقسام الموقع"><a href="#catsSec" data-a="goSec" data-k="catsSec" data-t="navCats">الأقسام</a><a href="#brandTiles" data-a="goSec" data-k="brandTiles" data-t="navBrands">العلامات التجارية</a><a href="#shop" data-a="av" data-k="sale" data-go="1" class="navSale" hidden data-t="navSale">العروض</a><a href="#shop" data-a="goSec" data-k="allH" data-t="navAll">جميع المنتجات</a></nav>
@@ -2235,6 +2246,8 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
     <div class="sdots" id="sdots"></div></div>
 </section>
 
+<section class="bnr" id="bnr" hidden></section>
+
 <section class="cats-sec reveal" id="catsSec" data-ta="catsAria" aria-label="الأقسام" hidden>
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
 </section>
@@ -2242,8 +2255,6 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
 <section class="hlp reveal" id="hlpSec" hidden></section>
 
 <section class="hvid reveal" id="hvid" hidden></section>
-
-<section class="bnr" id="bnr" hidden></section>
 
 <section class="promise" data-ta="promiseAria" aria-label="لماذا LUMIA"><div class="wrap">
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b data-t="trust1">منتجات أصلية 100%</b><span data-t="pr1">نشتريها بأنفسنا من المتاجر الالمانية</span></div>
@@ -2424,7 +2435,7 @@ const I18N = {
     placeErr: 'تعذّر إرسال الطلب الآن. تحققي من الإنترنت ثم حاولي مرة أخرى، أو أرسليه عبر واتساب.', sendWaAlt: 'أو أرسلي الطلب عبر واتساب', newOrder2: 'بدء طلب جديد', placedTitle: 'تم الطلب',
     delivFee: 'تُضاف رسوم التوصيل بحسب منطقتك، ونؤكدها معك عبر واتساب.',
     fGov: 'المحافظة', fGovPh: 'اختاري المحافظة', needGov: 'اختاري المحافظة لنحسب رسوم التوصيل', billP: 'المنتجات', dlRow: 'التوصيل', dlFree: 'مجاني', dlAsk: 'نؤكدها عبر واتساب', dlPick: 'اختاري المحافظة', grand: 'الإجمالي مع التوصيل',
-    freeLeft: v => `أضيفي منتجات بقيمة ${v} ج.م ليصبح التوصيل مجانياً`, freeDone: 'التوصيل مجاني لهذا الطلب', freeFrom: v => `التوصيل مجاني للطلبات من ${v} ج.م`, annFree: v => `توصيل مجاني للطلبات من ${v} ج.م، والدفع عند الاستلام`, dlBasket: 'تظهر رسوم التوصيل في السلة بعد اختيار المحافظة.',
+    freeLeft: v => `أضيفي منتجات بقيمة ${v} ج.م ليصبح التوصيل مجانياً`, freeDone: 'التوصيل مجاني لهذا الطلب', adPct: v => `خصم ${v}%`, annAd: (w, m) => m ? `${w} للطلبات من ${m} ج.م. الكود` : `${w} على طلبك. الكود`, adLeft: (v, w) => `أضيفي منتجات بقيمة ${v} ج.م لتحصلي على ${w}`, adIn: v => `وفّرتِ ${v} ج.م بالكود`, adSaved: (w, m) => `الكود محفوظ. ${w} يُضاف تلقائياً عندما يصل طلبك إلى ${m} ج.م`, adSaved0: w => `الكود محفوظ. ${w} يُضاف تلقائياً إلى طلبك`, freeFrom: v => `التوصيل مجاني للطلبات من ${v} ج.م`, annFree: v => `توصيل مجاني للطلبات من ${v} ج.م، والدفع عند الاستلام`, dlBasket: 'تظهر رسوم التوصيل في السلة بعد اختيار المحافظة.',
     msgFee: (g, v) => `🚚 التوصيل${g ? ` (${g})` : ''}: ${v} ج.م`, msgFree: g => `🚚 التوصيل${g ? ` (${g})` : ''}: مجاني`, msgFeeAsk: g => `🚚 التوصيل (${g}): نؤكد الرسوم عبر واتساب`, msgGrand: v => `💰 الإجمالي مع التوصيل: ${v} ج.م`,
     promoPh: 'كود الخصم', apply: 'تطبيق', remove: 'إزالة', promoBad: 'الكود غير صحيح أو انتهت صلاحيته', promoExp: 'انتهت صلاحية هذا الكود',
     promoMin: (m, more) => `يُطبَّق هذا الكود على الطلبات بقيمة ${m} ج.م أو أكثر — أضف منتجات بقيمة ${more} ج.م لتحصل على الخصم`,
@@ -2543,7 +2554,7 @@ const I18N = {
     placeErr: 'Your order could not be sent right now. Check your internet and try again, or send it on WhatsApp.', sendWaAlt: 'Or send the order on WhatsApp', newOrder2: 'Start a new order', placedTitle: 'Order placed',
     delivFee: 'The delivery fee depends on your area; we confirm it with you on WhatsApp.',
     fGov: 'Governorate', fGovPh: 'Choose your governorate', needGov: 'Choose your governorate so we can add the delivery fee', billP: 'Products', dlRow: 'Delivery', dlFree: 'Free', dlAsk: 'Confirmed on WhatsApp', dlPick: 'Choose your governorate', grand: 'Total with delivery',
-    freeLeft: v => `Add ${v} EGP more for free delivery`, freeDone: 'Delivery is free for this order', freeFrom: v => `Free delivery for orders from ${v} EGP`, annFree: v => `Free delivery from ${v} EGP, cash on delivery`, dlBasket: 'You see the delivery fee in the basket after choosing your governorate.',
+    freeLeft: v => `Add ${v} EGP more for free delivery`, freeDone: 'Delivery is free for this order', adPct: v => `${v}% off`, annAd: (w, m) => m ? `${w} orders from ${m} EGP. Code` : `${w} your order. Code`, adLeft: (v, w) => `Add ${v} EGP more to get ${w}`, adIn: v => `You save ${v} EGP with`, adSaved: (w, m) => `Code saved. You get ${w} by itself when your order reaches ${m} EGP`, adSaved0: w => `Code saved. You get ${w} by itself`, freeFrom: v => `Free delivery for orders from ${v} EGP`, annFree: v => `Free delivery from ${v} EGP, cash on delivery`, dlBasket: 'You see the delivery fee in the basket after choosing your governorate.',
     msgFee: (g, v) => `🚚 Delivery${g ? ` (${g})` : ''}: ${v} EGP`, msgFree: g => `🚚 Delivery${g ? ` (${g})` : ''}: free`, msgFeeAsk: g => `🚚 Delivery (${g}): we confirm the fee on WhatsApp`, msgGrand: v => `💰 Total with delivery: ${v} EGP`,
     promoPh: 'Discount code', apply: 'Apply', remove: 'Remove', promoBad: 'This code is not valid or has expired', promoExp: 'This code has expired',
     promoMin: (m, more) => `This code applies to orders of ${m} EGP or more — add ${more} EGP more to get the discount`,
@@ -2704,7 +2715,7 @@ function setLang(l){
 
 const CART_KEY = WS ? 'lumia_wcart' : 'lumia_cart';
 let cart = store.get(CART_KEY, {});
-U.promo = WS ? '' : store.get('lumia_promo', '');
+U.promo = WS ? '' : store.get('lumia_promo', ''); U.promoNo = WS ? '' : store.get('lumia_promo_no', '');
 const form = Object.assign({ name: '', phone: '', addr: '', notes: '', email: '', gov: '' }, store.get('lumia_me', {}));
 /* what the customer types is kept at once: a closed page or a phone call loses nothing */
 let formT = 0; const keepForm = now => { clearTimeout(formT); if (now) store.set('lumia_me', form); else formT = setTimeout(() => store.set('lumia_me', form), 350); };
@@ -2733,7 +2744,7 @@ function sha256hex(str){
 /* ---------- promo codes: the page only has a fingerprint (hash) of each code, so codes can't be read from it ---------- */
 const normPromo = c => String(c || '').toUpperCase().replace(/\s+/g, '').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
 function promoNow(){
-  const code = U.promo; if (!code) return null;
+  const ad = adPromo(), code = U.promo || (ad && U.promoNo !== ad.c && totals().sum > 0 && totals().sum >= (ad.min || 0) ? ad.c : ''); if (!code) return null;   // the announced code goes in by itself; a code the customer typed or took out always wins
   const h = sha256hex('lumia-promo|' + code), c = (D.promos || []).find(x => x.h === h);
   if (!c) return { code, off: 0, err: T('promoBad') };
   if (c.until && c.until < new Date().toISOString().slice(0, 10)) return { code, off: 0, err: T('promoExp') };
@@ -3248,14 +3259,47 @@ function fillStatic(){
   $('waTop').href = $('waBandBtn').href = 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(T('waHello', D.storeName || 'LUMIA'));
   const dn = noteFor('deliveryNote', 'deliveryNoteEn'), pn = noteFor('paymentNote', 'paymentNoteEn');
   $('dpDeliv').textContent = delivSay(dn || T('dpDelivS'));
-  { const ab = document.querySelector('#ann [data-t=ann1]'), own = txOwn('ann1'); if (ab && !WS && D.deliv && +D.deliv.free && !own) ab.textContent = T('annFree', money(+D.deliv.free)); } $('dpPay').textContent = pn || T('dpPayS');
+  $('dpPay').textContent = pn || T('dpPayS');
   // WhatsApp, Instagram and Facebook as clear round icons: a small "follow us" row at the top, and in the footer
   const socs = socialLinks();
   $('soc').innerHTML = socs.map(x => `<a class="sbtn ${x.k}" href="${esc(x.href)}" target="_blank" rel="noopener" aria-label="${esc(x.label)}">${x.icon}<span>${esc(x.label)}</span></a>`).join('');
   $('hsoc').innerHTML = socs.length ? `<span>${T('followUs')}</span>` + socs.map(x => `<a class="sbtn ${x.k}" href="${esc(x.href)}" target="_blank" rel="noopener" aria-label="${esc(x.label)}">${x.icon}</a>`).join('') : '';
   $('hsoc').hidden = WS || !socs.length;
-  setTitle();
+  setTitle(); annFit();
 }
+/* the top line. First the code that the owner announces (App → Promo codes), then the owner's own text (App → Website texts, each line is one message), then free delivery.
+   Short messages stand still and take turns every 5 seconds. A message that is longer than the line moves once through, in reading direction. A touch on the code uses it; a touch on a moving text stops it.
+   Phones set to "less motion" get everything at once, on more lines. */
+const adPromo = () => (!WS && D && (D.promos || []).find(c => c.c && !(c.until && c.until < new Date().toISOString().slice(0, 10)))) || null;
+const adWorth = c => c.t === 'FIXED' ? T('promoFixed', money(c.v)) : T('adPct', c.v);
+let annW = 0, annT = 0, annAt = 0, annL = [];
+function annList(){
+  const ad = adPromo(), free = !WS && D && D.deliv && +D.deliv.free ? T('annFree', money(+D.deliv.free)) : '', own = (txOwn('ann1') || '').split(/\n+/).map(x => x.trim()).filter(x => x && !(ad && normPromo(x).includes(ad.c)));
+  const l = ad ? [{ code: ad.c, t: T('annAd', adWorth(ad), ad.min ? money(ad.min) : '') }] : [];
+  own.forEach(t => l.push({ t })); if (free && !own.length) l.push({ t: free }); return l.length ? l : [{ t: T('ann1') }];
+}
+const annHtml = m => m.code ? `<button type="button" data-a="adUse">${esc(m.t)} <b dir="ltr">${esc(m.code)}</b></button>` : esc(m.t);
+function annFit(){ clearTimeout(annT); annL = annList(); annW = innerWidth; if (annAt >= annL.length) annAt = 0; annShow(); }
+function annShow(){
+  const a = $('ann'), run = a && a.querySelector('.run'), sp = run && run.firstElementChild; if (!sp) return;
+  a.classList.remove('mv', 'full', 'stop'); run.querySelectorAll('.dup').forEach(x => x.remove());
+  if (reduceMotion()) { sp.innerHTML = annL.map(annHtml).join('<br>'); a.classList.add('full'); return; }
+  sp.innerHTML = annHtml(annL[annAt]); let wait = 5000;
+  if (sp.scrollWidth > sp.clientWidth + 1) {
+    a.classList.add('mv'); const w = sp.getBoundingClientRect().width, d = sp.cloneNode(true), s = Math.max(8, Math.round(w / 42)); d.removeAttribute('data-t'); d.className = 'dup'; d.setAttribute('aria-hidden', 'true'); d.querySelectorAll('button').forEach(b => { b.tabIndex = -1; }); run.appendChild(d);
+    run.style.animationDuration = s + 's'; wait = 1600 + s * 1000; }
+  if (annL.length < 2) return;
+  const next = () => { if (document.hidden || a.classList.contains('stop') || a.matches(':focus-within')) { annT = setTimeout(next, 1500); return; } sp.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'forwards' }).onfinish = e => { annAt = (annAt + 1) % annL.length; annShow(); e.target.cancel(); sp.animate([{ opacity: 0 }, { opacity: 1 }], 260); }; };
+  annT = setTimeout(next, wait);
+}
+$('ann').addEventListener('click', e => { if ($('ann').classList.contains('mv') && !e.target.closest('button')) $('ann').classList.toggle('stop'); });
+addEventListener('resize', () => { if (innerWidth !== annW && D) annFit(); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (D) annFit(); }).catch(() => {});
+/* inside the LUMIA app (More → Website → Website texts): the real page shows a text while it is typed. Never on the public website */
+if (window.LUMIA_PREVIEW) window.WT = { lang: setLang, now: () => LANG,
+  set(l, k, v, sel){ if (k[0] === '@') D[k.slice(1) + (l === 'en' ? 'En' : '')] = v; else { D.texts = D.texts || {}; (D.texts[l] = D.texts[l] || {})[k] = v; }
+    if (l !== LANG) return; if (k === '@preorderNote') renderPage(); else if (k[0] !== '@') document.querySelectorAll(sel).forEach(e => { if (TX_RICH[k]) e.innerHTML = T(k); else e.textContent = T(k); }); fillStatic(); },
+  pre(on){ const p = on && D.products.find(x => x.price && !(x.stock > 0) && x.preorder); if (p) location.hash = '#p-' + p.id; else if (!on && /^#p-/.test(location.hash)) location.hash = ''; return !!p; } };
 /* the product's own page (made at publishing): WhatsApp and Facebook then show its photo, name and price */
 const slugOf = v => String(v || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || 'item';
 const shareUrl = p => WS || !p || p.isSet ? location.href : new URL(`${EN() ? 'en/' : ''}p/${slugOf(p.name)}-${String(p.id).slice(0, 5).toLowerCase()}/`, location.origin + location.pathname.replace(/[^/]*$/, '')).href;
@@ -3585,6 +3629,10 @@ function delivery(){
 const fullAddr = () => { const a = form.addr.trim(), d = delivery(), g = d && d.gov ? govName(d.gov) : ''; return g && !fold(a).includes(fold(g)) ? g + ' - ' + a : a; };
 const delivSay = own => { const d = !WS && D && D.deliv; if (!d) return own; const has = Object.keys(d.fees || {}).length > 0; return [+d.free ? T('freeFrom', money(+d.free)) + '.' : '', has && !hasOwnDeliv() ? T('dlBasket') : own].filter(Boolean).join(' '); };
 const hasOwnDeliv = () => !!noteFor('deliveryNote', 'deliveryNoteEn');
+/* the announced code in the basket: how much is missing, or that it is in */
+function adBar(){ const ad = adPromo(), sum = totals().sum; if (!ad || !sum || U.promoNo === ad.c || (U.promo && U.promo !== ad.c)) return ''; const r = promoNow(), left = Math.max(0, (ad.min || 0) - sum);
+  if (left) return `<div class="fdl" role="status"><span>${esc(T('adLeft', money(left), adWorth(ad)))}</span><i aria-hidden="true"><b style="transform:scaleX(${Math.min(1, sum / ad.min).toFixed(3)})"></b></i></div>`;
+  return r && r.off && r.code === ad.c ? `<div class="fdl ok" role="status"><span>${esc(T('adIn', money(r.off)))} <bdi dir="ltr">${esc(ad.c)}</bdi></span></div>` : ''; }
 function freeBar(){ const d = delivery(); if (!d || !d.min || !d.sum) return ''; const p = Math.min(1, d.sum / d.min);
   return `<div class="fdl${d.free ? ' ok' : ''}" role="status"><span>${d.free ? T('freeDone') : T('freeLeft', money(d.left))}</span><i aria-hidden="true"><b style="transform:scaleX(${p.toFixed(3)})"></b></i></div>`; }
 function billHtml(t){ const d = delivery(); if (!d || !(d.has || d.free)) return ''; const pr = promoNow(), off = (pr && pr.off) || 0;
@@ -3663,7 +3711,7 @@ function cartHtml(){
     ${(() => { const sv = ids.reduce((a, id) => { const p = byId(id); return a + (p && p.was && p.price ? (p.was - p.price) * cart[id] : 0); }, 0);
       return sv > 0 ? `<div class="sumrows"><div class="r"><span>${T('subtotalN', t.count)}</span><span>${money(t.sum + sv)} ${cur()}</span></div><div class="r save"><span>${T('savingsRow')}</span><span><bdi dir="ltr">−${money(sv)}</bdi> ${cur()}</span></div></div>` : ''; })()}
     <div class="tot"><span>${T('total')}${t.unpriced ? ` <span class="small">${T('totalNote')}</span>` : ''}</span><span class="price">${money(t.sum)}<small>${cur()}</small></span></div>
-    ${freeBar()}
+    ${adBar()}${freeBar()}
     ${withIt()}
     ${later ? `<div class="note">${esc((EN() ? D.preorderNoteEn : D.preorderNote) || T('preNote'))}</div>` : ''}
     <div class="note">${[`<b>${T('deliveryLbl')}</b> ` + esc(delivSay(noteFor('deliveryNote', 'deliveryNoteEn') || T('delivFee'))), `<b>${T('paymentLbl')}</b> ` + esc(noteFor('paymentNote', 'paymentNoteEn') || T('dpPayS'))].join('<br>')}</div>
@@ -4546,10 +4594,12 @@ const A = {
     if (ACC.user && ACC.fb) { const F = ACC.fb.F; try { await F.setDoc(meRef(), { wish: on ? F.arrayUnion(id) : F.arrayRemove(id), updatedAt: F.serverTimestamp() }, { merge: true }); } catch (x) { /* kept on this device */ } toast(on ? tA('wishAdded') : tA('wishRemoved')); }
     else if (on) toast(tA('wishLocal'), { label: tA('signIn'), fn: () => A.acct() }); else toast(tA('wishRemoved'));
   },
+  adUse: () => { const ad = adPromo(); if (!ad) return; U.promoNo = ''; store.set('lumia_promo_no', ''); U.promo = ''; store.set('lumia_promo', ''); try { navigator.clipboard.writeText(ad.c).catch(() => {}); } catch (e) { /* not needed: the code goes in by itself */ }
+    renderCart(); if (U.sheet) renderSheet(); const r = promoNow(); toast(r && r.off ? T('promoDone', money(r.off)) : T(ad.min ? 'adSaved' : 'adSaved0', adWorth(ad), ad.min ? money(ad.min) : '')); },
   promoApply: () => { const v = normPromo($('promoIn')?.value); if (!v) { toast(T('promoEnter')); return; }
     U.promo = v; const r = promoNow(); if (r.err && !r.min) { U.promo = ''; toast(r.err); return; }
     store.set('lumia_promo', U.promo); renderSheet(); toast(r.off ? T('promoDone', money(r.off)) : T('promoSaved')); },
-  promoRemove: () => { U.promo = ''; store.set('lumia_promo', ''); renderSheet(); },
+  promoRemove: () => { const r = promoNow(), ad = adPromo(); if (r && ad && r.code === ad.c) { U.promoNo = ad.c; store.set('lumia_promo_no', ad.c); } U.promo = ''; store.set('lumia_promo', ''); renderSheet(); },
   close: () => closeSheet(),
   scrim: (d, el, e) => { if (e.target === el) closeSheet(); },
   // (from the homepage tiles/banner: also jump down to the products)
