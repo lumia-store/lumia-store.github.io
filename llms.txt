@@ -50,7 +50,7 @@
 - [The Ordinary](https://lumia-store.github.io/en/b/the-ordinary/) (7 products)
 - [Balea med](https://lumia-store.github.io/en/b/balea-med/) (10 products)
 - [CATRICE](https://lumia-store.github.io/en/b/catrice/) (48 products)
-- [MAYBELLINE NEW YORK](https://lumia-store.github.io/en/b/maybelline-new-york/) (50 products)
+- [Maybelline New York](https://lumia-store.github.io/en/b/maybelline-new-york/) (50 products)
 - [OGX](https://lumia-store.github.io/en/b/ogx/) (2 products)
 - [WELEDA](https://lumia-store.github.io/en/b/weleda/) (3 products)
 - [NEQI](https://lumia-store.github.io/en/b/neqi/) (2 products)

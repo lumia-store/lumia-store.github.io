@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-29.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-29.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -27,10 +27,18 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="LUMIA">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Jost:wght@300;400;500;600&family=Noto+Naskh+Arabic:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Alexandria:wght@300;400;500;600&family=Host+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>/* the list of products is asked for with the very first line of the page, while the rest is still arriving */
+function askList(){ var s = document.createElement('script'); s.src = 'data-list.js?v=' + Date.now(); s.async = true; s.id = 'dataJs';   // the light list; data.js (everything) only when it is not there
+  s.onload = function(){ s.dataset.st = 'ok'; }; s.onerror = function(){ var f = document.createElement('script'); f.src = 'data.js?v=' + Date.now(); f.onload = function(){ s.dataset.st = 'ok'; s.dispatchEvent(new Event('full')); }; f.onerror = function(){ s.dataset.st = 'err'; s.dispatchEvent(new Event('full')); }; document.head.appendChild(f); }; document.head.appendChild(s); }
+if (!/\/wholesale\//.test(location.pathname) && !/[?&]preview\b/.test(location.search)) askList();
+(function(){ var ar = /[?&]lang=ar\b/.test(location.search); try { ar = ar || (!/[?&]lang=/.test(location.search) && localStorage.getItem('lumia_lang') === '"ar"'); } catch (e) {} if (!ar) return; var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = ''; l.href = (/\/wholesale\//.test(location.pathname) ? '../' : '') + 'fonts/alexandria-ar.woff2'; document.head.appendChild(l); })();   // Arabic letters: asked for at once, so the text does not change its shape
+</script>
+<link rel="preload" href="../fonts/host.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+/* the website's own two typefaces (open licence), in its own folder: nothing is loaded from another company before the page can be read */
+@font-face{font-family:"Host Grotesk";src:url(../fonts/host.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2C6,U+2DA,U+2DC,U+2000-200B,U+2010-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
+@font-face{font-family:"Host Grotesk";src:url(../fonts/host-ext.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+100-130,U+132-151,U+154-24F,U+1E80-1EFF}
+@font-face{font-family:"Alexandria";src:url(../fonts/alexandria-ar.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+600-6FF,U+750-77F,U+8A0-8FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F}
 /* Layout: full-bleed taupe brand header (logo + flight line) → sticky search/filter bar → photo-led product grid → how-to-order steps → footer.
    Content is right-aligned (RTL); the header is centered like the logo itself. */
 :root{
@@ -1238,12 +1246,12 @@ html[dir=rtl] .line .lb{text-align:right}
 .sumrows.bill{margin-top:20px}
 select.f{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%236d5f55' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-inline-end:38px}
 html[dir=rtl] select.f{background-position:left 14px center}
-.fbar{margin:4px 0 12px;font-size:13.5px;line-height:1.5;color:var(--lm-ink-2)}
-.fbar i{display:block;height:4px;margin-top:8px;border-radius:2px;background:var(--line);overflow:hidden}
-.fbar b{display:block;height:100%;border-radius:2px;background:var(--gold);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-html[dir=rtl] .fbar b{transform-origin:right}
-.fbar.ok{color:var(--lm-ink);font-weight:600}
-@media (prefers-reduced-motion:reduce){.fbar b{transition:none}}
+.fdl{margin:4px 0 12px;font-size:13.5px;line-height:1.5;color:var(--lm-ink-2)}
+.fdl i{display:block;height:4px;margin-top:8px;border-radius:2px;background:var(--line);overflow:hidden}
+.fdl b{display:block;height:100%;border-radius:2px;background:var(--gold);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+html[dir=rtl] .fdl b{transform-origin:right}
+.fdl.ok{color:var(--lm-ink);font-weight:600}
+@media (prefers-reduced-motion:reduce){.fdl b{transition:none}}
 .sumrows + .tot{margin-top:0;padding:12px 16px 14px;background:var(--page);border-top:1px solid var(--line);border-radius:0 0 2px 2px}
 .note{background:var(--lm-blush);border-radius:2px}
 .f{background:var(--lm-porcelain);border:1px solid var(--line);border-radius:2px}
@@ -2153,6 +2161,26 @@ html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscrol
 .zx,.za{position:absolute;width:48px;height:48px;border:0;border-radius:50%;background:var(--ch);color:#fff;display:grid;place-items:center;cursor:pointer}.zx{top:calc(14px + env(safe-area-inset-top,0px));inset-inline-end:14px}.zx svg{width:18px;height:18px}.za{top:50%;margin-top:-24px;background:var(--mist);color:var(--ch)}.za svg{width:20px;height:20px}.za.p{left:18px}.za.n{right:18px}.zv .za.p svg{transform:scaleX(-1)!important}.zv .za.n svg{transform:none!important}@media (hover:none){.za{display:none}}
 .zn{pointer-events:none;position:absolute;top:calc(28px + env(safe-area-inset-top,0px));inset-inline-start:22px;font:500 14px/1.4 var(--f-num);color:var(--ink)}.zh{position:absolute;bottom:calc(26px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;border-radius:999px;padding:11px 20px;font-size:14px;line-height:1.5;pointer-events:none;transition:opacity .4s}.zh.off,.zv.in .zh{opacity:0}
 @media (prefers-reduced-motion:reduce){.zv{animation:none}}
+/* the old serif is gone: brand names and small marks use the website's own typeface */
+:root{--f-latin:"Host Grotesk","Alexandria",sans-serif}.btile .blg,.brands .marq>*{font-style:normal!important;font-weight:500!important}
+/* three steps to the right product */
+.hlp{padding:56px 0 0}.hlb{background:var(--mist);border-radius:28px;padding:32px 24px 24px}.hlb h2{margin:0;font-size:30px;line-height:1.4;font-weight:300;color:var(--ink);text-wrap:balance}html[lang=en] .hlb h2{line-height:1.12;letter-spacing:-.02em}.hlb p{margin:8px 0 0;font-size:15px;line-height:1.7;color:var(--ink2)}
+.hlo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}.hlo button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:0 20px;border:0;border-radius:20px;background:#fff;color:var(--ch);font:500 16px/1.3 var(--f-body);cursor:pointer;text-align:start}
+.hlo i{width:8px;height:8px;border:solid currentColor;border-width:1.6px 1.6px 0 0;transform:rotate(45deg);flex:none}html[dir=rtl] .hlo i{transform:rotate(-135deg)}@media (hover:hover){.hlo button:hover,.pko:hover{background:var(--pt)}}
+@media (min-width:900px){.hlp{padding-top:96px}.hlb{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 64px;border-radius:36px}.hlb h2{font-size:44px}.hlo{margin:0;gap:12px}.hlo button{min-height:80px;padding:0 28px;font-size:18px}}
+.pkp .tbtn{margin:0!important;padding:10px 0!important;text-decoration:none!important;color:var(--ch)!important;font-weight:500;font-size:14px!important}.pkp .tbtn::before{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 0 1.6px 1.6px;transform:rotate(45deg);margin-inline-end:8px}html[dir=rtl] .pkp .tbtn::before{transform:rotate(-135deg)}.sets .shead{justify-content:flex-start!important;text-align:start!important}
+.pkp{display:flex;align-items:center;gap:16px;margin:0 0 16px;font-size:14px;color:var(--ink2)}.pks{display:grid;gap:8px}.pko{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:0 20px;border:0;border-radius:18px;background:var(--mist);color:var(--ink);font:400 16px/1.4 var(--f-body);cursor:pointer;text-align:start}.pko small{font-size:14px;color:var(--ink2)}
+.pkr{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 -8px;padding:4px;background:var(--mist);border-radius:24px}.pkr .p{background:#fff;border-radius:20px;min-width:0;padding:12px!important;margin:0!important}@media (min-width:700px){.pkr{grid-template-columns:repeat(3,1fr)}}.pkn{margin:16px 0;font-size:13px;line-height:1.7;color:var(--ink2);text-align:center}
+/* goes with your order */
+.wit{margin:16px 0}.wit>b{display:block;font-weight:500;font-size:15px;margin-bottom:8px}.witr{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -20px;padding:0 20px;overscroll-behavior-x:contain}.witr::-webkit-scrollbar{display:none}
+.wi{flex:0 0 244px;scroll-snap-align:center;display:grid;grid-template-columns:56px minmax(0,1fr) 44px;align-items:center;gap:8px;padding:8px;border-radius:18px;background:var(--mist)}.wi img{width:56px;height:56px;object-fit:contain;border-radius:12px;background:#fff;padding:4px}.wi span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.5}.wi small{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.wi button{width:44px;height:44px;border:0;border-radius:50%;background:var(--ch);color:#fff;font:400 22px/1 var(--f-num);cursor:pointer}
+.fdl i{height:6px!important;border-radius:3px!important}.fdl{font-size:14px!important}
+/* the box film beside our story */
+.story .sbox{overflow:hidden}.sfilm{margin:28px -26px -36px;position:relative;background:var(--ch)}.sfilm video{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.sfilm figcaption{position:absolute;inset-inline:0;bottom:0;padding:12px 16px;font-size:12px;line-height:1.5;color:var(--pt);text-align:center}
+@media (min-width:900px){.story .sbox{display:grid!important;grid-template-columns:1fr 1fr;align-items:center;gap:0;padding:0!important}.story .stxt{padding:64px!important;max-width:none!important}.sfilm{margin:0;height:100%}.sfilm video{height:100%;min-height:520px}}
+/* long names in the rows under a product: the end of the name is what makes them different */
+.rel .p .nm,.rel .p .nm a{-webkit-line-clamp:3!important}html[lang=ar] .rel .p .nm{min-height:67px}html[lang=en] .rel .p .nm{min-height:61px}
 /* end of LIGHT */
 </style>
 <meta name="robots" content="noindex, nofollow">
@@ -2164,8 +2192,7 @@ html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscrol
    already sees jumps when the banners, brands and categories arrive. Never longer than 4 seconds. */
 document.documentElement.classList.add('ld'); if (window.SHOP_MODE === 'wholesale') document.documentElement.classList.add('ws'); setTimeout(function(){ document.documentElement.classList.remove('ld'); }, 4000);
 try { if (parent !== window && parent.LUMIA_PREVIEW && /[?&]preview\b/.test(location.search)) { window.LUMIA_PREVIEW = true; window.SHOP_DATA = JSON.parse(JSON.stringify(parent.LUMIA_PREVIEW.data)); window.HERO_PICK = parent.LUMIA_PREVIEW.hero || ''; window.HERO_SETS = parent.LUMIA_PREVIEW.heroSets || []; } } catch (e) { /* a normal visit */ }
-if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s = document.createElement('script'); s.src = 'data.js?v=' + Date.now(); s.async = true; s.id = 'dataJs';
-  s.onload = function(){ s.dataset.st = 'ok'; }; s.onerror = function(){ s.dataset.st = 'err'; }; document.head.appendChild(s); })(); }</script>
+if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElementById('dataJs')) askList();</script>
 <div class="ann" id="ann"><div class="wrap"><span data-t="ann1">التوصيل إلى جميع محافظات مصر، والدفع عند الاستلام</span></div></div>
 <header class="site onhero" id="siteHd">
   <div class="wrap shd">
@@ -2210,6 +2237,8 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
 </section>
 
+<section class="hlp reveal" id="hlpSec" hidden></section>
+
 <section class="hvid reveal" id="hvid" hidden></section>
 
 <section class="bnr" id="bnr" hidden></section>
@@ -2218,7 +2247,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b data-t="trust1">منتجات أصلية 100%</b><span data-t="pr1">نشتريها بأنفسنا من المتاجر الالمانية</span></div>
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><b data-t="trust3">التوصيل إلى جميع محافظات مصر</b><span data-t="pr3">تُحدَّد الرسوم بحسب منطقتك</span></div>
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg><b data-t="pr4b">الدفع عند الاستلام</b><span data-t="pr4">أو InstaPay أو المحافظ الإلكترونية</span></div>
-  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg><b data-t="trust5">نوفّر أي منتج بطلب خاص</b><button type="button" class="linkish" data-a="special" data-t="pr5">اطلب منتجاً غير موجود</button></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5M11 8v6M8 11h6"/></svg><b data-t="trust5">نوفّر أي منتج بطلب خاص</b><button type="button" class="linkish" data-a="special" data-t="pr5">اطلبي منتجاً غير موجود</button></div>
 </div></section>
 
 <section class="brands" id="brandsSec" data-ta="brandsAria" aria-label="العلامات التجارية">
@@ -2248,7 +2277,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
 <div class="bar" id="shop">
   <div class="wrap">
     <div class="srow"><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-      <input id="q" type="search" data-tp="searchPh" data-ta="searchAria" placeholder="ابحث عن منتج أو علامة تجارية" autocomplete="off" aria-label="البحث"></label>
+      <input id="q" type="search" data-tp="searchPh" data-ta="searchAria" placeholder="ابحثي عن منتج أو علامة تجارية" autocomplete="off" aria-label="البحث"></label>
       <button class="inst2" id="installBtn2" type="button" hidden data-ta="install" aria-label="تثبيت التطبيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10"/><path d="M8 10l4 4 4-4"/><rect x="5" y="17" width="14" height="3" rx="1.5"/></svg></button></div>
     <div class="filters" id="filters"></div>
   </div>
@@ -2261,7 +2290,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
     <h2 data-t="howH">طريقة الطلب</h2>
     <ol class="steps">
       <li><b data-t="how1b">اختيار المنتجات</b><span data-t="how1s">تُسلَّم المنتجات المتوفرة فوراً، أما منتجات الطلب المسبق فتُحضَر مع أول شحنة قادمة.</span></li>
-      <li><b data-t="how2b">تأكيد الطلب من الموقع</b><span data-t="how2s">اكتب اسمك ورقم هاتفك وعنوانك ثم اضغط «تأكيد الطلب»؛ يصلنا طلبك فوراً ونتواصل معك لتأكيده.</span></li>
+      <li><b data-t="how2b">تأكيد الطلب من الموقع</b><span data-t="how2s">اكتبي اسمك ورقم هاتفك وعنوانك ثم اضغطي «تأكيد الطلب»؛ يصلنا طلبك فوراً ونتواصل معك لتأكيده.</span></li>
       <li><b data-t="how3b">التأكيد والتوصيل</b><span data-t="how3s">نتواصل معك لتأكيد الإجمالي وموعد التوصيل.</span></li>
     </ol>
     <h2 class="dp-h" id="dpH" data-t="dpH">التوصيل والدفع</h2>
@@ -2274,18 +2303,18 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA) { (function(){ var s 
 </section>
 
 <section class="waband reveal" id="waBand">
-  <div class="wrap"><div><h2 data-t="waBandH">لديك سؤال أو طلب خاص؟</h2><p data-t="waBandP">راسلنا عبر واتساب، ويسعدنا مساعدتك في اختيار المنتج المناسب.</p></div>
-    <a class="wabtn" id="waBandBtn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-t="waBandBtn">راسلنا عبر واتساب</span></a></div>
+  <div class="wrap"><div><h2 data-t="waBandH">لديك سؤال أو طلب خاص؟</h2><p data-t="waBandP">راسلينا عبر واتساب، ويسعدنا مساعدتك في اختيار المنتج المناسب.</p></div>
+    <a class="wabtn" id="waBandBtn" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span data-t="waBandBtn">راسلينا عبر واتساب</span></a></div>
 </section>
 
 <footer><div class="wrap fgrid">
-  <div class="fbrand"><img class="flogo" src="emblem-rose.webp" alt="LUMIA Care" width="360" height="360" loading="lazy"><img src="../logo-mark.webp" alt="" width="40" height="40" loading="lazy"><div><span class="mk">LUMIA</span><small data-t="footNote">منتجات أصلية من المانيا إلى مصر</small></div></div>
+  <div class="fbrand"><img class="flogo" src="../emblem-rose.webp" alt="LUMIA Care" width="360" height="360" loading="lazy"><img src="../logo-mark.webp" alt="" width="40" height="40" loading="lazy"><div><span class="mk">LUMIA</span><small data-t="footNote">منتجات أصلية من المانيا إلى مصر</small></div></div>
   <div class="fcol"><b data-t="fShop">تسوّق</b><a href="#catsSec" data-a="goSec" data-k="catsSec" data-t="navCats">الأقسام</a><a href="#brandTiles" data-a="goSec" data-k="brandTiles" data-t="navBrands">العلامات التجارية</a><a href="#shop" data-a="av" data-k="sale" data-go="1" class="navSale" hidden data-t="navSale">العروض</a><a href="#allH" data-a="goSec" data-k="allH" data-t="navAll">جميع المنتجات</a></div>
   <div class="fcol"><b data-t="fHelp">المساعدة</b><a href="#howSec" data-a="goSec" data-k="howSec" data-t="fHow">طريقة الطلب</a><a href="#dpH" data-a="goSec" data-k="dpH" data-t="fDeliv">التوصيل والدفع</a><button type="button" class="flink" data-a="special" data-t="fSpecial">طلب منتج خاص</button><a href="../returns/" class="pol" data-t="fReturns">الاستبدال والاسترجاع</a><a href="../delivery/" class="pol" data-t="fDelivPol">سياسة التوصيل والدفع</a><a href="../terms/" class="pol" data-t="fTerms">الشروط والأحكام</a><a href="../about/" class="pol" data-t="fAbout">من نحن</a></div>
   <div class="fcol"><b data-t="fContact">تواصل معنا</b><span><span data-t="waLabel">واتساب:</span> <span class="num" id="wa"></span></span><span class="soc" id="soc"></span><button type="button" class="flang" data-a="lang"><span data-t="langBtn">English</span></button></div>
   <!--SEO_LINKS-->
   <div class="fbot"><span>© <span id="yr"></span> LUMIA Care</span><span id="upd"></span></div>
-  <a class="fby" id="wlBy" target="_blank" rel="noopener" data-ta="wlByAria" aria-label="Minova"><small data-t="wlBy">تصميم وتطوير الموقع والأنظمة</small><span class="mnv" dir="ltr"><img src="minova-mark.webp" alt="" width="220" height="91" loading="lazy">MINOVA</span></a>
+  <a class="fby" id="wlBy" target="_blank" rel="noopener" data-ta="wlByAria" aria-label="Minova"><small data-t="wlBy">تصميم وتطوير الموقع والأنظمة</small><span class="mnv" dir="ltr"><img src="../minova-mark.webp" alt="" width="220" height="91" loading="lazy">MINOVA</span></a>
 </div></footer>
 
 <nav class="tabbar" id="tabbar" data-ta="tabAria" aria-label="التنقّل"><a href="#top" data-a="goTop" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span data-t="tabHome">الرئيسية</span></a><a href="#allH" data-a="goSec" data-k="allH"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span data-t="tabShop">تسوّق</span></a><button type="button" class="ask" id="tabAsk" data-a="chatOpen" hidden><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.8 4.7 4.7 1.8-4.7 1.8L12 16.5l-1.8-4.7L5.5 10l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><span data-t="chatFab">اسألي LUMIA</span></button><button type="button" id="tabWish" data-a="tabWish" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="tl">المفضلة</span><span class="n" hidden></span></button><button type="button" id="tabAcc" data-a="acct" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5c1.2-3.9 4.1-5.8 7.5-5.8s6.3 1.9 7.5 5.8"/></svg><span class="tl">حسابي</span></button></nav>
@@ -2341,24 +2370,28 @@ const I18N = {
     de: 'المانيا', eg: 'مصر', shopNow: 'تسوّق المنتجات', waContact: 'تواصل عبر واتساب',
     trust1: 'منتجات أصلية 100%', trust2: 'شحن مباشر من المانيا', trust3: 'التوصيل إلى جميع محافظات مصر', trust4: 'الدفع عند الاستلام أو InstaPay', trust5: 'نوفّر أي منتج بطلب خاص',
     brandsH: 'منتجات من dm وRossmann وأشهر العلامات الالمانية والاوروبية', brandsAria: 'العلامات التجارية',
-    allCatsN: n => `كل الأقسام (${n})`, allBrandsN: n => `كل العلامات (${n})`, moreN: (a, b) => `عرض المزيد (${a} من ${b})`, badPhone: 'اكتب رقم موبايل صحيح، مثل 01012345678', needAddr: 'اكتب العنوان: المحافظة والمنطقة والشارع', optMore: 'كود خصم أو ملاحظة أو بريد إلكتروني', unsureB: 'أرسلنا طلبك، ولم نتلقَّ تأكيد وصوله بعد', unsureS: 'الاتصال كان ضعيفاً. للاطمئنان، أرسل نسخة من الطلب عبر واتساب. إذا كان الطلب قد وصل فلن يتكرر.', unsureBtn: 'أرسل نسخة عبر واتساب', closest: q => `لم نجد «${q}» بالضبط، وهذه أقرب النتائج`,
+    allCatsN: n => `كل الأقسام (${n})`, allBrandsN: n => `كل العلامات (${n})`, moreN: (a, b) => `عرض المزيد (${a} من ${b})`, badPhone: 'اكتبي رقم موبايل صحيح، مثل 01012345678', needAddr: 'اكتبي العنوان: المحافظة والمنطقة والشارع', optMore: 'كود خصم أو ملاحظة أو بريد إلكتروني', unsureB: 'أرسلنا طلبك، ولم نتلقَّ تأكيد وصوله بعد', unsureS: 'الاتصال كان ضعيفاً. للاطمئنان، أرسلي نسخة من الطلب عبر واتساب. إذا كان الطلب قد وصل فلن يتكرر.', unsureBtn: 'أرسلي نسخة عبر واتساب', closest: q => `لم نجد «${q}» بالضبط، وهذه أقرب النتائج`,
     catsH: 'تسوّق حسب القسم', catsAria: 'الأقسام', catCount: n => `${n} منتج`,
-    showAria: 'منتجات مختارة', wlTag: 'جواهر الجمال الاوروبي، من المانيا إلى باب بيتك', wlBtn: 'ادخل المتجر', wlFollow: 'تابع LUMIA', wlContact: 'تواصل معنا', wlAria: 'مرحباً بكِ في LUMIA', wlBy: 'تصميم وتطوير الموقع والأنظمة', wlByAria: 'Minova: تصميم وتطوير المواقع والأنظمة — تواصل عبر واتساب',
+    showAria: 'منتجات مختارة', wlTag: 'جواهر الجمال الاوروبي، من المانيا إلى باب بيتك', wlBtn: 'ادخلي المتجر', wlFollow: 'تابعي LUMIA', wlContact: 'تواصل معنا', wlAria: 'مرحباً بكِ في LUMIA', wlBy: 'تصميم وتطوير الموقع والأنظمة', wlByAria: 'Minova: تصميم وتطوير المواقع والأنظمة — تواصل عبر واتساب',
     nowH: 'متوفر الآن', nowS: 'في مصر الآن، ويُجهَّز فور تأكيد الطلب', sLast: 'آخر ما بحثت عنه', sClose: 'أقرب المنتجات لبحثك', sBrandAll: (b, n) => `كل منتجات ${b} (${n})`, sCatAll: (c, n) => `قسم ${c} (${n})`,
+    withH: 'يناسب طلبك', filmA: 'صندوق LUMIA يُفتح وبداخله منتجات من المتجر', filmC: 'صورة توضيحية، وقد يختلف التغليف',
+    pkH: 'ثلاث خطوات إلى المنتج المناسب', pkS: 'القسم، ثم الاحتياج، ثم الميزانية.', pkC: { skin: 'البشرة', hair: 'الشعر', body: 'الجسم', make: 'المكياج' }, pkQ1: ['ما الاحتياج؟', 'ما المنتج المطلوب؟'], pkQ2: 'ما الميزانية للمنتج الواحد؟', pkQ3: 'منتجات مناسبة', pkAny: 'كل الأسعار',
+    pkB: [(a, b) => `حتى ${b} ج.م`, (a, b) => `من ${a} إلى ${b} ج.م`, a => `أكثر من ${a} ج.م`], pkMore: n => `عرض الكل (${n})`, pkNote: 'الاختيار مبني على المكتوب في صفحة كل منتج، وليس نصيحة طبية.',
+    pkN: { skin: { dry: 'جفاف وترطيب', oily: 'بشرة دهنية وحبوب', calm: 'بشرة حساسة', age: 'خطوط وتجاعيد', glow: 'نضارة وتوحيد اللون', sun: 'حماية من الشمس' }, hair: { repair: 'شعر تالف ومتقصف', dry: 'جفاف وهيشان', loss: 'العناية بالجذور', scalp: 'فروة الرأس والقشرة', volume: 'كثافة وحجم', heat: 'حماية من الحرارة', style: 'تصفيف' }, body: { dry: 'جفاف وترطيب', deo: 'مزيل عرق', hand: 'اليدين', foot: 'القدمين', smooth: 'نعومة وتقشير' } },
     storyKick: 'قصتنا', storyH: 'نختار كل منتج بأنفسنا من *المانيا*', storyP: 'LUMIA متجر مصري. نشتري منتجاتنا بأنفسنا من المتاجر الالمانية مثل dm وRossmann، ونشحنها إلى مصر، ثم نوصلها إلى جميع المحافظات. لم تجدي ما تبحثين عنه؟ اطلبيه ونحضره لكِ مع الشحنة القادمة.', storyBtn: 'اعرفي المزيد عنّا', setsH: 'باقات التوفير', setsSub: 'منتجات تُستخدم معاً، بسعر أقل من شرائها منفردة', setsCat: 'مجموعات', setIn: 'تضم: ', setSave: n => `توفير ${n}`, setOf: n => `باقة من ${n} منتجات`, showTitle: 'اكتشفي منتجاتنا', showTitleSale: 'منتجات مختارة وعروض', newH: 'وصل حديثاً',
     prev: 'السابق', next: 'التالي',
     offersH: 'عروض حالية', offersP: (n, m) => `${n === 1 ? 'منتج واحد' : n === 2 ? 'منتجان' : n + ' منتجات'} بخصم يصل إلى ${m}%`, offersBtn: 'تسوّق العروض',
-    searchPh: 'ابحث عن منتج أو علامة تجارية', searchAria: 'البحث', loading: 'جارٍ التحميل…',
+    searchPh: 'ابحثي عن منتج أو علامة تجارية', searchAria: 'البحث', loading: 'جارٍ التحميل…',
     howH: 'طريقة الطلب',
     how1b: 'اختيار المنتجات', how1s: 'تُسلَّم المنتجات المتوفرة فوراً، أما منتجات الطلب المسبق فتُحضَر مع أول شحنة قادمة.',
-    how2b: 'تأكيد الطلب من الموقع', how2s: 'اكتب اسمك ورقم هاتفك وعنوانك ثم اضغط «تأكيد الطلب»؛ يصلنا طلبك فوراً ونتواصل معك لتأكيده.',
+    how2b: 'تأكيد الطلب من الموقع', how2s: 'اكتبي اسمك ورقم هاتفك وعنوانك ثم اضغطي «تأكيد الطلب»؛ يصلنا طلبك فوراً ونتواصل معك لتأكيده.',
     how3b: 'التأكيد والتوصيل', how3s: 'نتواصل معك لتأكيد الإجمالي وموعد التوصيل.',
     dpH: 'التوصيل والدفع',
     dpDelivB: 'التوصيل إلى جميع محافظات مصر', dpDelivS: 'تُحدَّد رسوم التوصيل بحسب منطقتك، ونؤكدها معك قبل الشحن.',
     dpPayB: 'طرق الدفع', dpPayS: 'الدفع عند الاستلام، أو InstaPay، أو المحافظ الإلكترونية.',
     dpOrigB: 'منتجات أصلية من المانيا', dpOrigS: 'نشتري المنتجات من dm وRossmann وغيرها من المتاجر الالمانية، ونوفّر أي منتج آخر بطلب خاص.',
-    howSpecial: 'لم تجد المنتج الذي تبحث عنه؟ يمكننا توفير أي منتج من dm وRossmann وغيرها من المتاجر الالمانية بطلب خاص؛ أرسل لنا اسمه أو رابطه أو صورته عبر واتساب.',
-    waBandH: 'لديك سؤال أو طلب خاص؟', waBandP: 'راسلنا عبر واتساب، ويسعدنا مساعدتك في اختيار المنتج المناسب.', waBandBtn: 'راسلنا عبر واتساب',
+    howSpecial: 'لم تجدي المنتج الذي تبحثين عنه؟ يمكننا توفير أي منتج من dm وRossmann وغيرها من المتاجر الالمانية بطلب خاص؛ أرسلي لنا اسمه أو رابطه أو صورته عبر واتساب.',
+    waBandH: 'لديك سؤال أو طلب خاص؟', waBandP: 'راسلينا عبر واتساب، ويسعدنا مساعدتك في اختيار المنتج المناسب.', waBandBtn: 'راسلينا عبر واتساب',
     waLabel: 'واتساب:', updated: d => 'آخر تحديث: ' + d, fb: 'فيسبوك', ig: 'إنستجرام', waName: 'واتساب', followUs: 'تابعونا', footNote: 'منتجات أصلية من المانيا إلى مصر',
     deliveryLbl: 'التوصيل:', paymentLbl: 'الدفع:',
     waHello: n => 'مرحباً، أود الاستفسار عن منتجات ' + n,
@@ -2372,11 +2405,11 @@ const I18N = {
     incA: 'زيادة', decA: 'تقليل', addA: n => `إضافة ${n} إلى الطلب`,
     spHello: (n, ws) => ws ? `مرحباً ${n} 👋 (عميل جملة)` : `مرحباً ${n} 👋`, spWant: 'أرغب في طلب منتج غير موجود على الموقع:',
     spName: '• اسم المنتج أو رابطه: ', spQty: '• الكمية: ', spAsk: 'يُرجى إرسال السعر وتفاصيل الشحن وموعد الوصول. شكراً لكم.',
-    spNotFound: q => `لم نجد «${q}» ضمن منتجاتنا الحالية`, spCan: 'يمكننا توفيره لك بطلب خاص', spQ: 'لم تجد المنتج الذي تبحث عنه؟',
-    spP: ws => `نوفّر لك أي منتج من dm وRossmann وغيرها من المتاجر الالمانية بطلب خاص${ws ? ' وبالكميات التي تحتاجها' : ''}. أرسل لنا اسم المنتج أو رابطه أو صورته، وسنرسل لك السعر وتفاصيل الشحن وموعد الوصول.`,
-    spLi: ['اسم المنتج أو رابطه', 'صورة المنتج', 'الكمية المطلوبة'], spBtn: 'اطلب منتجاً خاصاً عبر واتساب',
+    spNotFound: q => `لم نجد «${q}» ضمن منتجاتنا الحالية`, spCan: 'يمكننا توفيره لك بطلب خاص', spQ: 'لم تجدي المنتج الذي تبحثين عنه؟',
+    spP: ws => `نوفّر لك أي منتج من dm وRossmann وغيرها من المتاجر الالمانية بطلب خاص${ws ? ' وبالكميات التي تحتاجينها' : ''}. أرسلي لنا اسم المنتج أو رابطه أو صورته، وسنرسل لك السعر وتفاصيل الشحن وموعد الوصول.`,
+    spLi: ['اسم المنتج أو رابطه', 'صورة المنتج', 'الكمية المطلوبة'], spBtn: 'اطلبي منتجاً خاصاً عبر واتساب',
     other: 'أخرى', count: n => `${n} منتج`,
-    order: 'طلبك', closeA: 'إغلاق', emptyB: 'طلبك فارغ', emptyS: 'اضغط على علامة + بجوار أي منتج لإضافته.',
+    order: 'طلبك', closeA: 'إغلاق', emptyB: 'طلبك فارغ', emptyS: 'اضغطي على علامة + بجوار أي منتج لإضافته.',
     sentB: 'تم فتح واتساب برسالة طلبك', sentS: 'إذا لم تُرسَل الرسالة، يمكنك فتح واتساب مرة أخرى.', reopen: 'فتح واتساب مرة أخرى', newOrder: 'تم الإرسال، بدء طلب جديد',
     lnIn: 'متوفر', lnPart: 'جزء متوفر الآن والباقي بطلب مسبق', lnMix: (a, b) => `${a} متوفر + ${b} طلب مسبق`,
     total: 'الإجمالي', totalNote: '(دون المنتجات التي يُحدَّد سعرها عند الطلب)', preNote: 'تُحضَر منتجات الطلب المسبق مع أول شحنة قادمة.',
@@ -2384,22 +2417,22 @@ const I18N = {
     send: 'إرسال الطلب عبر واتساب', sendNote: 'سيُفتح واتساب برسالة جاهزة تتضمن جميع التفاصيل.', checkout: 'إتمام الطلب',
     place: 'تأكيد الطلب', placing: 'جارٍ إرسال طلبك…', placeNote: 'يصلنا طلبك مباشرةً من الموقع، ونتواصل معك لتأكيد الإجمالي وموعد التوصيل. الدفع عند الاستلام.',
     placedB: 'تم استلام طلبك بنجاح', placedS: 'وصلنا طلبك ولا حاجة لإرسال أي شيء آخر. سنتواصل معك قريباً عبر واتساب أو هاتفياً لتأكيد الطلب وموعد التوصيل.',
-    waOpt: 'إرسال نسخة من الطلب عبر واتساب (اختياري)', waOptNote: 'طلبك مسجَّل لدينا بالفعل. استخدم واتساب فقط إذا رغبت في مراسلتنا بخصوصه.',
-    placeErr: 'تعذّر إرسال الطلب الآن. تحقق من الإنترنت ثم حاول مرة أخرى، أو أرسله عبر واتساب.', sendWaAlt: 'أو أرسل الطلب عبر واتساب', newOrder2: 'بدء طلب جديد', placedTitle: 'تم الطلب',
+    waOpt: 'إرسال نسخة من الطلب عبر واتساب (اختياري)', waOptNote: 'طلبك مسجَّل لدينا بالفعل. استخدمي واتساب فقط إذا رغبت في مراسلتنا بخصوصه.',
+    placeErr: 'تعذّر إرسال الطلب الآن. تحققي من الإنترنت ثم حاولي مرة أخرى، أو أرسليه عبر واتساب.', sendWaAlt: 'أو أرسلي الطلب عبر واتساب', newOrder2: 'بدء طلب جديد', placedTitle: 'تم الطلب',
     delivFee: 'تُضاف رسوم التوصيل بحسب منطقتك، ونؤكدها معك عبر واتساب.',
-    fGov: 'المحافظة', fGovPh: 'اختر المحافظة', needGov: 'اختر المحافظة لنحسب رسوم التوصيل', billP: 'المنتجات', dlRow: 'التوصيل', dlFree: 'مجاني', dlAsk: 'نؤكدها عبر واتساب', dlPick: 'اختر المحافظة', grand: 'الإجمالي مع التوصيل',
-    freeLeft: v => `أضف منتجات بقيمة ${v} ج.م ليصبح التوصيل مجانياً`, freeDone: 'التوصيل مجاني لهذا الطلب', freeFrom: v => `التوصيل مجاني للطلبات من ${v} ج.م`, annFree: v => `توصيل مجاني للطلبات من ${v} ج.م، والدفع عند الاستلام`, dlBasket: 'تظهر رسوم التوصيل في السلة بعد اختيار المحافظة.',
+    fGov: 'المحافظة', fGovPh: 'اختاري المحافظة', needGov: 'اختاري المحافظة لنحسب رسوم التوصيل', billP: 'المنتجات', dlRow: 'التوصيل', dlFree: 'مجاني', dlAsk: 'نؤكدها عبر واتساب', dlPick: 'اختاري المحافظة', grand: 'الإجمالي مع التوصيل',
+    freeLeft: v => `أضيفي منتجات بقيمة ${v} ج.م ليصبح التوصيل مجانياً`, freeDone: 'التوصيل مجاني لهذا الطلب', freeFrom: v => `التوصيل مجاني للطلبات من ${v} ج.م`, annFree: v => `توصيل مجاني للطلبات من ${v} ج.م، والدفع عند الاستلام`, dlBasket: 'تظهر رسوم التوصيل في السلة بعد اختيار المحافظة.',
     msgFee: (g, v) => `🚚 التوصيل${g ? ` (${g})` : ''}: ${v} ج.م`, msgFree: g => `🚚 التوصيل${g ? ` (${g})` : ''}: مجاني`, msgFeeAsk: g => `🚚 التوصيل (${g}): نؤكد الرسوم عبر واتساب`, msgGrand: v => `💰 الإجمالي مع التوصيل: ${v} ج.م`,
     promoPh: 'كود الخصم', apply: 'تطبيق', remove: 'إزالة', promoBad: 'الكود غير صحيح أو انتهت صلاحيته', promoExp: 'انتهت صلاحية هذا الكود',
     promoMin: (m, more) => `يُطبَّق هذا الكود على الطلبات بقيمة ${m} ج.م أو أكثر — أضف منتجات بقيمة ${more} ج.م لتحصل على الخصم`,
     promoFixed: v => `خصم ${v} ج.م`, promoPct: (v, max) => `خصم ${v}%${max ? ' (بحد أقصى ' + max + ' ج.م)' : ''}`,
-    discount: 'الخصم', afterDisc: 'الإجمالي بعد الخصم', promoEnter: 'اكتب كود الخصم أولاً', promoDone: v => `تم تطبيق الخصم: ${v} ج.م`, promoSaved: 'تم حفظ الكود',
-    zmOpen: 'تكبير الصورة', zmHint: 'قرّب بإصبعين أو اضغط مرتين', zmPrev: 'الصورة السابقة', zmNext: 'الصورة التالية',
-    rvH: 'آراء العملاء', rvHome: 'آراء عملائنا', rvN: n => n === 1 ? 'تقييم واحد' : n === 2 ? 'تقييمان' : n < 11 ? `${n} تقييمات` : `${n} تقييماً`, rvOf: (a, n) => `${a} من 5، ${n}`, rvStar: n => `${n} من 5 نجوم`, rvW: 'اكتب تقييمك', rvFirst: 'هل جربت هذا المنتج؟', rvFirstS: 'كن أول من يشارك رأيه. نجومك وكلماتك وصورتك تساعد غيرك على الاختيار.',
-    rvV: 'شراء مؤكد', rvReply: 'رد LUMIA', rvMore: n => `عرض كل التقييمات (${n})`, rvAll: 'كل التقييمات', rvOnly: n => `${n} نجوم`, rvNote: 'نقرأ كل تقييم قبل ظهوره، ونستبعد الإساءة والبيانات الخاصة وما لا يتعلق بالمنتج.', rvPic: 'صورة من عميل', rvSee: 'شاهد المنتج', rvNone: 'لا توجد تقييمات بهذا العدد من النجوم.',
-    rfH: 'ما رأيك في المنتج؟', rfPick: 'ما رأيك في طلبك؟', rfPickS: 'اختر المنتج الذي تريد تقييمه.', rfTap: 'اضغط على النجوم', rfW: ['سيئ', 'أقل من المتوقع', 'جيد', 'جيد جداً', 'ممتاز'], rfT: 'اكتب رأيك', rfTph: 'ما الذي أعجبك؟ وما الذي لم يعجبك؟ ولمن تنصح به؟', rfP: 'أضف صورة', rfPs: 'للمنتج أو للنتيجة', rfPx: 'إزالة الصورة', rfN: 'اسمك', rfNs: 'يظهر الاسم الأول وأول حرف من اسم العائلة فقط', rfF: 'رقم الهاتف', rfFs: 'لا يظهر لأحد، نستخدمه فقط لتأكيد أنك اشتريت المنتج', rfOk: 'أوافق على عرض تقييمي واسمي الأول وصورتي على موقع LUMIA.', rfGo: 'إرسال التقييم', rfBusy: 'جارٍ الإرسال…',
-    rfE1: 'اختر عدد النجوم أولاً', rfE2: 'اكتب اسمك', rfE3: 'نحتاج إلى موافقتك لعرض التقييم', rfE4: 'تعذّر فتح هذه الصورة. جرّب صورة أخرى.', rfFail: 'لم يصل التقييم. تحقق من الإنترنت ثم حاول مرة أخرى، ما كتبته ما زال محفوظاً.', rfFull: 'وصلتنا تقييمات كثيرة اليوم. حاول مرة أخرى غداً من فضلك.', rfDone: 'شكراً لك', rfDoneS: 'وصلنا تقييمك، وسيظهر على الموقع بعد مراجعته.', rfNoPic: 'وصل تقييمك، لكن تعذّر حفظ الصورة.', rfNext: 'قيّم منتجاً آخر من طلبك', rfClose: 'تم', rfDoneTag: 'تم التقييم ✓',
-    vdH: 'شاهد المنتج على الطبيعة', vdHome: 'شاهد المنتجات على الطبيعة', vdHomeS: 'فيديوهات من العلامات ومن أشخاص جربوها', vdBy: (n, k) => `فيديو من ${n} على ${k}`, vdNo: 'هذا الفيديو من صانعه وليس من إنتاج LUMIA.', vdOpen: k => `افتحه على ${k}`, vdPlay: 'تشغيل الفيديو',
+    discount: 'الخصم', afterDisc: 'الإجمالي بعد الخصم', promoEnter: 'اكتبي كود الخصم أولاً', promoDone: v => `تم تطبيق الخصم: ${v} ج.م`, promoSaved: 'تم حفظ الكود',
+    zmOpen: 'تكبير الصورة', zmHint: 'قرّبي بإصبعين أو اضغطي مرتين', zmPrev: 'الصورة السابقة', zmNext: 'الصورة التالية',
+    rvH: 'آراء العملاء', rvHome: 'آراء عملائنا', rvN: n => n === 1 ? 'تقييم واحد' : n === 2 ? 'تقييمان' : n < 11 ? `${n} تقييمات` : `${n} تقييماً`, rvOf: (a, n) => `${a} من 5، ${n}`, rvStar: n => `${n} من 5 نجوم`, rvW: 'اكتبي تقييمك', rvFirst: 'هل جربت هذا المنتج؟', rvFirstS: 'كوني أول من يشارك رأيه. نجومك وكلماتك وصورتك تساعد غيرك على الاختيار.',
+    rvV: 'شراء مؤكد', rvReply: 'رد LUMIA', rvMore: n => `عرض كل التقييمات (${n})`, rvAll: 'كل التقييمات', rvOnly: n => `${n} نجوم`, rvNote: 'نقرأ كل تقييم قبل ظهوره، ونستبعد الإساءة والبيانات الخاصة وما لا يتعلق بالمنتج.', rvPic: 'صورة من عميل', rvSee: 'شاهدي المنتج', rvNone: 'لا توجد تقييمات بهذا العدد من النجوم.',
+    rfH: 'ما رأيك في المنتج؟', rfPick: 'ما رأيك في طلبك؟', rfPickS: 'اختاري المنتج الذي تريدين تقييمه.', rfTap: 'اضغطي على النجوم', rfW: ['سيئ', 'أقل من المتوقع', 'جيد', 'جيد جداً', 'ممتاز'], rfT: 'اكتبي رأيك', rfTph: 'ما الذي أعجبك؟ وما الذي لم يعجبك؟ ولمن تنصح به؟', rfP: 'أضيفي صورة', rfPs: 'للمنتج أو للنتيجة', rfPx: 'إزالة الصورة', rfN: 'اسمك', rfNs: 'يظهر الاسم الأول وأول حرف من اسم العائلة فقط', rfF: 'رقم الهاتف', rfFs: 'لا يظهر لأحد، نستخدمه فقط لتأكيد أنك اشتريت المنتج', rfOk: 'أوافق على عرض تقييمي واسمي الأول وصورتي على موقع LUMIA.', rfGo: 'إرسال التقييم', rfBusy: 'جارٍ الإرسال…',
+    rfE1: 'اختاري عدد النجوم أولاً', rfE2: 'اكتبي اسمك', rfE3: 'نحتاج إلى موافقتك لعرض التقييم', rfE4: 'تعذّر فتح هذه الصورة. جرّبي صورة أخرى.', rfFail: 'لم يصل التقييم. تحققي من الإنترنت ثم حاولي مرة أخرى، ما كتبتِه ما زال محفوظاً.', rfFull: 'وصلتنا تقييمات كثيرة اليوم. حاولي مرة أخرى غداً من فضلك.', rfDone: 'شكراً لك', rfDoneS: 'وصلنا تقييمك، وسيظهر على الموقع بعد مراجعته.', rfNoPic: 'وصل تقييمك، لكن تعذّر حفظ الصورة.', rfNext: 'قيّمي منتجاً آخر من طلبك', rfClose: 'تم', rfDoneTag: 'تم التقييم ✓',
+    vdH: 'شاهدي المنتج على الطبيعة', vdHome: 'شاهدي المنتجات على الطبيعة', vdHomeS: 'فيديوهات من العلامات ومن أشخاص جربوها', vdBy: (n, k) => `فيديو من ${n} على ${k}`, vdNo: 'هذا الفيديو من صانعه وليس من إنتاج LUMIA.', vdOpen: k => `افتحه على ${k}`, vdPlay: 'تشغيل الفيديو',
     added: 'أُضيف المنتج إلى طلبك', added2: 'أُضيف إلى طلبك', added3: 'أُضيف إلى طلبك ✓', copied: 'تم نسخ رابط المنتج', thanks: 'شكراً لك، سنتواصل معك قريباً',
     needName: 'يرجى كتابة الاسم أولاً', needPhone: 'يرجى كتابة رقم الهاتف', emptyOrder: 'طلبك فارغ',
     back: 'رجوع', share: 'مشاركة المنتج',
@@ -2421,20 +2454,20 @@ const I18N = {
     chatImgOk: 'صورة مرفقة — اكتبي سؤالك ثم أرسلي', chatImgErr: 'تعذّر قراءة الصورة',
     chatHello: s => `أهلاً بكِ في ${s} ✨\nأنا مساعدتكِ للعناية بالبشرة والشعر. أخبريني عن نوع بشرتكِ أو المشكلة التي تودّين علاجها، ويمكنكِ إرفاق صورة لمنتج أو للمنطقة التي تقلقكِ، وسأقترح عليكِ الأنسب من منتجاتنا.`,
     chatTyping: 'مساعدة LUMIA تكتب…', chatChips: ['بشرتي دهنية وعندي حبوب', 'بشرتي جافة وحساسة', 'شعري متساقط', 'أبحث عن واقي شمس'],
-    chatErr: 'عذراً، حدث خطأ. حاولي مرة أخرى.', chatOff: 'تعذّر الاتصال الآن. تحققي من الإنترنت ثم حاولي مرة أخرى، أو تواصل معنا عبر واتساب.', chatView: 'عرض', chatAdd: 'أضف',
+    chatErr: 'عذراً، حدث خطأ. حاولي مرة أخرى.', chatOff: 'تعذّر الاتصال الآن. تحققي من الإنترنت ثم حاولي مرة أخرى، أو تواصلي معنا عبر واتساب.', chatView: 'عرض', chatAdd: 'أضيفي',
     wsBadge: 'أسعار الجملة', gateP: 'هذه الصفحة مخصّصة لعملاء الجملة. يُرجى إدخال كود الدخول الذي حصلت عليه منّا.', gateCode: 'كود الدخول', gateGo: 'دخول', gateOpening: 'جارٍ الفتح…', gateShop: 'الانتقال إلى المتجر',
     gateLoad: 'تعذّر تحميل قائمة الأسعار. يُرجى التحقق من الاتصال بالإنترنت ثم إعادة المحاولة.', gateOffline: 'صفحة الجملة غير مفعّلة حالياً.',
     gateOld: 'متصفح الهاتف قديم ولا يمكنه فتح قائمة الأسعار. يُرجى فتح الرابط في Google Chrome.', gateBroke: 'الكود صحيح، لكن حدث خطأ أثناء فتح الأسعار. يُرجى إعادة تحميل الصفحة أو فتح الرابط في Google Chrome.',
     gateChanged: 'تم تغيير كود الدخول. يُرجى إدخال الكود الجديد.', gateWrong: 'الكود غير صحيح. يُرجى التأكد منه والمحاولة مرة أخرى.',
-    instH: 'تثبيت تطبيق LUMIA', instP: 'أضف المتجر إلى شاشتك الرئيسية لتفتحه بلمسة واحدة مثل أي تطبيق.',
+    instH: 'تثبيت تطبيق LUMIA', instP: 'أضيفي المتجر إلى شاشتك الرئيسية لتفتحيه بلمسة واحدة مثل أي تطبيق.',
     instSteps: ['اضغط على زر المشاركة <b>⬆︎</b> أسفل الشاشة في Safari.', 'اختر <b>«إضافة إلى الشاشة الرئيسية»</b>.', 'اضغط <b>«إضافة»</b>، وستجد أيقونة LUMIA على شاشتك.'],
     instDone: 'تم التثبيت', later: 'لاحقاً', installed: 'تم تثبيت تطبيق LUMIA على جهازك',
     video: 'فيديو LUMIA', play: 'تشغيل الفيديو', vidH: 'لمحة من LUMIA',
     // category / brand pages, filter chips, empty basket
-    countOf: (n, m) => `${n} من أصل ${m} منتج`, showAll: 'عرض جميع المنتجات', fxT: 'تصفية', fxSort: 'ترتيب', fxShow: n => n ? `عرض ${n} منتج` : 'لا توجد نتائج', fxClear: 'مسح الكل', fxA: 'التوفر', fxB: 'العلامة التجارية', fxC: 'القسم', fxTy: 'نوع المنتج', fxP: 'السعر', fxOnly: 'المنتجات المخفّضة فقط', fxFind: 'ابحث عن علامة', fxAll: n => `عرض الكل (${n})`, fxLess: 'عرض أقل', fxFrom: 'أقل سعر', fxTo: 'أعلى سعر', fxClose: 'إغلاق التصفية', clearF: 'مسح عوامل التصفية',
+    countOf: (n, m) => `${n} من أصل ${m} منتج`, showAll: 'عرض جميع المنتجات', fxT: 'تصفية', fxSort: 'ترتيب', fxShow: n => n ? `عرض ${n} منتج` : 'لا توجد نتائج', fxClear: 'مسح الكل', fxA: 'التوفر', fxB: 'العلامة التجارية', fxC: 'القسم', fxTy: 'نوع المنتج', fxP: 'السعر', fxOnly: 'المنتجات المخفّضة فقط', fxFind: 'ابحثي عن علامة', fxAll: n => `عرض الكل (${n})`, fxLess: 'عرض أقل', fxFrom: 'أقل سعر', fxTo: 'أعلى سعر', fxClose: 'إغلاق التصفية', clearF: 'مسح عوامل التصفية',
     rmF: x => `إزالة عامل التصفية: ${x}`, fActive: 'عوامل التصفية المطبّقة', qChip: q => `«${q}»`,
     allBrands: 'جميع العلامات', byBrand: 'التصفية حسب العلامة التجارية', byCat: 'التصفية حسب القسم', avAria: 'التوفر',
-    lSearch: n => `ابحث في ${n}`, lEmptyB: 'لا توجد منتجات مطابقة', lEmptyS: 'جرّب تغيير عوامل التصفية أو مسحها.', crumbA: 'القسم والعلامة التجارية',
+    lSearch: n => `ابحثي في ${n}`, lEmptyB: 'لا توجد منتجات مطابقة', lEmptyS: 'جرّبي تغيير عوامل التصفية أو مسحها.', crumbA: 'القسم والعلامة التجارية',
     emptyCart: 'إفراغ السلة', emptied: 'تم إفراغ السلة', undo: 'تراجع', restored: 'تمت استعادة السلة',
     // poster banners
     bnrAria: 'العروض والمستجدات', bnrRole: 'عرض متتابع', bnrSlideRole: 'إعلان', bnrOf: (i, n) => `${i} من ${n}`,
@@ -2443,7 +2476,7 @@ const I18N = {
     ann1: 'التوصيل إلى جميع محافظات مصر، والدفع عند الاستلام',
     navAria: 'أقسام الموقع', navCats: 'الأقسام', navBrands: 'العلامات التجارية', navSale: 'العروض', navAll: 'جميع المنتجات',
     shopAll: 'تسوّق جميع المنتجات', shopByBrand: 'تسوّق حسب العلامة', promiseAria: 'لماذا LUMIA',
-    pr1: 'نشتريها بأنفسنا من المتاجر الالمانية', pr3: 'تُحدَّد الرسوم بحسب منطقتك', pr4b: 'الدفع عند الاستلام', pr4: 'أو InstaPay أو المحافظ الإلكترونية', pr5: 'اطلب منتجاً غير موجود',
+    pr1: 'نشتريها بأنفسنا من المتاجر الالمانية', pr3: 'تُحدَّد الرسوم بحسب منطقتك', pr4b: 'الدفع عند الاستلام', pr4: 'أو InstaPay أو المحافظ الإلكترونية', pr5: 'اطلبي منتجاً غير موجود',
     brandsK: 'علاماتنا', catsK: 'الأقسام', btK: 'العلامات التجارية', btH: 'تسوّق حسب العلامة', showK: 'مختارات LUMIA', newK: 'جديد', allK: 'المتجر', viewAll: 'عرض الكل',
     fShop: 'تسوّق', fHelp: 'المساعدة', fContact: 'تواصل معنا', fHow: 'طريقة الطلب', fDeliv: 'التوصيل والدفع', fSpecial: 'طلب منتج خاص', fReturns: 'الاستبدال والاسترجاع', fDelivPol: 'سياسة التوصيل والدفع', fTerms: 'الشروط والأحكام', fAbout: 'من نحن'
   },
@@ -2460,6 +2493,10 @@ const I18N = {
     catsH: 'Shop by category', catsAria: 'Categories', catCount: n => `${n} product${n === 1 ? '' : 's'}`,
     showAria: 'Featured products', wlTag: 'European beauty gems, from Germany to your door', wlBtn: 'Enter the store', wlFollow: 'Follow LUMIA', wlContact: 'Contact us', wlAria: 'Welcome to LUMIA', wlBy: 'Website & systems by', wlByAria: 'Minova: websites and systems — chat on WhatsApp',
     nowH: 'Available now', nowS: 'In Egypt now, prepared as soon as you confirm', sLast: 'Your last searches', sClose: 'Closest products', sBrandAll: (b, n) => `All ${b} products (${n})`, sCatAll: (c, n) => `Category: ${c} (${n})`,
+    withH: 'Goes with your order', filmA: 'A LUMIA box opens with products from the shop inside', filmC: 'For illustration. Packaging may differ.',
+    pkH: 'Three steps to the right product', pkS: 'Section, what it is for, and your budget.', pkC: { skin: 'Skin', hair: 'Hair', body: 'Body', make: 'Makeup' }, pkQ1: ['What is it for?', 'What are you looking for?'], pkQ2: 'What is your budget per product?', pkQ3: 'Products that fit', pkAny: 'Any price',
+    pkB: [(a, b) => `Up to ${b} EGP`, (a, b) => `${a} to ${b} EGP`, a => `Over ${a} EGP`], pkMore: n => `Show all (${n})`, pkNote: 'Chosen from what is written on each product’s page. This is not medical advice.',
+    pkN: { skin: { dry: 'Dryness and hydration', oily: 'Oily skin and blemishes', calm: 'Sensitive skin', age: 'Lines and wrinkles', glow: 'Glow and even tone', sun: 'Sun protection' }, hair: { repair: 'Damage and split ends', dry: 'Dryness and frizz', loss: 'Root care', scalp: 'Scalp and dandruff', volume: 'Volume', heat: 'Heat protection', style: 'Styling' }, body: { dry: 'Dryness and moisture', deo: 'Deodorant', hand: 'Hands', foot: 'Feet', smooth: 'Smooth skin' } },
     storyKick: 'Our story', storyH: 'We pick every product ourselves in *Germany*', storyP: 'LUMIA is an Egyptian shop. We buy our products ourselves from German stores such as dm and Rossmann, ship them to Egypt and deliver to every governorate. Can’t find what you want? Ask, and we’ll bring it with the next shipment.', storyBtn: 'More about us', setsH: 'Saving bundles', setsSub: 'Products made to be used together, for less than buying them one by one', setsCat: 'Sets', setIn: 'Includes: ', setSave: n => `Save ${n}`, setOf: n => `Bundle of ${n} products`, showTitle: 'Discover our products', showTitleSale: 'Featured products & offers', newH: 'New arrivals',
     prev: 'Previous', next: 'Next',
     offersH: 'Current offers', offersP: (n, m) => `${n} product${n === 1 ? '' : 's'} up to ${m}% off`, offersBtn: 'Shop offers',
@@ -2708,7 +2745,7 @@ function promoHtml(){
   const r = promoNow();
   if (!r) return `<div class="promo"><input class="f" id="promoIn" placeholder="${esc(T('promoPh'))}" autocomplete="off" autocapitalize="characters" dir="ltr"><button class="ghost" data-a="promoApply">${T('apply')}</button></div>`;
   return `<div class="promo on ${r.err ? 'bad' : ''}"><div class="grow"><b dir="ltr">🎟️ ${esc(r.code)}</b><span>${esc(r.err || r.label)}</span></div><button class="ghost" data-a="promoRemove">${T('remove')}</button></div>
-    ${r.off ? `<div class="tot"><span>${T('discount')}</span><span class="price" style="color:#d6455a">− ${money(r.off)}<small>${cur()}</small></span></div>
+    ${r.off ? `<div class="tot"><span>${T('discount')}</span><span class="price" style="color:#d6455a"><bdi dir="ltr">−${money(r.off)}</bdi><small>${cur()}</small></span></div>
     <div class="tot"><span>${T('afterDisc')}</span><span class="price">${money(totals().sum - r.off)}<small>${cur()}</small></span></div>` : ''}`;
 }
 
@@ -2721,7 +2758,18 @@ function load(){
   if (s && s.dataset.st) { start(window.SHOP_DATA || demoShop()); return; }
   if (!s) { s = document.createElement('script'); s.src = 'data.js?v=' + Date.now(); document.head.appendChild(s); }
   s.addEventListener('load', () => start(window.SHOP_DATA || demoShop()));
-  s.addEventListener('error', () => start(demoShop()));
+  s.addEventListener(s.id ? 'full' : 'error', () => start(window.SHOP_DATA || demoShop()));
+}
+/* the long texts and extra pictures: asked for right after the first screen, or at once when a product is opened */
+let MORE = 0;   // 0 not asked, 1 on the way, 2 here
+function moreIn(){
+  const m = window.SHOP_MORE; if (!m || !D) return; MORE = 2;
+  for (const p of D.products) if (m[p.id]) Object.assign(p, m[p.id]);
+  window.SHOP_MORE = null; if (U.page) renderPage();
+}
+function askMore(){
+  if (!D || !D.lite || MORE) return; MORE = 1;
+  const s = document.createElement('script'); s.src = 'data-more.js?v=' + encodeURIComponent(D.updated || '') + '-' + Date.now(); s.onload = moreIn; s.onerror = () => { s.remove(); MORE = 0; }; document.head.appendChild(s);
 }
 /* ---------- wholesale page: the price list is encrypted; it opens only with the code ---------- */
 const WCODE_KEY = 'lumia_wcode';
@@ -2871,7 +2919,8 @@ function coverOf(list){
 }
 /* the colour behind the photo on a product page: the product's own shade, or the colour of its category */
 const CAT_TONES = [['المكياج', '#F9DCE0'], ['العناية بالبشرة', '#FBD5C6'], ['العناية بالشعر', '#E4DAF4'], ['العناية بالجسم', '#F7E3B5'], ['الفيتامينات والمكملات', '#D9E6C8'], ['العناية بالفم والأسنان', '#CFE4EC']];
-const toneOf = p => okHex(p.hex) && p.shade ? p.hex : (CAT_TONES.find(x => x[0] === p.category) || [0, '#F9DCE0'])[1];
+const greyish = h => { const c = hsl(h); return c[2] < .17 || c[1] < .13; };
+const toneOf = p => okHex(p.hex) && p.shade ? (greyish(p.hex) ? '#6E0F2C' : p.hex) : (CAT_TONES.find(x => x[0] === p.category) || [0, '#F9DCE0'])[1];
 
 /* a long row of tiles shows the first ones and one button for the rest */
 function foldBox(id, total, keep, label){
@@ -2910,7 +2959,7 @@ function renderSections(){
     <div class="oimgs">${sale.filter(p => p.image).slice(0, 3).map(p => `<span><img src="${esc(thumb(p.image))}" alt="" loading="lazy"></span>`).join('')}</div></div></div>` : '';
   // new arrivals: the last products added in the app
   const fresh = oneCard(ps.filter(p => !p.isSet && p.image && avail(p).can).slice().reverse()).slice(0, 10);
-  renderSets(); renderStory();
+  renderSets(); renderStory(); renderHelp();
   $('newSec').hidden = fresh.length < 4; $('ntrack').innerHTML = fresh.map(slide).join('');
   // brand video (only when a video link is set in the app; the poster shows until it is played)
   const v = D.videoUrl;
@@ -3119,15 +3168,49 @@ function renderSets(){
     </article>`; };
   el.innerHTML = `<div class="wrap"><div class="shead"><div><h2 class="sec-h">${esc(T('setsH'))}</h2><p class="ssub">${esc(T('setsSub'))}</p></div></div><div class="setg">${sets.map(item).join('')}</div></div>`;
 }
+/* ---------- three steps to the right product ----------
+   Section, what it is for, price. It reads only what is written on each product (prepared by the app when the website is updated). No medical advice: vitamins and weight products are not part of it. */
+const PK = { skin: 'العناية بالبشرة', hair: 'العناية بالشعر', body: 'العناية بالجسم', make: 'المكياج' };
+const pkPool = c => D.products.filter(p => p.category === PK[c] && p.price && p.image && !p.isSet && avail(p).can);
+const pkMany = {}, pkHas = (p, c, n) => { if (c === 'make') return kindOf(p) === n; const k = c + n; if (pkMany[k] == null) pkMany[k] = pkPool(c).filter(x => (x.need || []).some(y => y.replace(/!/g, '') === n && y.endsWith('!'))).length >= 4; return (p.need || []).some(x => x.replace(/!/g, '') === n && (!pkMany[k] || x.endsWith('!'))); };
+const pkRank = (p, n) => (p.need || []).includes(n + '!!') ? 2 : (p.need || []).includes(n + '!') ? 1 : 0;
+const pkNeeds = c => { const l = oneCard(pkPool(c)), ks = c === 'make' ? [...new Set(l.map(kindOf))].filter(k => k && k !== 'other') : Object.keys(T('pkN')[c] || {});
+  return ks.map(k => ({ k, n: l.filter(p => pkHas(p, c, k)).length, l: c === 'make' ? kindName(PK.make, k) : T('pkN')[c][k] })).filter(x => x.n > 1).sort((a, b) => b.n - a.n); };
+function renderHelp(){
+  const el = $('hlpSec'); if (!el || !D || WS) return; const on = !D.noHelp && Object.keys(PK).filter(c => c === 'make' ? pkPool(c).length > 8 : D.products.some(p => p.need && p.category === PK[c])); el.hidden = !on || on.length < 2; if (el.hidden) return;
+  el.innerHTML = `<div class="wrap"><div class="hlb"><div><h2 dir="auto">${T('pkH')}</h2><p>${T('pkS')}</p></div><div class="hlo">${on.map(c => `<button type="button" data-a="pkStart" data-k="${c}">${T('pkC')[c]}<i aria-hidden="true"></i></button>`).join('')}</div></div></div>`;
+}
+function pkBudgets(l){ const v = l.map(p => p.price).sort((a, b) => a - b), r = x => Math.round(x / 50) * 50; if (v.length < 7 || v[v.length - 1] - v[0] < 200) return []; const a = r(v[Math.floor(v.length / 3)]), b = r(v[Math.floor(v.length * 2 / 3)]); return a >= b || a <= v[0] ? [] : [[0, a], [a, b], [b, 1e9]]; }
+const pkList = h => oneCard(pkPool(h.c).filter(p => pkHas(p, h.c, h.n))).filter(p => !h.b || (p.price > h.b[0] || !h.b[0]) && p.price <= h.b[1]).sort((a, b) => pkRank(b, h.n) - pkRank(a, h.n) || (b.stock > 0) - (a.stock > 0));
+const pkGo = () => { renderSheet(); const e = document.querySelector('.sheet'); if (e) e.scrollTop = 0; };
+function pkHtml(){
+  const h = U.sheet, step = !h.n ? 1 : h.bs && !h.done ? 2 : 3, all = h.n ? pkList({ c: h.c, n: h.n }) : [], opt = (a, l, n) => `<button type="button" class="pko" ${a}><span dir="auto">${l}</span><small class="num">${n}</small></button>`;
+  const top = `<div class="grab"></div><div class="sh-top"><h2>${step === 1 ? T('pkQ1')[h.c === 'make' ? 1 : 0] : step === 2 ? T('pkQ2') : T('pkQ3')}</h2>${shX()}</div><div class="pkp"><button type="button" class="tbtn" data-a="pkBack">${T('back')}</button><span>${step === 3 ? `${esc(T('pkC')[h.c])} · ${esc(h.c === 'make' ? kindName(PK.make, h.n) : T('pkN')[h.c][h.n])}` : esc(T('pkC')[h.c])}</span></div>`;
+  if (step === 1) return top + `<div class="pks">${pkNeeds(h.c).map(x => opt(`data-a="pkNeed" data-k="${x.k}"`, esc(x.l), x.n)).join('')}</div>`;
+  if (step === 2) return top + `<div class="pks">${opt('data-a="pkBud" data-i="-1"', T('pkAny'), all.length)}${h.bs.map((b, i) => opt(`data-a="pkBud" data-i="${i}"`, esc(T('pkB')[i](money(b[0]), money(b[1]))), all.filter(p => (p.price > b[0] || !b[0]) && p.price <= b[1]).length)).join('')}</div>`;
+  const l = pkList(h), n = h.more ? l.length : 6;
+  return top + `<div class="pkr">${l.slice(0, n).map(card).join('')}</div>${l.length > n ? `<button type="button" class="morebtn" data-a="pkMore">${T('pkMore', l.length)}</button>` : ''}<p class="pkn">${T('pkNote')}</p>${Object.keys(cart).length ? `<button class="cta" data-a="cart">${T('checkout')} (${totals().count})</button>` : ''}`;
+}
+/* the box film: real product photos in a 3D box. It is loaded only when it comes into view, plays once without sound and stays on the open box. Not with "less motion" or "save data": then the still picture is shown */
+const calmFilm = () => reduceMotion() || !!(navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || '')));
+function storyFilm(v){
+  if (!v) return; const still = () => { v.poster = 'media/box.webp'; v.removeAttribute('src'); v.load(); };
+  if (calmFilm() || !window.IntersectionObserver) return; let on = false;
+  const o = new IntersectionObserver(e => { for (const x of e) { if (x.isIntersecting && !on) { on = true; v.src = 'media/box.mp4'; v.muted = true; const p = v.play(); if (p && p.catch) p.catch(still); } else if (!x.isIntersecting && on && !v.ended) v.pause(); else if (x.isIntersecting && on && !v.ended && v.paused) v.play().catch(() => {}); } }, { threshold: .45 });
+  o.observe(v); v.addEventListener('error', () => { if (v.src) still(); }, { once: true });
+}
 /* "our story": one editorial block of plain facts, with real product photos (wording can be changed in the app's texts) */
 function renderStory(){
   const el = $('storySec'); if (!el || !D || WS) return;
   el.hidden = false; el.setAttribute('aria-label', T('storyKick'));
   const h = txOwn('storyH') || T('storyH');
   el.innerHTML = `<div class="wrap"><div class="sbox"><div class="stxt"><span class="skick">${esc(T('storyKick'))}</span>
-    <h2 dir="auto">${txRich(h)}</h2><p dir="auto">${esc(T('storyP'))}</p><a class="sbtn" href="../about/">${esc(T('storyBtn'))}</a></div></div></div>`;
+    <h2 dir="auto">${txRich(h)}</h2><p dir="auto">${esc(T('storyP'))}</p><a class="sbtn" href="../about/">${esc(T('storyBtn'))}</a></div>${D.noFilm ? '' : `<figure class="sfilm"><video muted playsinline preload="none" poster="${calmFilm() ? 'media/box.webp' : 'media/box-0.webp'}" width="1080" height="1080" tabindex="-1" aria-label="${esc(T('filmA'))}"></video><figcaption>${esc(T('filmC'))}</figcaption></figure>`}</div></div>`;
+  storyFilm(el.querySelector('video'));
 }
 function start(d){
+  if (d.lite) { const S = ['gtin', 'line', 'shade', 'range', 'variant', 'variantAr', 'hex', 'size', 'brand', 'category', 'image']; for (const p of d.products || []) { for (const k of S) if (p[k] == null) p[k] = ''; if (!p.tags) p.tags = []; }
+    const go = () => setTimeout(askMore, 1200); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); setTimeout(askMore, 5000); }
   pixelStart(d);
   setTimeout(() => { accHeader(); if (accOn() && store.get('lumia_acc', 0)) fb().catch(() => {}); }, 0);   // a signed-in customer stays signed in
   const todayIso = new Date().toISOString().slice(0, 10);
@@ -3500,7 +3583,7 @@ const fullAddr = () => { const a = form.addr.trim(), d = delivery(), g = d && d.
 const delivSay = own => { const d = !WS && D && D.deliv; if (!d) return own; const has = Object.keys(d.fees || {}).length > 0; return [+d.free ? T('freeFrom', money(+d.free)) + '.' : '', has && !hasOwnDeliv() ? T('dlBasket') : own].filter(Boolean).join(' '); };
 const hasOwnDeliv = () => !!noteFor('deliveryNote', 'deliveryNoteEn');
 function freeBar(){ const d = delivery(); if (!d || !d.min || !d.sum) return ''; const p = Math.min(1, d.sum / d.min);
-  return `<div class="fbar${d.free ? ' ok' : ''}" role="status"><span>${d.free ? T('freeDone') : T('freeLeft', money(d.left))}</span><i aria-hidden="true"><b style="transform:scaleX(${p.toFixed(3)})"></b></i></div>`; }
+  return `<div class="fdl${d.free ? ' ok' : ''}" role="status"><span>${d.free ? T('freeDone') : T('freeLeft', money(d.left))}</span><i aria-hidden="true"><b style="transform:scaleX(${p.toFixed(3)})"></b></i></div>`; }
 function billHtml(t){ const d = delivery(); if (!d || !(d.has || d.free)) return ''; const pr = promoNow(), off = (pr && pr.off) || 0;
   const v = d.free ? T('dlFree') : d.fee != null ? (d.fee ? money(d.fee) + ' ' + cur() : T('dlFree')) : T(d.gov ? 'dlAsk' : 'dlPick');
   return `<div class="sumrows bill"><div class="r"><span>${T('billP')}</span><span>${money(t.sum)} ${cur()}</span></div>${off ? `<div class="r save"><span>${T('discount')}</span><span dir="ltr">− ${money(off)} ${cur()}</span></div>` : ''}<div class="r"><span>${T('dlRow')}${d.gov ? ' · ' + esc(govName(d.gov)) : ''}</span><span>${v}</span></div></div>
@@ -3533,7 +3616,7 @@ window.addEventListener('popstate', () => {
   if (U.sheet) doCloseSheet();
   const c = $('chat'); if (c && !c.hidden && ovState() !== 'chat') doChatClose();
 });
-function openSheet(s){ if (!U.sheet && ovState() !== 'sheet') { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
+function openSheet(s){ if (!U.sheet && ovState() !== 'sheet') { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } { const e = document.querySelector('.sheet'); if (e && U.sheet && U.sheet.type !== s.type) $('sheet').innerHTML = ''; } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
 function closeSheet(){ if (U.sheet && ovState() === 'sheet') history.back(); else doCloseSheet(); }
 function renderSheet(){
   if (U.sheet && U.sheet.type === 'vid' && $('vpf')) { const c = $('vpc'), p = byId(U.sheet.pid); if (c && p) c.innerHTML = control(p); return; }   // a playing video is never started again
@@ -3542,6 +3625,17 @@ function renderSheet(){
   $('sheet').innerHTML = `<div class="scrim" data-a="scrim"><div class="sheet" role="dialog" aria-modal="true">${U.sheet && U.sheet.type === 'acct' ? acctHtml() : U.sheet && SHEETS2[U.sheet.type] ? SHEETS2[U.sheet.type]() : cartHtml()}</div></div>`;
   if (keep != null) document.querySelector('.sheet').scrollTop = keep;
   if (fid && $(fid)) $(fid).focus();
+}
+/* a few products that go with the basket: same section first, another kind of product, in Egypt first, never something already in it. Only products of the shop, nothing is claimed */
+function withIt(){
+  if (WS) return ''; const ids = Object.keys(cart), have = ids.map(byId).filter(Boolean); if (!have.length) return '';
+  const keep = U.withIt && U.withIt.k === ids.slice().sort().join() ? U.withIt.l : null; let l = keep;
+  if (!l) { const kinds = new Set(have.map(p => p.category + kindOf(p))), cats = new Set(have.map(p => p.category)), brands = new Set(have.map(p => p.brand)), fam = new Set(have.map(p => lineKey(p)).filter(Boolean)), d = delivery(), left = d && !d.free ? d.left : 0;
+    l = oneCard(D.products.filter(p => p.price && p.image && !p.isSet && avail(p).can && !cart[p.id] && cats.has(p.category) && !kinds.has(p.category + kindOf(p)) && !fam.has(lineKey(p) || '-') && !/تخسيس/.test(p.category)))
+      .map(p => ({ p, s: (p.stock > 0 ? 4 : 0) + (brands.has(p.brand) ? 2 : 0) + (p.was ? 1 : 0) + (left && p.price >= left && p.price < left * 1.6 ? 3 : 0) })).sort((a, b) => b.s - a.s || String(a.p.id).localeCompare(b.p.id));
+    const seen = {}; l = l.filter(x => { const k = kindOf(x.p); seen[k] = (seen[k] || 0) + 1; return seen[k] < 3; }).slice(0, 6).map(x => x.p.id); U.withIt = { k: ids.slice().sort().join(), l }; }
+  const ps = l.map(byId).filter(p => p && !cart[p.id]); if (ps.length < 2) return '';
+  return `<div class="wit"><b>${T('withH')}</b><div class="witr">${ps.map(p => `<div class="wi"><img src="${esc(thumb(p.image))}" alt="" loading="lazy" decoding="async"><div><span dir="auto">${esc(pName(p))}</span><small>${money(p.price)} ${cur()}</small></div><button type="button" data-a="inc" data-id="${p.id}" aria-label="${esc(T('addToOrder') + ': ' + pName(p))}">+</button></div>`).join('')}</div></div>`;
 }
 function cartHtml(){
   const ids = Object.keys(cart), t = totals();
@@ -3564,9 +3658,10 @@ function cartHtml(){
       return `<div class="line"><div class="th">${pic(p)}</div><div class="t">${p.brand ? `<i class="lb" dir="ltr">${esc(p.brand)}</i>` : ''}<b dir="auto">${esc(pFull(p))}</b><span>${st}${p.price ? ' · ' + money(p.price * q) + ' ' + cur() : ''}</span></div>
         <div class="qty"><button data-a="inc" data-id="${id}" aria-label="${T('incA')}">+</button><b>${q}</b><button data-a="dec" data-id="${id}" aria-label="${T('decA')}">−</button></div></div>`; }).join('')}
     ${(() => { const sv = ids.reduce((a, id) => { const p = byId(id); return a + (p && p.was && p.price ? (p.was - p.price) * cart[id] : 0); }, 0);
-      return sv > 0 ? `<div class="sumrows"><div class="r"><span>${T('subtotalN', t.count)}</span><span>${money(t.sum + sv)} ${cur()}</span></div><div class="r save"><span>${T('savingsRow')}</span><span dir="ltr">− ${money(sv)} ${cur()}</span></div></div>` : ''; })()}
+      return sv > 0 ? `<div class="sumrows"><div class="r"><span>${T('subtotalN', t.count)}</span><span>${money(t.sum + sv)} ${cur()}</span></div><div class="r save"><span>${T('savingsRow')}</span><span><bdi dir="ltr">−${money(sv)}</bdi> ${cur()}</span></div></div>` : ''; })()}
     <div class="tot"><span>${T('total')}${t.unpriced ? ` <span class="small">${T('totalNote')}</span>` : ''}</span><span class="price">${money(t.sum)}<small>${cur()}</small></span></div>
     ${freeBar()}
+    ${withIt()}
     ${later ? `<div class="note">${esc((EN() ? D.preorderNoteEn : D.preorderNote) || T('preNote'))}</div>` : ''}
     <div class="note">${[`<b>${T('deliveryLbl')}</b> ` + esc(delivSay(noteFor('deliveryNote', 'deliveryNoteEn') || T('delivFee'))), `<b>${T('paymentLbl')}</b> ` + esc(noteFor('paymentNote', 'paymentNoteEn') || T('dpPayS'))].join('<br>')}</div>
     <label class="fl" for="fn">${T('fName')}</label><input class="f${U.ferr && U.ferr.fn ? ' bad' : ''}" id="fn" data-f="name" dir="auto" value="${esc(form.name)}" autocomplete="name">${U.ferr && U.ferr.fn ? `<p class="fe" id="fnE" role="alert">${esc(U.ferr.fn)}</p>` : ''}
@@ -3729,6 +3824,7 @@ function initV3(){
 }
 let lastPage = null;
 function renderPage(){
+  if (U.page) askMore();
   if (!U.page) { $('page').innerHTML = ''; lastPage = null; setTitle(); setProductLd(null); syncLock(); return; }
   const keep = U.page === lastPage ? $('pdp')?.scrollTop : 0;
   const slide = U.page === lastPage ? U.slide || 0 : 0;
@@ -3822,6 +3918,7 @@ const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), b => 'a
 const rfTop = h => `<div class="grab"></div><div class="sh-top"><h2>${h}</h2>${shX()}</div>`;
 const rfRow = (p, act, tag) => `<button type="button" class="rfp" ${act}><img src="${esc(thumb(p.image))}" alt=""><span><small dir="ltr">${esc(p.brand || '')}</small><b dir="auto">${esc(pName(p))}</b></span>${tag ? `<em>${tag}</em>` : ''}</button>`;
 const SHEETS2 = {
+  pick: () => pkHtml(),
   vid: () => { const v = (D.videos || []).find(x => x.k + ':' + x.v === U.sheet.k), p = byId(U.sheet.pid); if (!v || !p) return rfTop('');
     return `<div class="sh-top vsh"><small><bdi>${esc(v.by || VK[v.k])}</bdi>${v.by ? ` · <bdi>${VK[v.k]}</bdi>` : ''}</small>${shX()}</div><div class="vf ${v.s || v.k !== 'yt' ? 'tall' : ''}"><iframe id="vpf" src="${esc(vidSrc(v))}" title="${esc(v.t || T('vdPlay'))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
       <div class="vpr"><a href="#p-${encodeURIComponent(p.id)}" data-a="vidProd" data-id="${p.id}"><img src="${esc(thumb(p.image))}" alt=""><span><b dir="auto">${esc(pName(p))}</b><span>${p.price ? priceCard(p) : T('onRequest')}</span></span></a><span class="ctl" id="vpc">${control(p)}</span></div>
@@ -4303,6 +4400,11 @@ const A = {
   rfStar: d => { RF.stars = +d.k; RF.err = ''; document.querySelectorAll('.rfst button').forEach(b => { b.classList.toggle('on', +b.dataset.k <= RF.stars); b.setAttribute('aria-checked', +b.dataset.k === RF.stars); }); $('rfW').textContent = T('rfW')[RF.stars - 1]; $('rfE') && $('rfE').remove(); },
   rfNoPic: () => { RF.photo = ''; renderSheet(); },
   rfSend: () => rfSend(),
+  pkStart: d => openSheet({ type: 'pick', c: d.k }),
+  pkNeed: d => { const h = U.sheet; h.n = d.k; h.bs = pkBudgets(pkList({ c: h.c, n: h.n })); if (!h.bs.length) h.bs = null; h.done = !h.bs; h.b = null; h.more = false; pkGo(); },
+  pkBud: d => { const h = U.sheet; h.b = +d.i < 0 ? null : h.bs[+d.i]; h.done = true; pkGo(); },
+  pkBack: () => { const h = U.sheet; if (!h.n) return closeSheet(); if (h.done && h.bs) h.done = false; else { h.n = ''; h.done = false; h.bs = null; } pkGo(); },
+  pkMore: () => { U.sheet.more = true; renderSheet(); },
   inc: (d, el) => { const first = !cart[d.id], fx = first && !U.sheet ? flyFrom(el) : null; setQty(d.id, (cart[d.id] || 0) + 1); if (first && cart[d.id] && !U.sheet) { addedNote(); flyTo(fx); } },
   enterStore: () => { const w = $('welcome'); try { sessionStorage.setItem('lumia_in', '1'); } catch (e) {} if (!w || w.hidden) return;
     w.classList.add('out'); document.documentElement.classList.remove('wl'); setTimeout(() => { w.hidden = true; w.classList.remove('out'); }, 460); scrollTo(0, 0); const t = document.querySelector('.wm'); t && t.focus({ preventScroll: true }); },
