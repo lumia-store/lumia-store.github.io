@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-29.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-29.3"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2181,6 +2181,8 @@ html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscrol
 @media (min-width:900px){.story .sbox{display:grid!important;grid-template-columns:1fr 1fr;align-items:center;gap:0;padding:0!important}.story .stxt{padding:64px!important;max-width:none!important}.sfilm{margin:0;height:100%}.sfilm video{height:100%;min-height:520px}}
 /* long names in the rows under a product: the end of the name is what makes them different */
 .rel .p .nm,.rel .p .nm a{-webkit-line-clamp:3!important}html[lang=ar] .rel .p .nm{min-height:67px}html[lang=en] .rel .p .nm{min-height:61px}
+/* wide computer screens: the picture stands a little further out, so it never covers the end of the headline */
+@media (min-width:1500px){html[dir=rtl] .hero.ed .hpic{left:15%}html[dir=ltr] .hero.ed .hpic{left:85%}}
 /* end of LIGHT */
 </style>
 </head>
