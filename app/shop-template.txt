@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-31.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2027-01-01.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -1085,20 +1085,8 @@ footer .fcol b{text-transform:none;letter-spacing:.02em;font-size:13px}
 .fav{position:absolute;top:8px;inset-inline-end:8px;z-index:3;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--ink,#2c2325);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .fav svg{width:18px;height:18px}.fav.on{color:var(--wine,#8a3445)}.fav.on svg{fill:currentColor}
 .pdp-top .ib.fav{position:static;box-shadow:none;background:transparent}
-.accwhy{margin:2px 0 12px;line-height:1.6}
-.gbtn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;border-radius:12px;border:1.5px solid var(--line,#dcc3b8);background:#fff;font:inherit;font-weight:600;color:var(--ink,#2c2325);cursor:pointer}
-.gbtn:disabled,.cta:disabled{opacity:.6}
-.accor{display:flex;align-items:center;gap:10px;margin:16px 0 4px;color:var(--muted,#6a5d5e);font-size:13px}.accor::before,.accor::after{content:"";flex:1;height:1px;background:var(--line,#e5d6cf)}
-.accerr{background:#fbe9ec;color:#8a1c2c;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:14px}
-.acclinks{display:flex;justify-content:space-between;gap:10px;margin-top:12px;flex-wrap:wrap}
-.tbtn.danger{color:#a3263a}
-.acctabs{display:flex;gap:6px;margin:4px 0 14px;overflow-x:auto}
-.acctabs button{flex:1;min-height:40px;border-radius:20px;border:1.5px solid var(--line,#e2d2ca);background:transparent;font:inherit;font-size:14px;color:var(--ink,#2c2325);cursor:pointer;white-space:nowrap;padding:0 12px}
-.acctabs button.on{background:var(--pri,#6e4438);border-color:var(--pri,#6e4438);color:#fff}
-.accord{border:1px solid var(--line,#eadcd5);border-radius:12px;padding:12px;margin-bottom:10px;display:flex;flex-direction:column;gap:6px}
-.accord .row1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tbtn.danger{color:#a3263a}.cta:disabled{opacity:.6}
 .ghost.sm{min-height:36px;padding:0 14px;font-size:13px;width:auto}
-.accwish .line .fav{position:static;box-shadow:none}
 .accnudge{display:flex;align-items:center;gap:8px;margin:12px 0 2px;color:var(--pri,#6e4438)}.accnudge svg{width:18px;height:18px}
 
 /* ---------- social icons (top "follow us" row + footer) ---------- */
@@ -2242,6 +2230,39 @@ html{-webkit-tap-highlight-color:transparent}
 .hib.acc.in::after{content:"";background:none!important;border:0!important;width:auto;height:auto}
 .hib.acc.in::before{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;margin:3px 0 0 3px;border-radius:50%;background:#2e7d4f;border:1.5px solid #fff;box-sizing:border-box}
 .site.onhero .hib.acc.in::before{background:var(--pt);border-color:var(--ch)}
+/* one endless word never makes a page wider than the phone */
+.pdp .info,.pdp .crumbs a,.pdp h1,.p .nm,.sl .n,.line .t{overflow-wrap:anywhere;min-width:0}.pdp .crumbs{flex-wrap:wrap}.pdp .crumbs a{max-width:100%}.pdp .crumbs a *{overflow-wrap:anywhere;white-space:normal;max-width:100%}
+/* the account window: one fixed height, so nothing jumps when its pages change */
+.sheet.t-acct{height:min(88vh,760px);height:min(88dvh,760px);padding-top:0;overscroll-behavior:contain}.sheet .grab,.sheet .sh-top,.sheet .ach{touch-action:none}
+.ach{position:sticky;top:0;z-index:4;background:var(--page,#fff);margin:0 -20px;padding:10px 20px 10px}.acht{display:flex;align-items:center;gap:10px;min-height:44px}.acht h2{margin:0;flex:1;min-width:0;padding-block:4px;font:500 21px/1.7 var(--f-display);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.acht .x{margin:0;width:44px;height:44px;flex:none}.acb>.tbtn{min-height:44px}.acbk{all:unset;box-sizing:border-box;width:44px;height:44px;display:grid;place-items:center;margin-inline-start:-12px;cursor:pointer;border-radius:50%;color:var(--ink)}.acbk svg{color:inherit;width:22px;height:22px;transform:scaleX(-1)}html[dir=rtl] .acbk svg{transform:none}.acbk:focus-visible{outline:2px solid var(--ch)}
+.chv{width:18px;height:18px;flex:none;color:#A898A1}html[dir=rtl] .acr .chv{transform:scaleX(-1)}
+.acb{padding-top:4px}
+.accd{all:unset;display:block;width:100%;max-width:340px;margin:2px auto 0;cursor:pointer;border-radius:18px}.accd .gc{box-shadow:0 16px 28px -18px rgba(74,8,28,.6)}.accd:focus-visible{outline:2px solid var(--ch);outline-offset:3px}.acs{text-align:center;margin:16px 0 0;font-size:14.5px;line-height:1.7;color:var(--ink2)}.acs b{font-weight:500;color:var(--ch)}
+.acl{margin:14px 0 0}.acr{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:14px;min-height:58px;padding:0 2px;cursor:pointer;border-top:1px solid var(--hair);font-size:16px}.acr:first-child{border-top:0}.acr:focus-visible{outline:2px solid var(--ch);outline-offset:-2px;border-radius:8px}
+.aci{width:24px;display:grid;place-items:center;color:var(--ch)}.aci svg{width:23px;height:23px}.act{flex:none}.acv{flex:1;min-width:0;text-align:end;font-size:14.5px;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ace{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--hair);font-size:13.5px;color:var(--ink2)}.ace>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ace .tbtn{flex:none;min-height:44px}
+.acm{border-radius:14px;padding:12px 14px;margin:0 0 14px;font-size:14.5px;line-height:1.65}.acm.bad{background:#FBE9EC;color:#8A1C2C}.acm.good{background:#EAF4EE;color:#1F5638}
+.acver{background:var(--mist);border-radius:16px;padding:14px 16px;margin:0 0 16px}.acver b{font-weight:500;font-size:15.5px}.acver p{margin:4px 0 10px;font-size:14px;line-height:1.7;color:var(--ink2)}.acver div{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.acver .ghost{width:auto!important;margin:0!important;min-height:44px!important;padding:0 18px!important}.acver .tbtn{min-height:44px;font-size:14px}
+.acx{text-align:center;padding:54px 16px 20px}.acx b{display:block;font-weight:500;font-size:18px}.acx p{margin:8px auto 18px;max-width:30ch;font-size:15px;line-height:1.75;color:var(--ink2)}.acx>svg{width:34px;height:34px;color:var(--ch)}.acx .ghost{width:auto!important;padding:0 28px!important}
+.acsk i{display:block;height:54px;border-radius:16px;margin:0 0 14px;background:var(--mist);animation:acsk 1.1s ease-in-out infinite alternate}.acsk i:nth-child(2){animation-delay:.12s}.acsk i:nth-child(3){animation-delay:.24s}@keyframes acsk{to{opacity:.45}}
+.acb textarea{resize:none}
+/* sign in, new account */
+.acw{display:flex;align-items:center;gap:16px;background:var(--pt);border-radius:20px;padding:16px;margin:0 0 16px;overflow:hidden}.acw .mini{flex:none;width:112px}.acw .mini .gc{border-radius:9px;transform:rotate(-5deg);box-shadow:0 10px 18px -10px rgba(74,8,28,.6)}.acw .mini .gcx{padding:9px 10px}.acw .mini .wmk{width:44px;height:11px}.acw .mini .gcb{font-size:0}.acw b{display:block;font-weight:500;font-size:16.5px;line-height:1.5;color:var(--ch);text-wrap:balance}.acw p{margin:4px 0 0;font-size:13.5px;line-height:1.65;color:#54212F}
+.acsg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:999px;background:var(--mist);margin:0 0 16px}.acsg button{min-height:44px;border:0;border-radius:999px;background:none;color:var(--ink);font-size:15px;cursor:pointer}.acsg button[aria-pressed=true]{background:#fff;color:var(--ch);font-weight:500;box-shadow:0 1px 4px rgba(28,10,18,.12)}
+.gbtn{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;border-radius:999px;border:1px solid #CDBFC8;background:#fff;font-size:15.5px;font-weight:500;color:var(--ink);cursor:pointer}.gbtn:disabled{opacity:.6}
+.accor{display:flex;align-items:center;gap:12px;margin:16px 0 2px;color:var(--ink2);font-size:13.5px}.accor::before,.accor::after{content:"";flex:1;height:1px;background:var(--hair)}
+.acp{position:relative}.acp input{padding-inline-end:76px!important}html[dir=rtl] .acp input{padding-inline-end:16px!important;padding-inline-start:76px!important;text-align:right}html[dir=rtl] #aE{text-align:right}.acp button{all:unset;box-sizing:border-box;position:absolute;top:50%;right:4px;transform:translateY(-50%);min-width:60px;height:44px;text-align:center;font-size:13.5px;color:var(--ch);cursor:pointer}html[dir=rtl] .acp button{right:auto;left:4px}.acp button:focus-visible{outline:2px solid var(--ch);border-radius:10px}html[dir=rtl] .acp input{padding-left:76px!important;padding-right:16px!important}
+.acb .cta{margin-top:18px}.acf{display:block;margin:8px auto 0;min-height:44px}.acg{text-align:center;margin:12px 0 0}.acb .ghost{border-radius:999px}
+.acinfo{display:flex;justify-content:space-between;gap:12px;margin:18px 0 6px;font-size:14px;color:var(--ink2)}.acinfo bdi{min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.acp1{font-size:15.5px;line-height:1.8;margin:2px 0 16px}.acck{align-items:flex-start!important;padding:12px 14px;border-radius:16px;background:var(--mist)}.acck small{display:block;margin-top:3px;font:400 13px/1.6 var(--f-body)}.acck input:checked~span{font-weight:400}.cta.acred{background:#A3263A!important}
+/* orders and favourites */
+.aco article{padding:16px 0;border-top:1px solid var(--hair)}.aco article:first-child{border-top:0;padding-top:4px}.aco .r{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink2)}.aco .r b{font-weight:500;font-size:15px;color:var(--ink)}.aco .r em{font-style:normal;font-size:12.5px;font-weight:400;background:var(--mist);border-radius:6px;padding:2px 7px}.aco .pr{font-size:16.5px;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}.aco .ghost{width:auto!important;margin:0!important;min-height:44px!important;padding:0 20px!important}
+.aco .im{display:flex;gap:8px;margin:12px 0 4px}.aco .im img{width:54px;height:54px;object-fit:contain;border-radius:12px;background:#fff;border:1px solid var(--hair);padding:3px}.aco summary{min-height:44px;display:flex;align-items:center;font-size:14px;color:var(--ink2);cursor:pointer;width:fit-content;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#CDBFC8;list-style:none}.aco summary::-webkit-details-marker{display:none}.aco ul{margin:0 0 10px;padding-inline-start:18px;font-size:14px;line-height:1.8}
+.acwl .w{display:flex;align-items:center;gap:8px;border-top:1px solid var(--hair)}.acwl .w:first-child{border-top:0}.acwl a{flex:1;min-width:0;display:flex;align-items:center;gap:14px;padding:10px 0;text-decoration:none;color:inherit}.acwl .th{width:66px;height:66px;flex:none;display:grid;place-items:center;overflow:hidden;border-radius:12px}.acwl .th img{width:100%;height:100%;object-fit:contain}.acwl .t{min-width:0;display:grid;gap:3px;font-size:14px;color:var(--ink2)}.acwl .t b{font-weight:500;font-size:15px;line-height:1.5;color:var(--ink)}.acwl .fav{position:static;width:44px;height:44px;box-shadow:none;background:none;flex:none;color:var(--accent)}
+.lya{color:var(--ink)!important}.accnudge{color:var(--ch)}
+@media (min-width:700px){.sheet.t-acct{height:min(84vh,720px);max-width:480px}}
+@media (prefers-reduced-motion:reduce){.acsk i{animation:none}}
 /* end of LIGHT */
 </style>
 </head>
@@ -3303,8 +3324,9 @@ function start(d){
   if (d.lite) { const S = ['gtin', 'line', 'shade', 'range', 'variant', 'variantAr', 'hex', 'size', 'brand', 'category', 'image']; for (const p of d.products || []) { for (const k of S) if (p[k] == null) p[k] = ''; if (!p.tags) p.tags = []; }
     const go = () => setTimeout(askMore, 1200); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); setTimeout(askMore, 5000); }
   pixelStart(d);
-  setTimeout(() => { accHeader(); if (accOn() && store.get('lumia_acc', 0)) fb().catch(() => {}); }, 0);   // a signed-in customer stays signed in
+  setTimeout(() => { accHeader(); if (!accOn()) ACC.ready = true; if (accOn() && store.get('lumia_acc', 0)) fb().catch(() => {}); }, 0);   // a signed-in customer stays signed in
   const todayIso = new Date().toISOString().slice(0, 10);
+  for (const p of d.products || []) { const num = v => { v = +v; return isFinite(v) && v > 0 ? v : 0; }; p.price = Math.round(num(p.price) * 100) / 100; if (p.was != null) p.was = num(p.was) || undefined; p.stock = Math.floor(num(p.stock)); }   // a number is always a number
   for (const p of d.products || []) { if (p.was && p.saleUntil && p.saleUntil < todayIso) { p.price = p.was; delete p.was; }
     if (p.size) p.size = normSize(p.size); }   // one way of writing a size: "4,5 ml" and "4.5 ml" are one size
   if (!WS) addSets(d);
@@ -3741,25 +3763,44 @@ function renderCart(){
 /* phone back button: the basket and the chat window count as a "page", so Back closes them instead of leaving the site */
 const ovState = () => (history.state && history.state.ov) || '';
 function doCloseSheet(){ if (U.placed) { U.placed = false; U.sent = false; U.orderNo = ''; U.mailed = false; U.lastMsg = ''; }   // the order is done: the basket starts fresh
-  U.sheet = null; $('sheet').innerHTML = ''; syncLock(); renderCart(); if (U.page) renderPage(); }
+  sheetLeave(); U.sheet = null; ACC.depth = 0; ACC.trail = []; U.closing = false; $('sheet').innerHTML = ''; syncLock(); renderCart(); if (U.page) renderPage(); }
 function doChatClose(){ $('chat').hidden = true; $('chatFab').hidden = false; syncLock(); }
 window.addEventListener('popstate', () => {
   // Back always closes what is open on top, also when the step before it looks the same (Back, Forward, open again)
   if (ZV) { doCloseZoom(); return; }
   if (U.fxd) { doCloseFx(); return; }
-  if (U.sheet) doCloseSheet();
+  if (U.sheet) { if (U.sheet.type === 'acct' && !U.closing && (ACC.depth > 0 || U.skipPop)) { if (U.skipPop) { U.skipPop = false; return; } ACC.depth--; accGo(ACC.trail.pop() || 'home', -1); return; } doCloseSheet(); if (ovState() === 'sheet') history.go(-1 - (history.state.d || 0)); }   // (no empty step stays behind)
+  else if (history.state && history.state.acc) setTimeout(() => { const h = history.state; if (!U.sheet && !U.page && h && h.acc && accOn() && (ACC.user || h.acc === 'wish')) { ACC.view = h.acc; ACC.root = h.d ? 'home' : h.acc; ACC.depth = h.d || 0; ACC.trail = Array(h.d || 0).fill('home'); ACC.err = ''; ACC.ok = ''; U.sheet = { type: 'acct' }; renderSheet(); renderCart(); syncLock(); } }, 40);   // back from a product: the favourites or orders are open again
   const c = $('chat'); if (c && !c.hidden && ovState() !== 'chat') doChatClose();
 });
-function openSheet(s){ if (!U.sheet && ovState() !== 'sheet') { try { history.pushState({ ov: 'sheet' }, ''); } catch (e) {} } { const e = document.querySelector('.sheet'); if (e && U.sheet && U.sheet.type !== s.type) $('sheet').innerHTML = ''; } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
-function closeSheet(){ if (U.sheet && ovState() === 'sheet') history.back(); else doCloseSheet(); }
+function openSheet(s){ try { const st = { ov: 'sheet', acc: s.type === 'acct' ? ACC.view : undefined }; if (ovState() === 'sheet') { if (!U.sheet || U.sheet.type !== s.type) history.replaceState(Object.assign(st, { d: history.state.d }), ''); } else if (!U.sheet) history.pushState(st, ''); } catch (e) { /* Back then leaves the page, everything else works */ } if (ACC.depth && s.type !== 'acct') { ACC.depth = 0; ACC.trail = []; } U.sheet = s; document.querySelector('.toast')?.remove(); renderSheet(); renderCart(); syncLock(); }
+function closeSheet(){ if (U.sheet && ovState() === 'sheet') { U.closing = true; history.go(-1 - (history.state.d || 0)); } else doCloseSheet(); }
+/* the window stays in place while its content changes: it opens once and closes once. What was typed, the cursor and the place in the list are kept */
 function renderSheet(){
   if (U.sheet && U.sheet.type === 'vid' && $('vpf')) { const c = $('vpc'), p = byId(U.sheet.pid); if (c && p) c.innerHTML = control(p); return; }   // a playing video is never started again
-  const keep = document.querySelector('.sheet')?.scrollTop;
-  const fid = document.activeElement?.id;
-  $('sheet').innerHTML = `<div class="scrim" data-a="scrim"><div class="sheet" role="dialog" aria-modal="true">${U.sheet && U.sheet.type === 'acct' ? acctHtml() : U.sheet && SHEETS2[U.sheet.type] ? SHEETS2[U.sheet.type]() : cartHtml()}</div></div>`;
-  if (keep != null) document.querySelector('.sheet').scrollTop = keep;
-  if (fid && $(fid)) $(fid).focus();
+  const type = (U.sheet && U.sheet.type) || 'cart', html = type === 'acct' ? acctHtml() : SHEETS2[type] ? SHEETS2[type]() : cartHtml(), key = type === 'acct' ? ['acct', ACC.uid, ACC.view, ACC.uid ? '' : ACC.mode].join('|') : [type, (U.sheet && (U.sheet.k || U.sheet.pid || U.sheet.c)) || '', type === 'cart' && U.placed ? 1 : ''].join('|');
+  let box = $('sheet').querySelector('.sheet[data-t]');
+  if (!box) { $('sheet').innerHTML = `<div class="scrim" data-a="scrim"><div class="sheet t-${type}" role="dialog" aria-modal="true" data-t="${type}" data-key="${esc(key)}">${html}</div></div>`; ACC.move = 0; return; }
+  const same = box.dataset.key === key, other = box.dataset.t !== type, a = document.activeElement, fid = same && a && box.contains(a) ? a.id : '', keep = same ? box.scrollTop : 0; let sel = null; try { sel = fid ? [a.selectionStart, a.selectionEnd] : null; } catch (e) { /* not a text field */ }
+  const typed = same ? [...box.querySelectorAll('input[id],textarea[id],select[id]')].filter(i => !i.dataset.f && !i.dataset.rf && i.type !== 'file').map(i => /^(checkbox|radio)$/.test(i.type) ? [i.id, 0, i.checked] : i.tagName === 'SELECT' ? [i.id, 1, i.value] : i.value !== i.defaultValue ? [i.id, 2, i.value] : null).filter(Boolean) : [];
+  box.className = 'sheet t-' + type; box.dataset.t = type; box.dataset.key = key; box.innerHTML = html;
+  for (const [id, k, v] of typed) { const n = $(id); if (!n) continue; if (k === 0) n.checked = v; else if (k === 1) { if (v) n.value = v; } else n.value = v; }
+  box.scrollTop = keep; if (fid && $(fid)) { $(fid).focus({ preventScroll: true }); if (sel && sel[0] != null) try { $(fid).setSelectionRange(sel[0], sel[1]); } catch (e) { /* email fields have no cursor position */ } }
+  const mv = ACC.move; ACC.move = 0; if (reduceMotion() || !box.animate || (!mv && !other)) return;
+  const x = mv ? mv * (EN() ? 1 : -1) * 28 : 0; for (const c of mv ? box.querySelectorAll('.acb,.acht h2') : box.children) if (!c.classList.contains('grab')) c.animate([{ opacity: 0, transform: x ? `translateX(${x}px)` : 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)' });
 }
+/* closing: the window slides down instead of vanishing (only a picture of it, nothing in it works any more) */
+function sheetLeave(){
+  const s = $('sheet').querySelector('.scrim'), b = s && s.querySelector('.sheet'); if (!b || reduceMotion() || !b.animate) return; const from = b.style.transform || 'none', wide = innerWidth >= 700, top = b.scrollTop;
+  s.querySelectorAll('[id]').forEach(e => e.removeAttribute('id')); s.querySelectorAll('iframe,video').forEach(e => e.remove()); s.removeAttribute('data-a'); s.setAttribute('aria-hidden', 'true'); s.inert = true; b.removeAttribute('role'); b.className = 'leaving ' + b.className; s.style.pointerEvents = 'none'; b.style.animation = 'none'; document.body.appendChild(s); b.scrollTop = top;
+  s.animate([{ backgroundColor: getComputedStyle(s).backgroundColor }, { backgroundColor: 'transparent' }], { duration: 200, fill: 'forwards' }); b.animate([{ transform: from, opacity: 1 }, wide ? { transform: 'translateY(16px)', opacity: 0 } : { transform: 'translateY(100%)', opacity: 1 }], { duration: 220, easing: 'cubic-bezier(.4,0,.8,.4)', fill: 'forwards' }); setTimeout(() => s.remove(), 230);
+}
+/* the window can be pulled down by its top, as its handle promises */
+{ let y0 = null, dy = 0, t0 = 0, b = null;
+  addEventListener('touchstart', e => { const t = e.target.closest && e.target.closest('.sheet .grab,.sheet .sh-top,.sheet .ach'); if (!t || e.touches.length > 1 || e.target.closest('button,a,input')) return; b = t.closest('.sheet'); y0 = e.touches[0].clientY; dy = 0; t0 = Date.now(); }, { passive: true });
+  addEventListener('touchmove', e => { if (y0 == null || !b) return; dy = Math.max(0, e.touches[0].clientY - y0); b.style.animation = 'none'; b.style.transition = 'none'; b.style.transform = dy ? `translateY(${dy}px)` : ''; }, { passive: true });
+  const end = () => { if (y0 == null || !b) return; const fast = dy > 30 && dy / Math.max(1, Date.now() - t0) > .5; y0 = null; if (dy > 110 || fast) { closeSheet(); return; } b.style.transition = 'transform .22s cubic-bezier(.2,.8,.2,1)'; b.style.transform = ''; };
+  addEventListener('touchend', end); addEventListener('touchcancel', end); }
 /* a few products that go with the basket: same section first, another kind of product, in Egypt first, never something already in it. Only products of the shop, nothing is claimed */
 function withIt(){
   if (WS) return ''; const ids = Object.keys(cart), have = ids.map(byId).filter(Boolean); if (!have.length) return '';
@@ -4308,7 +4349,7 @@ function toast(m, act){
    Guest shopping stays the default. Uses Google Firebase (free plan), loaded only when it is needed, so the shop stays fast.
    Each customer can read and change only their own data (see firestore.rules). Retail website only, never wholesale. */
 const FBV = '11.10.0';
-const ACC = { draft: {}, fb: null, loading: null, user: null, profile: null, orders: null, view: 'main', mode: 'in', busy: false, err: '', wish: new Set(store.get('lumia_wish', [])) };
+const ACC = { draft: {}, fb: null, loading: null, user: null, profile: null, orders: null, ost: '', uid: '', pst: '', ready: false, view: 'home', root: 'home', depth: 0, trail: [], ok: '', mode: 'up', busy: false, err: '', wish: new Set(store.get('lumia_wish', [])) };
 const accOn = () => !!(D && D.fbConfig && D.fbConfig.apiKey && D.fbConfig.projectId);
 const inAppGoogleBlocked = () => /FBAN|FBAV|Instagram|FB_IAB|Line\/|Snapchat|TikTok/i.test(navigator.userAgent || '');
 const AT = {
@@ -4345,6 +4386,7 @@ const AT = {
       'auth/too-many-requests': 'Too many attempts. Try again shortly.', 'auth/network-request-failed': 'No internet connection.', 'auth/requires-recent-login': 'For your security: sign out and in again, then delete the account.',
       'auth/popup-blocked': 'The browser blocked the Google window. Try again.', 'auth/unauthorized-domain': 'Sign-in is not enabled for this website yet.', other: 'Something went wrong. Please try again.' } }
 };
+AT.ar.items = n => n === 1 ? 'منتج واحد' : n === 2 ? 'منتجان' : n <= 10 ? `${n} منتجات` : `${n} منتجاً`; AT.en.items = n => `${n} ${n === 1 ? 'product' : 'products'}`;
 const tA = (k, ...a) => { const v = AT[EN() ? 'en' : 'ar'][k]; return typeof v === 'function' ? v(...a) : v; };
 const accErr = e => { const m = AT[EN() ? 'en' : 'ar'].e; return m[e && e.code] || m.other; };
 const ICA = {
@@ -4369,24 +4411,29 @@ function fb(){
   return ACC.loading;
 }
 const accKeep = () => { if ($('aE')) ACC.draft.e = $('aE').value.trim(); if ($('aN') && !ACC.user) ACC.draft.n = $('aN').value.trim(); };
-const meRef = () => ACC.fb.F.doc(ACC.fb.db, 'users', ACC.user.uid);
+const meRef = () => ACC.fb.F.doc(ACC.fb.db, 'users', ACC.uid);
+const cardForget = () => { LC.key = ''; LC.c = null; LC.st = ''; LC.w = 0; LC.at = 0; U.loyUse = false; store.set('lumia_card', ''); };
+const formForget = () => { Object.assign(form, { name: '', phone: '', addr: '', notes: '', email: '', gov: '' }); store.set('lumia_me', form); };
+/* somebody signed in or out. The details on this device carry the account they belong to (lumia_me_of): a second person on the same phone never gets them */
 async function accChanged(u){
-  ACC.user = u || null; ACC.orders = null; store.set('lumia_acc', u ? 1 : 0);
-  if (u) {
-    try {
-      const snap = await ACC.fb.F.getDoc(meRef());
-      ACC.profile = snap.exists() ? snap.data() : {};
-      // the wishlist kept on this device joins the account's list
-      const both = new Set([...(ACC.profile.wish || []), ...ACC.wish]);
-      if (both.size !== (ACC.profile.wish || []).length) await ACC.fb.F.setDoc(meRef(), { wish: [...both].slice(0, 200), updatedAt: ACC.fb.F.serverTimestamp() }, { merge: true });
-      ACC.wish = both; store.set('lumia_wish', [...both]);
-      // the order form is filled from the account where it is empty
-      for (const k of ['name', 'phone', 'addr']) if (!String(form[k] || '').trim() && ACC.profile[k]) form[k] = ACC.profile[k];
-      if (!String(form.name || '').trim() && u.displayName) form.name = u.displayName;
-    } catch (e) { ACC.profile = {}; }
-  } else ACC.profile = null;
-  LC.at = 0; if (!u) { if (accChanged.was) { LC.key = ''; LC.c = null; LC.st = ''; U.loyUse = false; store.set('lumia_card', ''); } } else { if (!LC.c) LC.st = ''; loyLoad(true); } accChanged.was = !!u; loyBand();
-  accHeader(); renderHearts(); accRender();
+  const me = u ? u.uid : '', was = ACC.uid; ACC.ready = true; if (u && was === me) { ACC.user = u; accHeader(); accRender(); return; }
+  ACC.user = u || null; ACC.uid = me; ACC.orders = null; ACC.ost = ''; ACC.profile = null; ACC.pst = me ? 'load' : ''; store.set('lumia_acc', me ? 1 : 0);
+  if (was) cardForget();
+  if (me) { const own = store.get('lumia_me_of', ''); if (own && own !== me) { formForget(); cardForget(); ACC.wish = new Set(); store.set('lumia_wish', []); } store.set('lumia_me_of', me); LC.at = 0; if (!LC.c) LC.st = ''; loyLoad(true); }
+  loyBand(); accHeader(); renderHearts(); accRender(); if (me) await accProfile();
+}
+/* the saved details. When they cannot be read, that is said, and nothing can be saved over them */
+async function accProfile(){
+  const me = ACC.uid, F = ACC.fb.F; ACC.pst = 'load'; let snap = null;
+  for (const wait of [0, 900, 2500]) { if (wait) await new Promise(r => setTimeout(r, wait)); if (me !== ACC.uid) return; try { snap = await inTime(F.getDoc(meRef()), 8000); break; } catch (e) { snap = null; } }
+  if (me !== ACC.uid) return; if (!snap) { ACC.pst = 'err'; accRender(); return; }
+  const P = snap.exists() ? snap.data() : {}, up = {}, tel = phoneOk(form.phone);
+  const have = { name: ACC.newName || String(form.name || '').trim() || (ACC.user && ACC.user.displayName) || '', phone: tel, addr: String(form.addr || '').trim() }, max = { name: 80, phone: 30, addr: 300 };
+  for (const k of ['name', 'phone', 'addr']) { if (P[k]) { if (!String(form[k] || '').trim()) form[k] = P[k]; } else if (have[k]) { up[k] = have[k].slice(0, max[k]); if (!String(form[k] || '').trim()) form[k] = up[k]; } }
+  const both = new Set([...(P.wish || []), ...ACC.wish]); if (both.size !== (P.wish || []).length) up.wish = [...both].slice(0, 200);
+  ACC.newName = ''; ACC.profile = Object.assign({}, P, up); ACC.wish = both; ACC.pst = 'ok'; store.set('lumia_wish', [...both]); store.set('lumia_me', form);
+  if (Object.keys(up).length) F.setDoc(meRef(), Object.assign(up, { updatedAt: F.serverTimestamp() }), { merge: true }).catch(() => { /* asked again at the next sign-in */ });
+  tabSync(); renderHearts(); accRender(); if (U.sheet && (U.sheet.type || 'cart') === 'cart' && !typing()) renderSheet();
 }
 /* bottom tab bar (phones): Home · Shop · Ask LUMIA (when the assistant is on) · Wishlist + Account (when accounts are on) */
 function tabSync(){ try { tabSync0(); } catch (e) { console.warn("tabSync", e); } }
@@ -4405,60 +4452,107 @@ function accHeader(){
   b.hidden = !accOn(); b.classList.toggle('in', !!ACC.user);
   b.setAttribute('aria-label', ACC.user ? tA('hello', ACC.user.displayName || ACC.user.email || '') : tA('accA'));
 }
-function accRender(){ if (U.sheet && U.sheet.type === 'acct') renderSheet(); }
+/* somebody is writing in the open window */
+const typing = () => { const a = document.activeElement; return !!(a && a.closest && a.closest('.sheet') && (/^(TEXTAREA|SELECT)$/.test(a.tagName) || (a.tagName === 'INPUT' && !/^(checkbox|radio|file|button)$/.test(a.type)))); };
+/* news from the network never disturbs somebody who is typing: it waits until the field is left */
+function accRender(now){ if (!U.sheet || U.sheet.type !== 'acct') return; if (!now && typing()) { ACC.stale = true; return; } ACC.stale = false; renderSheet(); }
+document.addEventListener('focusout', () => { if (ACC.stale) setTimeout(() => { if (ACC.stale && !typing()) accRender(); }, 700); });
+document.addEventListener('submit', e => { const f = e.target, a = f.matches('[data-accform]') ? 'accEmail' : f.matches('[data-accdet]') ? 'accSave' : f.matches('[data-accdel]') ? 'accDelGo' : ''; if (a) { e.preventDefault(); A[a]({}); } });
+function accDone(){ store.set('lumia_had', 1); ACC.draft = {}; ACC.seeP = false; if (ACC.toCart) { ACC.toCart = false; setTimeout(() => { openSheet({ type: 'cart' }); toast(tA('welcome')); }, 0); } }
 
-/* the account sheet */
+/* ---- more words for the account window ---- */
+Object.assign(AT.ar, { home: 'حسابي', backA: 'رجوع', welcomeH: 'كارتك الرقمي مجاني مع الحساب', welcomeS: 'نقاط على كل طلب، وبياناتك محفوظة على أي جهاز.', welcomeS0: 'بياناتك وطلباتك ومفضلتك محفوظة على أي جهاز.', tabUp: 'حساب جديد', tabIn: 'لدي حساب', showP: 'إظهار', hideP: 'إخفاء', wait: 'لحظة من فضلك…',
+  addDet: 'أضيفي رقمك وعنوانك', nOrders: n => n === 1 ? 'طلب واحد' : n === 2 ? 'طلبان' : n <= 10 ? `${n} طلبات` : `${n} طلباً`, waitPts: n => `${n} نقطة في الطريق`, gift: n => `هدية أول طلب: ${n} نقطة`,
+  loadErrB: 'تعذّر تحميل بياناتك الآن', loadErrS: 'بياناتك محفوظة في حسابك ولم يُحذف منها شيء. تحقّقي من الإنترنت وحاولي مرة أخرى.', ordErrS: 'طلباتك محفوظة. تحقّقي من الإنترنت وحاولي مرة أخرى.', again: 'حاولي مرة أخرى', saveErr: 'لم تُحفظ البيانات. تحقّقي من الإنترنت وحاولي مرة أخرى.',
+  emailL: 'البريد المسجّل', badPh: 'رقم الموبايل غير صحيح', unsaved: 'لديك تعديلات لم تُحفظ',
+  outH: 'تسجيل الخروج؟', outS: 'بياناتك وطلباتك ونقاطك تبقى محفوظة في حسابك، وتعود كلها عند تسجيل الدخول.', outX: 'امسحي اسمي ورقمي وعنواني من هذا الهاتف أيضاً', outXs: 'اختاري ذلك إذا كان الهاتف مشتركاً.', stay: 'البقاء في الحساب', byeOk: 'تم تسجيل الخروج. بياناتك محفوظة في حسابك.',
+  delH: 'حذف الحساب', delS: 'يُحذف من هنا: بياناتك، وقائمة طلباتك، والمفضلة. لا يمكن استرجاعها بعد ذلك.', delP: 'اكتبي كلمة المرور للتأكيد', delG: 'سنطلب منك اختيار حساب Google مرة أخرى للتأكيد.', delB: 'احذفي حسابي', delNo: 'إلغاء',
+  verB: 'أكّدي بريدك الإلكتروني', verS: e => `أرسلنا رسالة إلى ${e}. بعد التأكيد يظهر كارتك إذا طلبتِ من قبل بهذا البريد.`, verSend: 'أرسلي الرسالة مرة أخرى', verDone: 'أكّدته', verSent: 'أُرسلت الرسالة. راجعي أيضاً مجلد الرسائل غير المرغوب فيها.', verNot: 'لم يصلنا التأكيد بعد. افتحي الرابط في الرسالة أولاً.', verOk: 'تم تأكيد بريدك',
+  wishGuest: 'المفضلة محفوظة على هذا الهاتف. سجّلي الدخول لتجديها على أي جهاز.', resetOk: e => `أرسلنا رابط تغيير كلمة المرور إلى ${e}. راجعي أيضاً مجلد الرسائل غير المرغوب فيها.`, needMail: 'اكتبي بريدك الإلكتروني أولاً', saved: 'حُفظت بياناتك', forgot: 'نسيتِ كلمة المرور؟', guest: 'يمكنك أيضاً الطلب كضيفة دون حساب.', noOrders: 'لا توجد طلبات بعد. تظهر هنا الطلبات التي ترسلينها وأنتِ مسجّلة الدخول.', noWish: 'قائمة المفضلة فارغة. اضغطي على القلب في أي منتج لحفظه.', wishAdded: 'أُضيف إلى المفضلة', wishLocal: 'حُفظ على هذا الهاتف. سجّلي الدخول لتجديه على أي جهاز.', welcome: 'تم تسجيل الدخول', nudge: 'سجّلي الدخول لحفظ بياناتك ومتابعة طلباتك', bulk: 'جملة' });
+Object.assign(AT.en, { home: 'My account', backA: 'Back', welcomeH: 'Your digital card is free with an account', welcomeS: 'Points on every order, and your details on any device.', welcomeS0: 'Your details, orders and wishlist saved on any device.', tabUp: 'New account', tabIn: 'I have an account', showP: 'Show', hideP: 'Hide', wait: 'One moment…',
+  addDet: 'Add your number and address', nOrders: n => `${n} ${n === 1 ? 'order' : 'orders'}`, waitPts: n => `${n} points on the way`, gift: n => `First order gift: ${n} points`,
+  loadErrB: 'Your details can’t be loaded right now', loadErrS: 'They are safe in your account and nothing was deleted. Check your internet and try again.', ordErrS: 'Your orders are safe. Check your internet and try again.', again: 'Try again', saveErr: 'Your details were not saved. Check your internet and try again.',
+  emailL: 'Account email', badPh: 'That mobile number is not valid', unsaved: 'You have changes that are not saved',
+  outH: 'Sign out?', outS: 'Your details, orders and points stay saved in your account, and all come back when you sign in.', outX: 'Also remove my name, number and address from this phone', outXs: 'Choose this if other people use the phone.', stay: 'Stay signed in', byeOk: 'You are signed out. Your details are saved in your account.',
+  delH: 'Delete account', delS: 'This removes your details, your order list and your wishlist here. They can’t be brought back.', delP: 'Write your password to confirm', delG: 'We ask you to choose your Google account once more to confirm.', delB: 'Delete my account', delNo: 'Cancel',
+  verB: 'Confirm your email', verS: e => `We sent a message to ${e}. Once confirmed, your card appears here if you ordered with this email before.`, verSend: 'Send the message again', verDone: 'I confirmed it', verSent: 'The message is sent. Please check your Spam folder too.', verNot: 'It is not confirmed yet. Open the link in the message first.', verOk: 'Your email is confirmed',
+  wishGuest: 'Your wishlist is saved on this phone. Sign in to have it on any device.', resetOk: e => `We sent a link to change your password to ${e}. Please check your Spam folder too.`, needMail: 'Write your email first', saved: 'Your details are saved', wishAdded: 'Added to wishlist', noOrders: 'No orders yet. Orders you send while signed in appear here.', noWish: 'Your wishlist is empty. Tap the heart on any product to save it.', welcome: 'You are signed in', bulk: 'Bulk' });
+Object.assign(ICA, { go: '<svg class="chv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 5.500 16 12l-6.500 6.500"/></svg>', bag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.500a3 3 0 0 1 6 0V8"/></svg>', ask: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.500"/><path d="M9.700 9.500a2.400 2.400 0 1 1 3.300 2.300c-.7.300-1 .800-1 1.500v.4M12 16.500v.01"/></svg>', out: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4.500H6v15h8M10.500 12H20M16.500 8.500 20 12l-3.500 3.500"/></svg>' });
+
+/* one step back inside the account window (phone Back button and the arrow) */
+function accGo(v, dir = 1){ if (dir > 0 && v !== ACC.view && ACC.user) { ACC.trail.push(ACC.view); ACC.depth++; try { history.pushState({ ov: 'sheet', acc: v, d: ACC.depth }, ''); } catch (e) { /* the arrow still works */ } } ACC.view = v; if (v === 'home') ACC.root = 'home'; ACC.err = ''; ACC.ok = ''; ACC.move = dir; renderSheet(); }
+const accTop = () => { if (ACC.depth > 0) { U.skipPop = true; history.go(-ACC.depth); ACC.depth = 0; ACC.trail = []; } };   // the pages of the old account are gone from the phone's Back button
+const accName = () => (ACC.profile && ACC.profile.name) || (ACC.user && ACC.user.displayName) || '';
+const accNote = () => `${ACC.err ? `<div class="acm bad" role="alert">${esc(ACC.err)}</div>` : ''}${ACC.ok ? `<div class="acm good" role="status">${esc(ACC.ok)}</div>` : ''}`;
+const accTry = (b, s, a) => `<div class="acx"><b>${b}</b><p>${s}</p><button type="button" class="ghost" data-a="${a}">${tA('again')}</button></div>`;
+const accWaitHtml = n => `<div class="acsk" aria-label="${tA('loading')}">${'<i></i>'.repeat(n)}</div>`;
+
+/* the account window: a home with the card and four rows, and one calm page for each row */
 function acctHtml(){
-  const X = `<button class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button>`;
-  const top = t => `<div class="grab"></div><div class="sh-top"><h2>${t}</h2>${X}</div>`;
-  if (!ACC.fb) return top(tA('accA')) + `<div class="empty">${tA('loading')}</div>`;
-  const err = ACC.err ? `<div class="accerr" role="alert">${esc(ACC.err)}</div>` : '';
-  if (!ACC.user) {
-    const up = ACC.mode === 'up';
-    return top(up ? tA('signUp') : tA('signIn')) + `${L0() ? `<div class="lyo">${gemCard(0)}</div>` : ''}<p class="small accwhy">${L0() ? tL('why') : tA('why')}</p>
-      ${inAppGoogleBlocked() ? `<div class="note">${tA('inApp')}</div>` : ''}
-      <button class="gbtn" data-a="accGoogle" ${ACC.busy ? 'disabled' : ''}>${ICA.g} ${tA('google')}</button>
-      <div class="accor"><span>${tA('or')}</span></div>${err}
-      ${up ? `<label class="fl" for="aN">${tA('name')}</label><input class="f" id="aN" autocomplete="name" value="${esc(ACC.draft.n || '')}">` : ''}
-      <label class="fl" for="aE">${tA('email')}</label><input class="f" id="aE" type="email" dir="ltr" autocomplete="email" inputmode="email" value="${esc(ACC.draft.e || '')}">
-      <label class="fl" for="aP">${up ? tA('passNew') : tA('pass')}</label><input class="f" id="aP" type="password" dir="ltr" autocomplete="${up ? 'new-password' : 'current-password'}">
-      <button class="cta" data-a="accEmail" ${ACC.busy ? 'disabled' : ''}>${up ? tA('signUp') : tA('signIn')}</button>
-      <div class="acclinks">${up ? '' : `<button type="button" class="tbtn" data-a="accReset">${tA('forgot')}</button>`}<button type="button" class="tbtn" data-a="accMode">${up ? tA('haveAcc') : tA('noAcc')}</button></div>
-      <div class="small" style="text-align:center;margin-top:12px">${tA('guest')}</div>`;
-  }
-  const u = ACC.user, p = ACC.profile || {};
-  const tabs = [...(L0() ? ['points'] : []), 'main', 'orders', 'wish'].map(v => `<button class="${ACC.view === v ? 'on' : ''}" data-a="accView" data-k="${v}">${v === 'points' ? tL('my') : v === 'main' ? tA('details') : v === 'orders' ? tA('orders') : tA('wish')}${v === 'wish' && ACC.wish.size ? ` <small>${ACC.wish.size}</small>` : ''}</button>`).join('');
-  let body = '';
-  if (ACC.view === 'main') body = `${err}
-      <label class="fl" for="aN">${tA('name')}</label><input class="f" id="aN" value="${esc(p.name || u.displayName || '')}" autocomplete="name">
-      <label class="fl" for="aPh">${tA('phone')}</label><input class="f" id="aPh" dir="ltr" inputmode="tel" style="text-align:${EN() ? 'left' : 'right'}" value="${esc(p.phone || '')}" placeholder="01xxxxxxxxx" autocomplete="tel">
-      <label class="fl" for="aA">${tA('addr')}</label><input class="f" id="aA" value="${esc(p.addr || '')}" autocomplete="street-address" placeholder="${esc(T('fAddrPh'))}">
-      <button class="cta" data-a="accSave">${tA('save')}</button>
-      <div class="acclinks"><button type="button" class="tbtn" data-a="accOut">${tA('out')}</button><button type="button" class="tbtn danger" data-a="accDel">${tA('del')}</button></div>`;
-  if (ACC.view === 'points') { if (L0()) body = loyBody(); else ACC.view = 'main'; }
-  if (ACC.view === 'orders') {
-    if (!ACC.orders) { setTimeout(accLoadOrders, 0); body = `<div class="empty">${tA('loading')}</div>`; }
-    else body = ACC.orders.length ? ACC.orders.map(o => `<div class="accord"><div class="row1"><b>${o.status === 'sent-bulk' ? '📦 ' : ''}${esc(o.no || '')}</b><span class="small">${esc(o.date || '')}</span></div>
-        <div class="small">${(o.items || []).map(i => `${i.qty} × ${esc(i.name)}`).join(' · ')}</div>
-        <div class="row1"><span class="price">${o.total ? money(o.total) + ' <small>' + cur() + '</small>' : ''}</span><button class="ghost sm" data-a="accReorder" data-k="${esc(o.id)}">${tA('reorder')}</button></div></div>`).join('')
-      : `<div class="empty">${tA('noOrders')}</div>`;
-  }
-  if (ACC.view === 'wish') {
-    const ps = [...ACC.wish].map(byId).filter(Boolean);
-    body = ps.length ? `<div class="accwish">${ps.map(pp => `<div class="line"><div class="th" data-a="view" data-id="${pp.id}">${pic(pp)}</div><div class="t" data-a="view" data-id="${pp.id}"><b dir="auto">${esc(pName(pp))}</b><span>${pp.price ? money(pp.price) + ' ' + cur() : ''}</span></div>
-        <button class="fav on" data-a="fav" data-id="${pp.id}" aria-label="${tA('wishRemoved')}">${ICA.heart}</button></div>`).join('')}</div>` : `<div class="empty">${tA('noWish')}</div>`;
-  }
-  return top(tA('hello', esc(p.name || u.displayName || (u.email || '').split('@')[0]))) + `<div class="acctabs">${tabs}</div>${body}`;
+  const u = ACC.user, sub = ACC.view !== 'home' && (u || ACC.view === 'wish'), boot = !u && !ACC.ready && store.get('lumia_acc', 0);
+  const titles = { points: tL('my'), orders: tA('orders'), wish: tA('wish'), details: tA('details'), out: tA('outH'), del: tA('delH') }, first = accName().trim().split(/\s+/)[0];
+  const head = t => `<div class="ach" data-drag><div class="grab"></div><div class="acht">${sub && (u || ACC.root === 'home') ? `<button type="button" class="acbk" data-a="accUp" aria-label="${tA('backA')}">${ICA.go}</button>` : ''}<h2 dir="auto">${t}</h2><button type="button" class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button></div></div>`;
+  if (boot) return head(tA('home')) + `<div class="acb">${ACC.dead ? accTry(tA('loadErrB'), tA('loadErrS'), 'acct') : accWaitHtml(5)}</div>`;
+  if (!u && ACC.view !== 'wish') return head(tA('accA')) + `<div class="acb">${accInHtml()}</div>`;
+  const body = { home: accHomeHtml, points: loyBody, orders: accOrdersHtml, wish: accWishHtml, details: accDetHtml, out: accOutHtml, del: accDelHtml }[ACC.view] || accHomeHtml;
+  return head(sub ? titles[ACC.view] : first ? tA('hello', esc(first)) : tA('home')) + `<div class="acb">${body()}</div>`;
 }
+function accInHtml(){
+  const up = ACC.mode === 'up', inApp = inAppGoogleBlocked(), busy = ACC.busy ? 'disabled' : '', L = L0();
+  return `<div class="acw${L ? '' : ' no'}">${L ? `<div class="mini">${gemCard(L.lv ? 1 : 0)}</div>` : ''}<div><b>${L ? tA('welcomeH') : tA('accA')}</b><p>${tA(L ? 'welcomeS' : 'welcomeS0')}</p></div></div>
+    <div class="acsg" role="group">${[['up', 'tabUp'], ['in', 'tabIn']].map(([k, t]) => `<button type="button" data-a="accMode" data-k="${k}" aria-pressed="${ACC.mode === k}">${tA(t)}</button>`).join('')}</div>${accNote()}
+    ${inApp ? `<p class="small">${tA('inApp')}</p>` : `<button type="button" class="gbtn" data-a="accGoogle" ${busy}>${ICA.g} ${tA('google')}</button><div class="accor"><span>${tA('or')}</span></div>`}
+    <form data-accform novalidate>${up ? `<label class="fl" for="aN">${tA('name')}</label><input class="f" id="aN" name="name" dir="auto" autocomplete="name" value="${esc(ACC.draft.n || form.name || '')}">` : ''}
+      <label class="fl" for="aE">${tA('email')}</label><input class="f" id="aE" name="email" type="email" dir="ltr" autocomplete="${up ? 'email' : 'username'}" inputmode="email" autocapitalize="off" spellcheck="false" value="${esc(ACC.draft.e || '')}">
+      <label class="fl" for="aP">${up ? tA('passNew') : tA('pass')}</label><div class="acp"><input class="f" id="aP" name="password" type="${ACC.seeP ? 'text' : 'password'}" dir="ltr" autocomplete="${up ? 'new-password' : 'current-password'}"><button type="button" data-a="accEye" aria-pressed="${!!ACC.seeP}">${tA(ACC.seeP ? 'hideP' : 'showP')}</button></div>
+      <button type="submit" class="cta" ${busy}>${ACC.busy ? tA('wait') : up ? tA('signUp') : tA('signIn')}</button></form>
+    ${up ? '' : `<button type="button" class="tbtn acf" data-a="accReset" ${busy}>${tA('forgot')}</button>`}<p class="small acg">${tA('guest')}</p>`;
+}
+function accHomeHtml(){
+  const L = L0(), c = LC.c, p = ACC.profile || {}, u = ACC.user, w = c ? c.w : LC.w || 0; if (L) setTimeout(() => loyLoad(), 0); if (!ACC.orders && !ACC.ost) setTimeout(accLoadOrders, 0);
+  const row = (k, ic, t, v, a = 'accView') => `<button type="button" class="acr" data-a="${a}" data-k="${k}"><span class="aci">${ic}</span><span class="act">${t}</span><span class="acv"><bdi>${v}</bdi></span>${ICA.go}</button>`;
+  const say = !L ? '' : c && c.p >= L.step ? `<b>${tL('worth', money(Math.floor(c.p / L.step) * loyOne()))}</b>` : c && c.p ? tL('toNext', money(L.step - c.p % L.step), money(loyOne())) : w ? '' : !c && LC.st === 'none' && L.first ? tA('gift', money(L.first)) : '';
+  return `${accNote()}${accVerHtml()}${L ? `<button type="button" class="accd" data-a="accView" data-k="points" aria-label="${tL('my')}">${gemCard(c ? c.l : 0, { p: c ? c.p : 0, n: (c && c.n) || accName().trim().split(/\s+/)[0], no: c && c.no })}</button>${say || w ? `<p class="acs">${[say, w ? tA('waitPts', money(w)) : ''].filter(Boolean).join('<br>')}</p>` : ''}` : ''}
+    <div class="acl">${L ? row('points', gemI(c ? c.l : 0), tL('my'), c ? money(c.p) : '') : ''}
+      ${row('orders', ICA.bag, tA('orders'), ACC.orders && ACC.orders.length ? tA('nOrders', ACC.orders.length) : '')}
+      ${row('wish', ICA.heart, tA('wish'), ACC.wish.size || '')}
+      ${row('details', ICA.user, tA('details'), ACC.pst === 'ok' && !(p.phone && p.addr) ? tA('addDet') : `<bdi dir="ltr">${esc(p.phone || '')}</bdi>`)}
+      ${L ? row('', ICA.ask, tL('how'), '', 'loyHow') : ''}</div>
+    <div class="ace"><span dir="ltr">${esc(u.email || '')}</span><button type="button" class="tbtn" data-a="accView" data-k="out">${tA('out')}</button></div>`;
+}
+/* only an account with a password has to confirm its email; Google has done it already */
+const accVerHtml = () => ACC.user && !ACC.user.emailVerified && !(LC.c && !LC.key) ? `<div class="acver"><b>${tA('verB')}</b><p>${tA('verS', `<bdi dir="ltr">${esc(ACC.user.email || '')}</bdi>`)}</p><div><button type="button" class="ghost" data-a="accVerDone">${tA('verDone')}</button><button type="button" class="tbtn" data-a="accVerSend">${tA('verSend')}</button></div></div>` : '';
+function accDetHtml(){
+  const p = ACC.profile || {}; if (ACC.pst === 'load') return accWaitHtml(4); if (ACC.pst !== 'ok') return accTry(tA('loadErrB'), tA('loadErrS'), 'accAgain');
+  return `${accNote()}<form data-accdet novalidate><label class="fl" for="aN">${tA('name')}</label><input class="f" id="aN" dir="auto" maxlength="80" value="${esc(p.name || '')}" autocomplete="name">
+      <label class="fl" for="aPh">${tA('phone')}</label><input class="f" id="aPh" dir="ltr" inputmode="tel" maxlength="30" style="text-align:${EN() ? 'left' : 'right'}" value="${esc(p.phone || '')}" placeholder="01xxxxxxxxx" autocomplete="tel">
+      <label class="fl" for="aA">${tA('addr')}</label><textarea class="f" id="aA" rows="2" dir="auto" maxlength="300" autocomplete="street-address" placeholder="${esc(T('fAddrPh'))}">${esc(p.addr || '')}</textarea>
+      <button type="submit" class="cta" ${ACC.busy ? 'disabled' : ''}>${ACC.busy ? tA('wait') : tA('save')}</button></form>
+      <div class="acinfo"><span>${tA('emailL')}</span><bdi dir="ltr">${esc(ACC.user.email || '')}</bdi></div><button type="button" class="tbtn danger" data-a="accView" data-k="del">${tA('del')}</button>`;
+}
+function accOrdersHtml(){
+  if (!ACC.orders) { if (ACC.ost === 'err') return accTry(tA('loadErrB'), tA('ordErrS'), 'accOrdAgain'); if (!ACC.ost) setTimeout(accLoadOrders, 0); return accWaitHtml(4); }
+  return ACC.orders.length ? `<div class="aco">${ACC.orders.map(o => { const l = o.items || [], ps = l.map(i => byId(i.id)).filter(p => p && p.image).slice(0, 5), n = l.reduce((a, i) => a + (+i.qty || 0), 0);
+    return `<article><div class="r"><b><bdi dir="ltr">${esc(o.no || '')}</bdi>${o.status === 'sent-bulk' ? ` <em>${tA('bulk')}</em>` : ''}</b><span>${esc(o.date || '')}</span></div>${ps.length ? `<div class="im">${ps.map(p => `<img src="${esc(thumb(p.image))}" alt="${esc(pName(p))}" loading="lazy" decoding="async">`).join('')}</div>` : ''}
+      <details><summary>${tA('items', n)}</summary><ul>${l.map(i => { const p = byId(i.id); return `<li dir="auto">${esc(p ? pName(p) : i.name)} <bdi dir="ltr">× ${+i.qty || 1}</bdi></li>`; }).join('')}</ul></details>
+      <div class="r"><span class="pr">${o.total ? `${money(o.total)} ${cur()}` : ''}</span><button type="button" class="ghost" data-a="accReorder" data-k="${esc(o.id)}">${tA('reorder')}</button></div></article>`; }).join('')}</div>` : `<div class="acx">${ICA.bag}<p>${tA('noOrders')}</p></div>`;
+}
+function accWishHtml(){
+  const ps = [...ACC.wish].map(byId).filter(Boolean), g = ACC.user ? '' : `<div class="acver"><p>${tA('wishGuest')}</p><div><button type="button" class="ghost" data-a="accSignIn">${tA('signIn')}</button></div></div>`;
+  return ps.length ? `${g}<div class="acwl">${ps.map(p => `<div class="w"><a href="#p-${encodeURIComponent(p.id)}" data-a="view" data-id="${p.id}"><span class="th">${pic(p)}</span><span class="t"><b dir="auto">${esc(pFull(p))}</b><span>${p.price ? money(p.price) + ' ' + cur() : T('priceLater')}</span></span></a><button type="button" class="fav on" data-a="fav" data-id="${p.id}" aria-pressed="true" aria-label="${tA('wish')}">${ICA.heart}</button></div>`).join('')}</div>` : `<div class="acx">${ICA.heart}<p>${tA('noWish')}</p></div>${g && `<div class="acver"><div><button type="button" class="ghost" data-a="accSignIn">${tA('signIn')}</button></div></div>`}`;
+}
+const accOutHtml = () => `${accNote()}<p class="acp1">${tA('outS')}</p><label class="fxr acck"><input type="checkbox" id="aForget"><i></i><span>${tA('outX')}<small>${tA('outXs')}</small></span></label><button type="button" class="cta" data-a="accOutGo" ${ACC.busy ? 'disabled' : ''}>${ACC.busy ? tA('wait') : tA('out')}</button><button type="button" class="ghost" data-a="accUp">${tA('stay')}</button>`;
+const accPw = () => ((ACC.user && ACC.user.providerData) || []).some(x => x.providerId === 'password');
+const accDelHtml = () => `${accNote()}<p class="acp1">${tA('delS')}</p><form data-accdel novalidate>${accPw() ? `<label class="fl" for="aDp">${tA('delP')}</label><input class="f" id="aDp" type="password" dir="ltr" autocomplete="current-password">` : `<p class="small">${tA('delG')}</p>`}<button type="submit" class="cta acred" ${ACC.busy ? 'disabled' : ''}>${ACC.busy ? tA('wait') : tA('delB')}</button></form><button type="button" class="ghost" data-a="accUp">${tA('delNo')}</button>`;
 
+const inTime = (p, ms) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(Object.assign(new Error('time'), { code: 'unavailable' })), ms))]);
 async function accLoadOrders(){
-  if (!ACC.user || ACC.orders) return;
-  const F = ACC.fb.F;
+  if (!ACC.user || ACC.orders || ACC.ost === 'load') return; ACC.ost = 'load'; const F = ACC.fb.F, me = ACC.uid;
   try {
-    const qs = await F.getDocs(F.query(F.collection(ACC.fb.db, 'users', ACC.user.uid, 'orders'), F.orderBy('createdAt', 'desc'), F.limit(30)));
+    const qs = await inTime(F.getDocs(F.query(F.collection(ACC.fb.db, 'users', me, 'orders'), F.orderBy('createdAt', 'desc'), F.limit(30))), 9000); if (me !== ACC.uid) return;
     ACC.orders = qs.docs.map(d => { const o = d.data(), t = o.createdAt && o.createdAt.toDate ? o.createdAt.toDate() : null;
-      return Object.assign({ id: d.id }, o, { date: t ? t.toLocaleDateString(EN() ? 'en-GB' : 'ar-EG', { day: 'numeric', month: 'short', year: 'numeric' }) : '' }); });
-  } catch (e) { ACC.orders = []; ACC.err = accErr(e); }
+      return Object.assign({ id: d.id }, o, { date: t ? t.toLocaleDateString(EN() ? 'en-GB' : 'ar-EG-u-nu-latn', { day: 'numeric', month: 'long', year: 'numeric' }) : '' }); }); ACC.ost = 'ok';
+  } catch (e) { if (me === ACC.uid) ACC.ost = 'err'; }
   accRender();
 }
 
@@ -4504,7 +4598,7 @@ const LT = {
     pts: 'نقطة', worth: v => `تساوي خصم ${v} ج.م`, ready: 'اختاري «استخدمي النقاط» في السلة.', toNext: (n, v) => `باقي ${n} نقطة على خصم ${v} ج.م`, wait: n => `${n} نقطة في الطريق، تُضاف بعد استلام الطلب ودفعه`, waitS: 'في الطريق',
     lvNext: (v, l) => `باقي ${v} ج.م على مستوى ${l}`, lvTop: d => `أنتِ في أعلى مستوى${d ? ` حتى ${d}` : ''}`, lvKeep: (l, d) => `مستوى ${l} حتى ${d}`, exp: d => `نقاطك صالحة حتى ${d}، وكل طلب جديد يمدّها`, hist: 'آخر الحركات', no: 'رقم الكارت',
     t: { order: n => `طلب رقم ${n}`, first: () => 'هدية أول طلب', used: n => `خصم في طلب رقم ${n}`, review: () => 'تقييم منتج', bday: () => 'هدية عيد الميلاد', exp: () => 'انتهت الصلاحية', adj: () => 'إضافة من LUMIA' },
-    noneB: 'كارتك في انتظار أول طلب', noneS: 'اطلبي وأنتِ مسجّلة الدخول، وستظهر نقاطك هنا بعد استلام الطلب ودفعه.', noneW: 'طلبتِ من LUMIA من قبل؟ راسلينا ونرسل لك رابط كارتك بنقاطه.', waBtn: 'اطلبي رابط كارتك على واتساب', waMsg: 'مرحباً LUMIA، أريد رابط كارت النقاط الخاص بي.',
+    noneB: 'كارتك في انتظار أول طلب', noneS: 'اطلبي وأنتِ مسجّلة الدخول، أو بالبريد نفسه، وستظهر نقاطك هنا بعد استلام الطلب ودفعه.', noneW: 'طلبتِ من LUMIA من قبل برقم موبايل فقط؟ راسلينا ونرسل لك رابط كارتك بنقاطه.', waBtn: 'اطلبي رابط كارتك على واتساب', waMsg: 'مرحباً LUMIA، أريد رابط كارت النقاط الخاص بي.',
     netB: 'تعذّر فتح الكارت الآن', netS: 'نقاطك محفوظة. حاولي مرة أخرى بعد قليل.', retry: 'حاولي مرة أخرى', why: 'مع الحساب كارت LUMIA رقمي ومجاني: نقاط على كل طلب، وخصم في الطلبات التالية.', here: 'كارتك محفوظ على هذا الجهاز. سجّلي الدخول ليكون معك على أي جهاز.',
     bk: n => `يضيف هذا الطلب ${n} نقطة`, bkHave: n => `عندك ${n} نقطة`, use: v => `استخدمي النقاط: −${v} ج.م`, used: n => `استخدمتِ ${n} نقطة`, off: 'إلغاء', less: v => `لاستخدام النقاط، أضيفي منتجات بقيمة ${v} ج.م`, noCode: 'لا تُجمع النقاط مع كود الخصم', codeOut: 'أُلغي كود الخصم، فالنقاط لا تُستخدم معه', ptsOut: 'أُعيدت النقاط إلى كارتك، فهي لا تُستخدم مع كود الخصم',
     phone: 'اكتبي رقم الموبايل المسجّل في كارتك لاستخدام النقاط', changed: 'تغيّر رصيد نقاطك، راجعي الإجمالي', bill: 'خصم النقاط', msg: (n, v) => `⭐ نقاط LUMIA: ${n} نقطة، خصم ${v} ج.م`,
@@ -4517,7 +4611,7 @@ const LT = {
     pts: 'points', worth: v => `Worth ${v} EGP off`, ready: 'Choose “Use points” in your basket.', toNext: (n, v) => `${n} more points for ${v} EGP off`, wait: n => `${n} points on the way, added when the order is delivered and paid`, waitS: 'on the way',
     lvNext: (v, l) => `${v} EGP more to reach ${l}`, lvTop: d => `You are at the highest level${d ? ` until ${d}` : ''}`, lvKeep: (l, d) => `${l} until ${d}`, exp: d => `Your points are valid until ${d}. Every new order extends them`, hist: 'Latest changes', no: 'Card no.',
     t: { order: n => `Order ${n}`, first: () => 'First order gift', used: n => `Used in order ${n}`, review: () => 'Product review', bday: () => 'Birthday gift', exp: () => 'Expired', adj: () => 'Added by LUMIA' },
-    noneB: 'Your card is waiting for its first order', noneS: 'Order while you are signed in, and your points appear here once the order is delivered and paid.', noneW: 'Ordered from LUMIA before? Message us and we send you the link to your card and its points.', waBtn: 'Ask for your card on WhatsApp', waMsg: 'Hello LUMIA, please send me the link to my points card.',
+    noneB: 'Your card is waiting for its first order', noneS: 'Order while you are signed in, or with the same email, and your points appear here once the order is delivered and paid.', noneW: 'Ordered from LUMIA before with only your mobile number? Message us and we send you the link to your card and its points.', waBtn: 'Ask for your card on WhatsApp', waMsg: 'Hello LUMIA, please send me the link to my points card.',
     netB: 'The card can’t be opened right now', netS: 'Your points are safe. Please try again in a moment.', retry: 'Try again', why: 'An account comes with a free digital LUMIA card: points on every order, and money off the next ones.', here: 'Your card is saved on this device. Sign in to have it on any device.',
     bk: n => `This order adds ${n} points`, bkHave: n => `You have ${n} points`, use: v => `Use points: −${v} EGP`, used: n => `${n} points used`, off: 'Undo', less: v => `To use your points, add products worth ${v} EGP`, noCode: 'Points can’t be used with a promo code', codeOut: 'The promo code was removed, because points can’t be used with it', ptsOut: 'Your points are back on your card, because they can’t be used with a promo code',
     phone: 'Write the mobile number of your card to use the points', changed: 'Your points have changed, please check the total', bill: 'Points discount', msg: (n, v) => `⭐ LUMIA points: ${n} points, ${v} EGP off`,
@@ -4544,10 +4638,10 @@ async function loyAsk(x, ms = 12000){
 }
 async function loyLoad(force){
   if (!L0() || LC.busy || (!LC.key && !ACC.user) || (!force && Date.now() - LC.at < 120000)) return; LC.busy = true; LC.at = Date.now(); if (!LC.c) LC.st = 'load';
-  const j = await loyAsk({}); LC.busy = false; if (j && j.r === 'ok') { LC.c = j.c; LC.st = 'ok'; } else if (j) { LC.c = null; LC.st = 'none'; if (j.r === 'none' && !ACC.user) { LC.key = ''; store.set('lumia_card', ''); } } else if (!LC.c) LC.st = 'net';
+  const j = await loyAsk({}); LC.busy = false; if (j && j.r === 'ok') { LC.c = j.c; LC.st = 'ok'; } else if (j) { LC.c = null; LC.w = +j.w || 0; LC.st = 'none'; if (j.r === 'none' && !ACC.user) { LC.key = ''; store.set('lumia_card', ''); } } else if (!LC.c) LC.st = 'net';
   loyShow();
 }
-function loyShow(){ loyBand(); if (U.sheet && ['cart', 'loy', 'acct'].includes(U.sheet.type || 'cart')) { const a = document.activeElement; if (!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) renderSheet(); } }
+function loyShow(){ loyBand(); if (U.sheet && ['cart', 'loy', 'acct'].includes(U.sheet.type || 'cart')) { const a = document.activeElement; if (!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) && (U.sheet.type !== 'acct' || (ACC.user && ['home', 'points'].includes(ACC.view)))) renderSheet(); } }
 /* points in this basket: whole rewards only, up to the part of the order the shop allows */
 function loyMax(sum){ const l = L0(), one = loyOne(); if (!l || !LC.c || !one) return 0; return Math.max(0, Math.min(Math.floor(LC.c.p / l.step), Math.floor(sum * l.cap / 100 / one))) * l.step; }
 function loyNow(){ const l = L0(); if (!l || !U.loyUse || !LC.c) return { p: 0, off: 0 }; const pr = promoNow(); if (pr && !pr.err && !l.promo) return { p: 0, off: 0 }; const p = loyMax(totals().sum - ((pr && pr.off) || 0)); return { p, off: Math.round(p * l.back / 100) }; }
@@ -4613,7 +4707,7 @@ function loyBody(){
   if (!c) { if (LC.st === 'load' || (LC.st === '' && (LC.key || ACC.user))) { setTimeout(() => loyLoad(), 0); return `<div class="lyo wait">${gemCard(0)}</div><p class="small" style="text-align:center">${tA('loading')}</p>`; }
     if (LC.st === 'net') return `<div class="empty"><b>${tL('netB')}</b>${tL('netS')}</div><button class="ghost" data-a="loyAgain">${tL('retry')}</button>${foot}`;
     const wa = String(D.whatsapp || '').replace(/\D/g, '');
-    return `<div class="lyo">${gemCard(0, ACC.user ? { p: 0, n: ((ACC.profile || {}).name || ACC.user.displayName || '').split(' ')[0] } : null)}</div><div class="lyn"><b>${tL('noneB')}</b><p>${tL('noneS')}</p><p>${tL('noneW')}</p></div>${wa ? `<a class="ghost lya" target="_blank" rel="noopener" href="https://wa.me/${wa}?text=${encodeURIComponent(tL('waMsg'))}">${IC.wa} ${tL('waBtn')}</a>` : ''}${foot}`; }
+    return `<div class="lyo">${gemCard(0, ACC.user ? { p: 0, n: ((ACC.profile || {}).name || ACC.user.displayName || '').split(' ')[0] } : null)}</div>${LC.w ? `<div class="lyn"><b>${tA('waitPts', money(LC.w))}</b><p>${tL('s2s', 0)}</p></div>` : `<div class="lyn"><b>${tL('noneB')}</b><p>${tL('noneS')}</p></div>`}${ACC.user ? accVerHtml() : ''}<div class="lyn"><p>${tL('noneW')}</p></div>${wa ? `<a class="ghost wa-opt lya" target="_blank" rel="noopener" href="https://wa.me/${wa}?text=${encodeURIComponent(tL('waMsg'))}">${IC.wa} ${tL('waBtn')}</a>` : ''}${foot}`; }
   setTimeout(() => loyLoad(), 0); const one = loyOne(), k = Math.floor(c.p / l.step), rest = c.p % l.step, nx = l.lv && c.l < 2 ? { v: c.l ? l.lv[2] : l.lv[0], l: c.l + 1 } : null;
   const bar = (v, t) => `<div class="fdl"><span>${t}</span><i aria-hidden="true"><b style="transform:scaleX(${Math.max(.02, Math.min(1, v)).toFixed(3)})"></b></i></div>`;
   return `<div class="lyo">${gemCard(c.l, { p: c.p, n: c.n, no: c.no })}</div>
@@ -4654,13 +4748,10 @@ async function accAfterSend(no){
           addr: fullAddr().slice(0, 300), gov: (delivery() || {}).gov || undefined, notes: [...setMarks, String(form.notes || '').trim()].filter(Boolean).join(' ').slice(0, 300), items: mailItems.map(i => ({ id: i.id, qty: i.qty, name: String(i.name || (byId(i.id) || {}).name || '').slice(0, 80), price: WS ? undefined : +(byId(i.id) || {}).price || 0 })), promo: (pr && !pr.err && pr.code) || '', lp: lp.p || undefined, lk: lp.p && LC.key ? LC.key : undefined, seen: total }));
     sentOk = how !== 'no'; U.unsure = how === 'maybe'; if (how === 'mail') U.mailed = true;
   }
-  if (ACC.user && ACC.fb) {
-    const F = ACC.fb.F;
-    try {
-      await F.addDoc(F.collection(ACC.fb.db, 'users', ACC.user.uid, 'orders'), { no, items: items.slice(0, 100), total, currency: 'EGP', promo: (pr && pr.code) || '', status: WS ? 'sent-bulk' : 'sent', createdAt: F.serverTimestamp() });
-      await F.setDoc(meRef(), { name: form.name.trim().slice(0, 80), phone: form.phone.trim().slice(0, 30), addr: form.addr.trim().slice(0, 300), updatedAt: F.serverTimestamp() }, { merge: true });
-      ACC.profile = Object.assign({}, ACC.profile, { name: form.name.trim(), phone: form.phone.trim(), addr: form.addr.trim() }); ACC.orders = null;
-    } catch (e) { /* the order itself went to WhatsApp; keeping history is a bonus */ }
+  if (ACC.user && ACC.fb) {   // (in the background: the order never waits for the account)
+    const F = ACC.fb.F, P = ACC.profile || {}, up = {}; ACC.orders = null; ACC.ost = '';
+    F.addDoc(F.collection(ACC.fb.db, 'users', ACC.uid, 'orders'), { no, items: items.slice(0, 100), total, currency: 'EGP', promo: (pr && pr.code) || '', status: WS ? 'sent-bulk' : 'sent', createdAt: F.serverTimestamp() }).then(() => { ACC.orders = null; ACC.ost = ''; }).catch(() => { /* the order itself is with the shop */ });
+    if (ACC.pst === 'ok') { for (const [k, m] of [['name', 80], ['phone', 30], ['addr', 300]]) if (!P[k] && String(form[k] || '').trim()) up[k] = String(form[k]).trim().slice(0, m); if (Object.keys(up).length) { ACC.profile = Object.assign({}, P, up); F.setDoc(meRef(), Object.assign({}, up, { updatedAt: F.serverTimestamp() }), { merge: true }).catch(() => { /* next time */ }); } }
   }
   return sentOk;
 }
@@ -4757,69 +4848,67 @@ const A = {
   },
   cart: () => { const t = totals(); if (t.count) px('InitiateCheckout', { content_ids: Object.keys(cart), content_type: 'product', num_items: t.count, ...(t.sum ? { value: t.sum, currency: 'EGP' } : {}) }); openSheet({ type: 'cart' }); },
   // ---- account ----
-  acct: () => { ACC.err = ''; openSheet({ type: 'acct' }); fb().then(accRender).catch(() => { ACC.err = accErr({}); accRender(); }); },
-  accMode: () => { accKeep(); ACC.mode = ACC.mode === 'up' ? 'in' : 'up'; ACC.err = ''; renderSheet(); },
+  acct: () => { const from = U.sheet && U.sheet.type === 'cart' && !U.placed; ACC.toCart = !!from; if (!(U.sheet && U.sheet.type === 'acct')) { ACC.view = ACC.goView || 'home'; ACC.root = ACC.view; ACC.err = ''; ACC.ok = ''; if (!ACC.goMode) ACC.mode = store.get('lumia_had', 0) ? 'in' : 'up'; } ACC.goView = ACC.goMode = ''; ACC.dead = false; openSheet({ type: 'acct' }); fb().catch(() => { ACC.dead = true; if (!ACC.user) { ACC.err = store.get('lumia_acc', 0) ? '' : AT[EN() ? 'en' : 'ar'].e['auth/network-request-failed']; accRender(); } }); },
+  accSignIn: () => { accKeep(); ACC.mode = 'in'; accGo('home'); },
+  accUp: () => { if (ACC.depth > 0) history.back(); else accGo('home', -1); },
+  accMode: d => { if (d.k === ACC.mode) return; accKeep(); ACC.mode = d.k; ACC.err = ''; ACC.ok = ''; renderSheet(); },
+  accEye: () => { const i = $('aP'), b = document.querySelector('.acp button'); ACC.seeP = !ACC.seeP; if (i) i.type = ACC.seeP ? 'text' : 'password'; if (b) { b.textContent = tA(ACC.seeP ? 'hideP' : 'showP'); b.setAttribute('aria-pressed', ACC.seeP); } },
   loyLv: d => { U.loyF = +d.k; loyDeck(); },
   loyHow: () => openSheet({ type: 'loyr' }),
-  loyJoin: () => { if (LC.c && !ACC.user) { openSheet({ type: 'loy' }); return; } ACC.view = 'points'; if (!ACC.user) ACC.mode = 'up'; if (accOn()) A.acct(); else openSheet({ type: 'loy' }); },
+  loyJoin: () => { if (LC.c && !ACC.user) { openSheet({ type: 'loy' }); return; } ACC.goView = ACC.user ? 'points' : ''; ACC.goMode = 'up'; ACC.mode = ACC.user ? ACC.mode : 'up'; if (accOn()) A.acct(); else openSheet({ type: 'loy' }); },
   loyAgain: () => { LC.st = ''; renderSheet(); loyLoad(true); },
   loyUse: () => { if (loyNow().p) { U.loyUse = false; renderSheet(); return; } const l = L0(), pr = promoNow(); U.loyUse = true; if (pr && !pr.err && l && !l.promo) { const ad = adPromo(); if (ad && ad.c === pr.code) { U.promoNo = ad.c; store.set('lumia_promo_no', ad.c); } U.promo = ''; store.set('lumia_promo', ''); toast(tL('codeOut')); } renderSheet(); },
   loyBday: async () => { const d = +$('lyD').value, m = +$('lyM').value, p = x => String(x).padStart(2, '0'); if (!d || !m || d > [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1]) { ($('lyD').value ? $('lyM') : $('lyD')).focus(); return; } const j = await loyAsk({ b: p(m) + '-' + p(d) }); if (j && j.r === 'ok') { LC.c = j.c; toast(tL('bdOk')); } else toast(tL('netB')); renderSheet(); },
-  accView: d => { ACC.view = d.k; ACC.err = ''; renderSheet(); },
-  tabWish: () => { ACC.view = 'wish'; A.acct(); },
+  accView: d => accGo(d.k),
+  accAgain: () => { ACC.pst = 'load'; renderSheet(); accProfile(); },
+  accOrdAgain: () => { ACC.ost = ''; ACC.orders = null; renderSheet(); },
+  tabWish: () => { ACC.goView = 'wish'; if (U.sheet && U.sheet.type === 'acct') { ACC.root = 'wish'; accGo('wish'); } else A.acct(); },
   accGoogle: async () => {
-    const { auth, A: FA } = await fb(); ACC.err = ''; ACC.busy = true; renderSheet();
-    const prov = new FA.GoogleAuthProvider();
-    try { await FA.signInWithPopup(auth, prov); toast(tA('welcome')); }
-    catch (e) {
-      if (e && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) { try { await FA.signInWithRedirect(auth, prov); return; } catch (e2) { e = e2; } }
-      if (!(e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request'))) ACC.err = accErr(e);
-    }
-    ACC.busy = false; renderSheet();
+    if (ACC.busy) return; accKeep(); ACC.err = ''; ACC.ok = ''; ACC.busy = true; accRender();
+    try { const { auth, A: FA } = await fb(), prov = new FA.GoogleAuthProvider();
+      try { await FA.signInWithPopup(auth, prov); accDone(); }
+      catch (e) { if (e && (e.code === 'auth/popup-blocked' || e.code === 'auth/operation-not-supported-in-this-environment')) { await FA.signInWithRedirect(auth, prov); return; } throw e; }
+    } catch (e) { if (!(e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request'))) ACC.err = accErr(e); }
+    ACC.busy = false; accRender(true);
   },
   accEmail: async () => {
-    const { auth, A: FA } = await fb(), up = ACC.mode === 'up';
-    accKeep();
-    const em = ($('aE') || {}).value.trim(), pw = ($('aP') || {}).value, nm = up ? ($('aN') || {}).value.trim() : '';
-    if (up && !nm) { ACC.err = T('needName'); renderSheet(); return; }
-    ACC.err = ''; ACC.busy = true; renderSheet();
-    try {
-      if (up) {
-        const r = await FA.createUserWithEmailAndPassword(auth, em, pw);
-        await FA.updateProfile(r.user, { displayName: nm });
-        if (!String(form.name || '').trim()) form.name = nm;
-        try { await FA.sendEmailVerification(r.user); toast(tA('verify')); } catch (e) { toast(tA('welcome')); }
-        if (ACC.fb) await ACC.fb.F.setDoc(ACC.fb.F.doc(ACC.fb.db, 'users', r.user.uid), { name: nm.slice(0, 80), updatedAt: ACC.fb.F.serverTimestamp() }, { merge: true });
-        ACC.profile = Object.assign({}, ACC.profile, { name: nm });
-      } else { await FA.signInWithEmailAndPassword(auth, em, pw); toast(tA('welcome')); }
-    } catch (e) { ACC.err = accErr(e); }
-    ACC.busy = false; renderSheet();
+    if (ACC.busy) return; accKeep(); const up = ACC.mode === 'up', em = ACC.draft.e || '', pw = ($('aP') || {}).value || '', nm = up ? ACC.draft.n || '' : '', E = AT[EN() ? 'en' : 'ar'].e;
+    const bad = up && nm.length < 2 ? ['aN', T('needName')] : !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em) ? ['aE', E['auth/invalid-email']] : pw.length < (up ? 6 : 1) ? ['aP', up ? E['auth/weak-password'] : E['auth/wrong-password']] : null;
+    ACC.err = bad ? bad[1] : ''; ACC.ok = ''; if (bad) { accRender(true); const i = $(bad[0]); if (i) i.focus(); return; }
+    ACC.busy = true; accRender(true);
+    try { const { auth, A: FA } = await fb();
+      if (up) { ACC.newName = nm; const r = await FA.createUserWithEmailAndPassword(auth, em, pw); FA.updateProfile(r.user, { displayName: nm }).catch(() => {}); FA.sendEmailVerification(r.user).catch(() => {}); }
+      else await FA.signInWithEmailAndPassword(auth, em, pw);
+      accDone();
+    } catch (e) { ACC.newName = ''; ACC.err = accErr(e); if (e && e.code === 'auth/email-already-in-use') ACC.mode = 'in'; }
+    ACC.busy = false; accRender(true);
   },
   accReset: async () => {
-    accKeep();
-    const { auth, A: FA } = await fb(), em = ($('aE') || {}).value.trim();
-    if (!em) { ACC.err = AT[EN() ? 'en' : 'ar'].e['auth/invalid-email']; renderSheet(); return; }
-    try { await FA.sendPasswordResetEmail(auth, em); ACC.err = ''; toast(tA('reset')); } catch (e) { ACC.err = accErr(e); }
-    renderSheet();
+    if (ACC.busy) return; accKeep(); const em = ACC.draft.e || ''; ACC.err = ''; ACC.ok = ''; if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { ACC.err = tA('needMail'); accRender(true); $('aE') && $('aE').focus(); return; }
+    ACC.busy = true; accRender(true); try { const { auth, A: FA } = await fb(); await FA.sendPasswordResetEmail(auth, em); ACC.ok = tA('resetOk', em); } catch (e) { if (e && e.code === 'auth/user-not-found') ACC.ok = tA('resetOk', em); else ACC.err = accErr(e); } ACC.busy = false; accRender(true);
   },
   accSave: async () => {
-    const F = ACC.fb.F, v = { name: $('aN').value.trim().slice(0, 80), phone: $('aPh').value.trim().slice(0, 30), addr: $('aA').value.trim().slice(0, 300) };
-    try { await F.setDoc(meRef(), Object.assign({}, v, { updatedAt: F.serverTimestamp() }), { merge: true }); ACC.profile = Object.assign({}, ACC.profile, v);
-      Object.assign(form, v); store.set('lumia_me', form); ACC.err = ''; toast(tA('saved')); } catch (e) { ACC.err = accErr(e); }
-    renderSheet();
+    if (ACC.busy || ACC.pst !== 'ok') return; const F = ACC.fb.F, raw = $('aPh').value.trim(), tel = raw ? phoneOk(raw) : '', v = { name: $('aN').value.trim().slice(0, 80), phone: tel, addr: $('aA').value.trim().slice(0, 300) }; ACC.ok = ''; ACC.err = '';
+    if (v.name.length < 2) { ACC.err = T('needName'); accRender(true); $('aN').focus(); return; } if (raw && !tel) { ACC.err = tA('badPh'); accRender(true); $('aPh').focus(); return; }
+    ACC.busy = true; accRender(true);
+    try { await inTime(F.setDoc(meRef(), Object.assign({}, v, { updatedAt: F.serverTimestamp() }), { merge: true }), 9000); ACC.profile = Object.assign({}, ACC.profile, v); Object.assign(form, v); store.set('lumia_me', form); ACC.ok = tA('saved'); if (document.activeElement) document.activeElement.blur(); $('aPh') && ($('aPh').value = v.phone); } catch (e) { ACC.err = tA('saveErr'); }
+    ACC.busy = false; accRender(true); { const b = document.querySelector('.sheet'); if (b) b.scrollTop = 0; }
   },
-  accOut: async () => { await ACC.fb.A.signOut(ACC.fb.auth); ACC.view = 'main'; toast(tA('bye')); },
-  accDel: async () => {
-    if (!confirm(tA('delQ'))) return;
-    const F = ACC.fb.F, u = ACC.user;
-    try {
-      const qs = await F.getDocs(F.collection(ACC.fb.db, 'users', u.uid, 'orders'));
-      for (const d of qs.docs) await F.deleteDoc(d.ref);
-      await F.deleteDoc(meRef());
-      await ACC.fb.A.deleteUser(u);
-      ACC.wish = new Set(); store.set('lumia_wish', []); ACC.view = 'main'; toast(tA('deleted')); renderHearts();
-    } catch (e) { ACC.err = accErr(e); renderSheet(); }
+  accOutGo: async () => {
+    if (ACC.busy) return; const forget = $('aForget') && $('aForget').checked; ACC.busy = true; accRender(true);
+    try { await ACC.fb.A.signOut(ACC.fb.auth); if (forget) { formForget(); ACC.wish = new Set(); store.set('lumia_wish', []); store.set('lumia_me_of', ''); renderHearts(); tabSync(); } ACC.draft = {}; ACC.mode = 'in'; ACC.busy = false; accTop(); accGo('home', -1); ACC.ok = tA('byeOk'); renderSheet(); } catch (e) { ACC.busy = false; ACC.err = accErr(e); accRender(true); }
   },
+  /* first the person confirms who they are, then the data goes, then the account: it can never stop half-way with the data gone and the account still there */
+  accDelGo: async () => {
+    if (ACC.busy) return; const FA = ACC.fb.A, F = ACC.fb.F, u = ACC.user, pw = $('aDp') ? $('aDp').value : ''; ACC.err = ''; if ($('aDp') && !pw) { ACC.err = tA('delP'); accRender(true); $('aDp').focus(); return; } ACC.busy = true; accRender(true);
+    try { if (accPw()) await FA.reauthenticateWithCredential(u, FA.EmailAuthProvider.credential(u.email, pw)); else await FA.reauthenticateWithPopup(u, new FA.GoogleAuthProvider());
+      const qs = await inTime(F.getDocs(F.collection(ACC.fb.db, 'users', u.uid, 'orders')), 9000); for (const d of qs.docs) await inTime(F.deleteDoc(d.ref), 9000); await inTime(F.deleteDoc(meRef()), 9000); await FA.deleteUser(u);
+      formForget(); ACC.wish = new Set(); store.set('lumia_wish', []); store.set('lumia_me_of', ''); store.set('lumia_had', 0); ACC.draft = {}; ACC.busy = false; ACC.mode = 'up'; renderHearts(); tabSync(); accTop(); accGo('home', -1); ACC.ok = tA('deleted'); renderSheet(); return;
+    } catch (e) { if (!(e && (e.code === 'auth/popup-closed-by-user' || e.code === 'auth/cancelled-popup-request'))) ACC.err = accErr(e); }
+    ACC.busy = false; accRender(true);
+  },
+  accVerSend: async () => { try { await ACC.fb.A.sendEmailVerification(ACC.user); ACC.ok = tA('verSent'); ACC.err = ''; } catch (e) { ACC.err = accErr(e); ACC.ok = ''; } accRender(true); },
+  accVerDone: async () => { try { await ACC.user.reload(); if (ACC.fb.auth.currentUser) ACC.user = ACC.fb.auth.currentUser; if (ACC.user.emailVerified) { await ACC.user.getIdToken(true); ACC.ok = tA('verOk'); ACC.err = ''; loyLoad(true); } else { ACC.err = tA('verNot'); ACC.ok = ''; } } catch (e) { ACC.err = accErr(e); } accRender(true); },
   accReorder: d => {
     const o = (ACC.orders || []).find(x => x.id === d.k); if (!o) return;
     let n = 0, miss = 0;
@@ -4832,7 +4921,7 @@ const A = {
     if (on) ACC.wish.add(id); else ACC.wish.delete(id);
     store.set('lumia_wish', [...ACC.wish]); renderHearts(); tabSync();
     if (U.sheet && U.sheet.type === 'acct') renderSheet();
-    if (ACC.user && ACC.fb) { const F = ACC.fb.F; try { await F.setDoc(meRef(), { wish: on ? F.arrayUnion(id) : F.arrayRemove(id), updatedAt: F.serverTimestamp() }, { merge: true }); } catch (x) { /* kept on this device */ } toast(on ? tA('wishAdded') : tA('wishRemoved')); }
+    if (ACC.user && ACC.fb) { const F = ACC.fb.F; F.setDoc(meRef(), { wish: on ? F.arrayUnion(id) : F.arrayRemove(id), updatedAt: F.serverTimestamp() }, { merge: true }).catch(() => { /* kept on this device */ }); toast(on ? tA('wishAdded') : tA('wishRemoved')); }
     else if (on) toast(tA('wishLocal'), { label: tA('signIn'), fn: () => A.acct() }); else toast(tA('wishRemoved'));
   },
   adUse: () => { const ad = adPromo(); if (!ad) return; U.promoNo = ''; store.set('lumia_promo_no', ''); U.promo = ''; store.set('lumia_promo', ''); try { navigator.clipboard.writeText(ad.c).catch(() => {}); } catch (e) { /* not needed: the code goes in by itself */ }
