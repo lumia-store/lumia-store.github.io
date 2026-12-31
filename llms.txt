@@ -82,3 +82,4 @@
 - [Returns & refunds](https://lumia-store.github.io/returns/)
 - [Terms](https://lumia-store.github.io/terms/)
 - [About & contact, FAQ](https://lumia-store.github.io/about/)
+- [LUMIA points rules](https://lumia-store.github.io/points/)

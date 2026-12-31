@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-30.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-31.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care – Original German Beauty &amp; Care Products in Egypt | لوميا</title>
 <meta name="description" content="منتجات dm وRossmann الأصلية من المانيا في مصر: Balea، essence، Maybelline New York، CATRICE، Mivolis، LA RIVE وغيرها. اطلب أونلاين والدفع عند الاستلام. Original German drugstore products in Egypt — Balea, essence, Maybelline New York, CATRICE.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2199,6 +2199,43 @@ html,body{overflow-x:clip!important;touch-action:pan-x pan-y!important;overscrol
 .p .wg{font-size:12.5px;line-height:1.5;color:var(--muted);min-height:19px;letter-spacing:0;font-variant-numeric:tabular-nums}.p .wg bdi{color:var(--ink);font-weight:500}
 .wsinfo .wg{margin-top:4px;font-size:14px}.wsinfo .wg b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
 .wtot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:8px;font-size:14px;letter-spacing:0}.wtot b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}.wtot small{font-size:12px;font-weight:400;color:var(--muted)}.wtot span small{display:block}
+/* LUMIA points: three cards cut like gems */
+.loysec{background:var(--pt);overflow:hidden;padding:56px 0 52px;margin:0;color:var(--ink)}
+.lyt{text-align:center;max-width:620px;margin-inline:auto}.loysec .sec-h{text-align:inherit;color:var(--ch)!important;font-size:clamp(30px,8.4vw,54px)!important;line-height:1.34!important;margin:0;text-wrap:balance}html[lang=en] .loysec .sec-h{line-height:1.06!important;letter-spacing:-.03em!important}
+.lyt p{margin:14px auto 0;max-width:34em;font-size:15.5px;line-height:1.8;color:#54212F;text-wrap:pretty}
+.lyd{position:relative;width:min(74vw,350px);aspect-ratio:340/214;margin:64px auto 58px;perspective:1100px;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
+.gc{position:relative;width:100%;aspect-ratio:340/214;border-radius:18px;overflow:hidden;color:#fff;background:#6E0F2C;isolation:isolate}
+.gc.g0{color:var(--ch)}.gc .art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+html[dir=rtl] .gc .art{transform:scaleX(-1)}
+.lyd .gc{position:absolute;inset:0;transition:transform .6s var(--go),opacity .4s;box-shadow:0 18px 34px -16px rgba(74,8,28,.55);will-change:transform}
+.lyd .gc[data-o="0"]{z-index:3;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(-3deg)}
+.lyd .gc[data-o="1"]{z-index:2;transform:translate(13%,-19%) rotate(9deg) scale(.95)}.lyd .gc[data-o="2"]{z-index:1;transform:translate(-13%,-15%) rotate(-14deg) scale(.95)}
+.lyd:not(.in) .gc[data-o="1"],.lyd:not(.in) .gc[data-o="2"]{transform:rotate(-3deg) scale(.96)}
+.gcx{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:18px 20px;text-align:start}
+.gcx .wmk{width:92px;height:22px;background:currentColor;-webkit-mask:url(lumia-wordmark.webp) left center/contain no-repeat;mask:url(lumia-wordmark.webp) left center/contain no-repeat}html[dir=rtl] .gcx .wmk{-webkit-mask-position:right center;mask-position:right center}
+.gcp{display:flex;align-items:baseline;gap:7px}.gcp b{font:300 44px/1 var(--f-num);letter-spacing:-.03em;font-variant-numeric:tabular-nums}.gcp span{font-size:14px}
+.gcb{display:flex;align-items:baseline;gap:12px;width:100%;font-size:17px;font-weight:500}.gcb small{font-size:12.5px;font-weight:400;font-variant-numeric:tabular-nums}.gcb em{font-style:normal;font-size:14px;font-weight:400;margin-inline-start:auto}
+.g1 .gcb,.g1 .gcp,.g2 .gcb,.g2 .gcp{text-shadow:0 1px 8px rgba(20,2,8,.55)}
+.lyc{text-align:center}.lyl{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:#fff}.lyl button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:none;color:var(--ch);font-size:15px;cursor:pointer}.lyl button[aria-pressed=true]{background:var(--ch);color:#fff}
+.lys{position:relative;display:grid;margin:14px 0 0;font-size:15px;line-height:1.7;color:#54212F}.lys span{grid-area:1/1;opacity:0;transition:opacity .25s}.lys span.on{opacity:1}
+.lyb{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:22px}.lyb .cta{width:auto!important;min-height:54px!important;padding:0 34px!important;border-radius:999px!important;background:var(--ch)!important;color:#fff!important;border:0;font-size:16px!important;margin:0!important}.lyb .linkish{min-height:44px;color:var(--ch)!important;font-size:14.5px}
+@media (min-width:900px){.loysec{padding:88px 0}.lyw{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;column-gap:56px;align-items:center}.lyt,.lyc{text-align:start;margin:0}.lyt{align-self:end}.lyt p{margin-inline:0}.lyc{align-self:start;padding-top:26px}.lyd{grid-column:2;grid-row:1/3;width:min(36vw,440px);margin:70px auto 40px}.lyb{flex-direction:row;gap:22px}.gcx{padding:24px 26px}}
+@media (max-width:360px){.lyl button{padding:0 15px;font-size:14px}}
+/* the card in its own window */
+.lyo{max-width:360px;margin:6px auto 18px}.lyo .gc{box-shadow:0 16px 30px -18px rgba(74,8,28,.6)}.lyo.wait{opacity:.55}
+.lyv{display:flex;flex-direction:column;gap:2px;margin:0 0 14px}.lyv b{font-size:19px;font-weight:500;color:var(--ch)}.lyv span,.lyn p{font-size:14px;line-height:1.75;color:var(--ink2)}
+.lyn{text-align:center;margin:0 0 14px}.lyn b{font-size:18px;font-weight:500}.lyn p{margin:6px 0 0}.lya{display:flex!important;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.lyi{margin:4px 0 14px;padding:0;list-style:none;font-size:14.5px;line-height:1.7}.lyi li{padding:7px 0;border-top:1px solid var(--hair)}.lyi li:first-child{border-top:0}
+.lyhh{font-size:17px;font-weight:500;margin:22px 0 6px}.lyx>div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--hair);font-size:14.5px}.lyx>div:first-child{border-top:0}.lyx small{display:block;font-size:12.5px;color:var(--ink2)}.lyx b{font-weight:500;color:#1f6b45;font-variant-numeric:tabular-nums}.lyx b.m{color:var(--accent)}
+.lyh{background:var(--mist);border-radius:14px;padding:14px;margin:6px 0 14px}.lyh p{margin:4px 0 10px}.lybd{display:grid;grid-template-columns:1fr 1.4fr auto;gap:8px}.lybd .f,.lybd .ghost{margin:0!important;width:auto!important;min-height:46px}
+.lyst{list-style:none;margin:4px 0 0;padding:0;counter-reset:s}.lyst li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;column-gap:12px;padding:12px 0;border-top:1px solid var(--hair)}.lyst li:first-child{border-top:0}.lyst li::before{content:counter(s);grid-row:1/3;font:300 30px/1.1 var(--f-num);color:var(--ch)}.lyst b{font-weight:500;font-size:16px}.lyst span{font-size:14.5px;line-height:1.7;color:var(--ink2)}
+.lylv>div{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--hair);font-size:14.5px;line-height:1.6}.lylv>div:first-child{border-top:0}.lylv b{display:block;font-weight:500;font-size:16px}.lylv .gmi{width:34px;height:34px}
+.lyr{margin:0 0 18px}.lyr details{border-top:1px solid var(--hair)}.lyr details:last-child{border-bottom:1px solid var(--hair)}.lyr summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;font-size:15px;list-style:none}.lyr summary::-webkit-details-marker{display:none}.lyr summary::after{content:"";width:9px;height:9px;flex:none;border:solid var(--ink2);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-inline-end:4px}.lyr details[open] summary::after{transform:rotate(-135deg)}.lyr ul{margin:0 0 14px;padding-inline-start:18px;font-size:14.5px;line-height:1.85;color:#3b2a32}
+.lyf{margin-top:8px}
+.gmi{width:22px;height:22px;flex:none;fill:#F3C9CF;stroke:var(--ch);stroke-width:1.1;stroke-linejoin:round}.gmi .f{fill:none}.gmi.g0{fill:#FBEDEE}.gmi.g1{fill:#D6204A}.gmi.g2{fill:#D9D3EE;stroke:var(--ink)}
+.lbk{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 14px;padding:12px 14px;border-radius:14px;background:#FDF1F3}.lbk .grow{flex:1 1 130px;min-width:0}.lbk b{display:block;font-weight:500;font-size:14.5px}.lbk small{display:block;font-size:13px;line-height:1.55;color:var(--ink2)}.lbk .ghost{width:auto!important;margin:0!important;min-height:44px!important;padding:0 16px!important;font-size:14px!important;white-space:nowrap}.lbk .linkish{min-height:44px;font-size:13.5px}
+.lpp{all:unset;box-sizing:border-box;display:flex;width:fit-content;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:var(--ch)}.lpp:focus-visible{outline:2px solid var(--ch);outline-offset:2px;border-radius:6px}.lpp .gmi{width:19px;height:19px}
+@media (prefers-reduced-motion:reduce){.lyd .gc,.lys span{transition:none}}
 /* end of LIGHT */
 </style>
 <link rel="preload" as="image" href="cats/hero-lips.webp" fetchpriority="high"></head>
@@ -2251,6 +2288,8 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
 </section>
 
 <section class="bnr" id="bnr" hidden></section>
+
+<section class="loysec" id="loySec" hidden></section>
 
 <section class="cats-sec reveal" id="catsSec" data-ta="catsAria" aria-label="الأقسام" hidden>
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
@@ -2327,7 +2366,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
 <footer><div class="wrap fgrid">
   <div class="fbrand"><img class="flogo" src="emblem-rose.webp" alt="LUMIA Care" width="360" height="360" loading="lazy"><img src="logo-mark.webp" alt="" width="40" height="40" loading="lazy"><div><span class="mk">LUMIA</span><small data-t="footNote">منتجات أصلية من المانيا إلى مصر</small></div></div>
   <div class="fcol"><b data-t="fShop">تسوّق</b><a href="#catsSec" data-a="goSec" data-k="catsSec" data-t="navCats">الأقسام</a><a href="#brandTiles" data-a="goSec" data-k="brandTiles" data-t="navBrands">العلامات التجارية</a><a href="#shop" data-a="av" data-k="sale" data-go="1" class="navSale" hidden data-t="navSale">العروض</a><a href="#allH" data-a="goSec" data-k="allH" data-t="navAll">جميع المنتجات</a></div>
-  <div class="fcol"><b data-t="fHelp">المساعدة</b><a href="#howSec" data-a="goSec" data-k="howSec" data-t="fHow">طريقة الطلب</a><a href="#dpH" data-a="goSec" data-k="dpH" data-t="fDeliv">التوصيل والدفع</a><button type="button" class="flink" data-a="special" data-t="fSpecial">طلب منتج خاص</button><a href="returns/" class="pol" data-t="fReturns">الاستبدال والاسترجاع</a><a href="delivery/" class="pol" data-t="fDelivPol">سياسة التوصيل والدفع</a><a href="terms/" class="pol" data-t="fTerms">الشروط والأحكام</a><a href="about/" class="pol" data-t="fAbout">من نحن</a></div>
+  <div class="fcol"><b data-t="fHelp">المساعدة</b><a href="#howSec" data-a="goSec" data-k="howSec" data-t="fHow">طريقة الطلب</a><a href="#dpH" data-a="goSec" data-k="dpH" data-t="fDeliv">التوصيل والدفع</a><button type="button" class="flink" data-a="special" data-t="fSpecial">طلب منتج خاص</button><button type="button" class="flink" id="loyFt" data-a="loyHow" hidden></button><a href="returns/" class="pol" data-t="fReturns">الاستبدال والاسترجاع</a><a href="delivery/" class="pol" data-t="fDelivPol">سياسة التوصيل والدفع</a><a href="terms/" class="pol" data-t="fTerms">الشروط والأحكام</a><a href="about/" class="pol" data-t="fAbout">من نحن</a></div>
   <div class="fcol"><b data-t="fContact">تواصل معنا</b><span><span data-t="waLabel">واتساب:</span> <span class="num" id="wa"></span></span><span class="soc" id="soc"></span><button type="button" class="flang" data-a="lang"><span data-t="langBtn">English</span></button></div>
   <nav class="fseo" aria-label="Categories and brands · الأقسام والعلامات التجارية"><b>Categories · الأقسام</b> <a href="https://lumia-store.github.io/c/body-care/">العناية بالجسم</a> <a href="https://lumia-store.github.io/en/c/body-care/" lang="en">Body care</a> · <a href="https://lumia-store.github.io/c/hair-care/">العناية بالشعر</a> <a href="https://lumia-store.github.io/en/c/hair-care/" lang="en">Hair care</a> · <a href="https://lumia-store.github.io/c/weight-management/">منتجات تخسيس</a> <a href="https://lumia-store.github.io/en/c/weight-management/" lang="en">Weight management</a> · <a href="https://lumia-store.github.io/c/oral-care/">العناية بالفم والأسنان</a> <a href="https://lumia-store.github.io/en/c/oral-care/" lang="en">Oral care</a> · <a href="https://lumia-store.github.io/c/makeup/">المكياج</a> <a href="https://lumia-store.github.io/en/c/makeup/" lang="en">Makeup</a> · <a href="https://lumia-store.github.io/c/skin-care/">العناية بالبشرة</a> <a href="https://lumia-store.github.io/en/c/skin-care/" lang="en">Skin care</a> · <a href="https://lumia-store.github.io/c/vitamins-supplements/">الفيتامينات والمكملات</a> <a href="https://lumia-store.github.io/en/c/vitamins-supplements/" lang="en">Vitamins &amp; supplements</a> · <a href="https://lumia-store.github.io/c/kids/">الأطفال</a> <a href="https://lumia-store.github.io/en/c/kids/" lang="en">Kids</a> · <a href="https://lumia-store.github.io/c/organic-products/">منتجات عضوية</a> <a href="https://lumia-store.github.io/en/c/organic-products/" lang="en">Organic Products</a> · <a href="https://lumia-store.github.io/c/for-him/">العناية بالرجال</a> <a href="https://lumia-store.github.io/en/c/for-him/" lang="en">For Him</a> · <a href="https://lumia-store.github.io/c/perfumes/">العطور</a> <a href="https://lumia-store.github.io/en/c/perfumes/" lang="en">Perfumes</a>
 <br><b>Brands · العلامات التجارية</b> <a href="https://lumia-store.github.io/en/b/balea/">Balea</a> · <a href="https://lumia-store.github.io/en/b/essence/">essence</a> · <a href="https://lumia-store.github.io/en/b/maybelline-new-york/">Maybelline New York</a> · <a href="https://lumia-store.github.io/en/b/catrice/">CATRICE</a> · <a href="https://lumia-store.github.io/en/b/mivolis/">Mivolis</a> · <a href="https://lumia-store.github.io/en/b/la-rive/">LA RIVE</a> · <a href="https://lumia-store.github.io/en/b/kiko-milano/">KIKO Milano</a> · <a href="https://lumia-store.github.io/en/b/trend-t-up/">trend !t up</a> · <a href="https://lumia-store.github.io/en/b/dontodent/">Dontodent</a> · <a href="https://lumia-store.github.io/en/b/balea-med/">Balea med</a> · <a href="https://lumia-store.github.io/en/b/babylove/">babylove</a> · <a href="https://lumia-store.github.io/en/b/the-ordinary/">The Ordinary</a> · <a href="https://lumia-store.github.io/en/b/eucerin/">Eucerin</a> · <a href="https://lumia-store.github.io/en/b/elmex/">elmex</a> · <a href="https://lumia-store.github.io/en/b/doppelherz/">Doppelherz</a> · <a href="https://lumia-store.github.io/en/b/sundance/">Sundance</a> · <a href="https://lumia-store.github.io/en/b/isana/">ISANA</a> · <a href="https://lumia-store.github.io/en/b/balea-men/">Balea MEN</a> · <a href="https://lumia-store.github.io/en/b/nyx-professional-makeup/">NYX Professional Makeup</a> · <a href="https://lumia-store.github.io/en/b/speick/">SPEICK</a> · <a href="https://lumia-store.github.io/en/b/langhaarmadchen/">LANGHAARMÄDCHEN</a> · <a href="https://lumia-store.github.io/en/b/difeel/">Difeel</a> · <a href="https://lumia-store.github.io/en/b/weleda/">WELEDA</a> · <a href="https://lumia-store.github.io/en/b/neutrogena/">Neutrogena</a> · <a href="https://lumia-store.github.io/en/b/rexona/">Rexona</a> · <a href="https://lumia-store.github.io/en/b/jean-len/">Jean&amp;Len</a> · <a href="https://lumia-store.github.io/en/b/alverde/">alverde</a> · <a href="https://lumia-store.github.io/en/b/odol-med3/">Odol-med3</a> · <a href="https://lumia-store.github.io/en/b/elusa/">elusa</a> · <a href="https://lumia-store.github.io/en/b/penaten/">Penaten</a> · <a href="https://lumia-store.github.io/en/b/la-roche-posay/">La Roche-Posay</a> · <a href="https://lumia-store.github.io/en/b/wellmix/">WellMix</a> · <a href="https://lumia-store.github.io/en/b/dmbio/">dmBio</a> · <a href="https://lumia-store.github.io/en/b/ebelin/">ebelin</a> · <a href="https://lumia-store.github.io/en/b/old-spice/">Old Spice</a> · <a href="https://lumia-store.github.io/en/b/ogx/">OGX</a> · <a href="https://lumia-store.github.io/en/b/neqi/">NEQI</a> · <a href="https://lumia-store.github.io/en/b/garnier/">GARNIER</a> · <a href="https://lumia-store.github.io/en/b/oral-b/">Oral-B</a> · <a href="https://lumia-store.github.io/en/b/l-oreal-paris/">L&#39;Oréal Paris</a> · <a href="https://lumia-store.github.io/en/b/redken/">Redken</a> · <a href="https://lumia-store.github.io/en/b/bioderma/">Bioderma</a> · <a href="https://lumia-store.github.io/en/b/wilkinson-sword/">Wilkinson Sword</a> · <a href="https://lumia-store.github.io/en/b/taxofit/">taxofit</a> · <a href="https://lumia-store.github.io/en/b/mara/">Mara</a> · <a href="https://lumia-store.github.io/en/b/philips-avent/">PHILIPS AVENT</a> · <a href="https://lumia-store.github.io/en/b/schwarzkopf-gliss/">Schwarzkopf GLISS</a> · <a href="https://lumia-store.github.io/en/b/the-inkey-list/">The INKEY List</a> · <a href="https://lumia-store.github.io/en/b/mexx/">Mexx</a> · <a href="https://lumia-store.github.io/en/b/s-oliver/">s.Oliver</a> · <a href="https://lumia-store.github.io/en/b/hipp/">HiPP</a> · <a href="https://lumia-store.github.io/en/b/wella-professionals/">Wella Professionals</a> · <a href="https://lumia-store.github.io/en/b/balea-professional/">Balea Professional</a> · <a href="https://lumia-store.github.io/en/b/real-techniques/">REAL TECHNIQUES</a></nav>
@@ -2781,9 +2820,9 @@ async function promoCheck(code, phone, ms = 7000){
 function promoTake(code, j){ U.pno = U.pno || {}; if (j && j.r === 'ok') { delete U.pno[code]; if (j.rule) U.prule = j.rule; } else if (j && T('prNo')[j.r]) U.pno[code] = j.r; }
 /* a code typed by the customer, or from the link in a voucher message */
 async function promoTry(code, quiet){
-  code = normPromo(code); if (!code) return; if (U.pno) delete U.pno[code]; const ad = adPromo(); if (ad && ad.c === code) { U.promoNo = ''; store.set('lumia_promo_no', ''); }
+  code = normPromo(code); if (!code) return; if (loyNow().p && L0() && !L0().promo) { U.loyUse = false; setTimeout(() => toast(tL('ptsOut')), 900); } if (U.pno) delete U.pno[code]; const ad = adPromo(); if (ad && ad.c === code) { U.promoNo = ''; store.set('lumia_promo_no', ''); }
   const known = !!promoRule(code); if (known) { U.promo = code; } else { U.pwait = true; if (U.sheet) renderSheet(); }
-  const j = promoCheck(code, phoneOk(form.phone)); if (!known) { promoTake(code, await j); U.pwait = false; if (promoRule(code) || (U.pno && U.pno[code])) U.promo = code; } else j.then(x => { promoTake(code, x); if (U.pno && U.pno[code]) { renderCart(); annFit(); if (U.sheet) renderSheet(); toast(T('prNo')[U.pno[code]]); } });
+  const j = promoCheck(code, phoneOk(form.phone)); if (!known) { promoTake(code, await j); U.pwait = false; if (promoRule(code) || (U.pno && U.pno[code])) U.promo = code; } else j.then(x => { if (x && x.r === 'no') return; promoTake(code, x); if (U.pno && U.pno[code]) { renderCart(); annFit(); if (U.sheet) renderSheet(); toast(T('prNo')[U.pno[code]]); } });
   const r = U.promo === code ? promoNow() : null; U.pmore = false;
   if (!r || (r.err && !r.min)) { const e = r ? r.err : T('promoBad'); U.promo = ''; if (U.sheet) renderSheet(); toast(e); return; }
   store.set('lumia_promo', code); if (U.prule && U.prule.h === sha256hex('lumia-promo|' + code)) store.set('lumia_prule', U.prule); renderCart(); annFit(); if (U.sheet) renderSheet(); toast(r.off ? T('promoDone', money(r.off)) : r.ship ? T('prShipIn') : T('prSaved', r.label)); }
@@ -3256,6 +3295,7 @@ function renderStory(){
   storyFilm(el.querySelector('video'));
 }
 function start(d){
+  const cardLink = loyTake();
   if (d.lite) { const S = ['gtin', 'line', 'shade', 'range', 'variant', 'variantAr', 'hex', 'size', 'brand', 'category', 'image']; for (const p of d.products || []) { for (const k of S) if (p[k] == null) p[k] = ''; if (!p.tags) p.tags = []; }
     const go = () => setTimeout(askMore, 1200); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); setTimeout(askMore, 5000); }
   pixelStart(d);
@@ -3276,7 +3316,7 @@ function start(d){
   if ($('wlSoc')) { $('wlSoc').innerHTML = socialLinks().map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}">${l.icon}</a>`).join(''); $('wlWa').textContent = $('wa').textContent; $('wlWa').href = num ? 'https://wa.me/' + num : '#'; $('wlWa').hidden = !num; }
   Object.keys(cart).forEach(id => { if (!byId(id) || !avail(byId(id)).can) delete cart[id]; });
   store.set(CART_KEY, cart);
-  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview();
+  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview(); if (cardLink && L0()) openSheet({ type: 'loy' }); if (LC.key) setTimeout(() => loyLoad(), cardLink ? 0 : 1500);
 }
 /* text that depends on the language and on the shop settings (WhatsApp links, notes, footer) */
 const hasAr = t => /[\u0600-\u06FF]/.test(String(t || ''));
@@ -3298,7 +3338,7 @@ function fillStatic(){
   $('soc').innerHTML = socs.map(x => `<a class="sbtn ${x.k}" href="${esc(x.href)}" target="_blank" rel="noopener" aria-label="${esc(x.label)}">${x.icon}<span>${esc(x.label)}</span></a>`).join('');
   $('hsoc').innerHTML = socs.length ? `<span>${T('followUs')}</span>` + socs.map(x => `<a class="sbtn ${x.k}" href="${esc(x.href)}" target="_blank" rel="noopener" aria-label="${esc(x.label)}">${x.icon}</a>`).join('') : '';
   $('hsoc').hidden = WS || !socs.length;
-  setTitle(); annFit();
+  setTitle(); annFit(); loyBand(); { const f = $('loyFt'); if (f) { f.hidden = !L0(); f.textContent = tL('prog'); } }
 }
 /* the top line. First the code that the owner announces (App → Promo codes), then the owner's own text (App → Website texts, each line is one message), then free delivery.
    Short messages stand still and take turns every 5 seconds. A message that is longer than the line moves once through, in reading direction. A touch on the code uses it; a touch on a moving text stops it.
@@ -3660,7 +3700,7 @@ const GOVS = [["cai","القاهرة","Cairo"],["giz","الجيزة","Giza"],["a
 const govName = id => { const g = GOVS.find(x => x[0] === id); return g ? g[EN() ? 2 : 1] : ''; };
 function delivery(){
   const d = !WS && D && D.deliv; if (!d) return null;
-  const fees = d.fees || {}, min = +d.free || 0, has = Object.keys(fees).length > 0, pr = promoNow(), sum = Math.max(0, totals().sum - ((pr && pr.off) || 0));
+  const fees = d.fees || {}, min = +d.free || 0, has = Object.keys(fees).length > 0, pr = promoNow(), sum = Math.max(0, totals().sum - offAll());
   const gov = has && GOVS.some(g => g[0] === form.gov) ? form.gov : '', free = (min > 0 && sum >= min) || !!(pr && pr.ship), base = gov && fees[gov] != null ? +fees[gov] : null;
   return { has, min, gov, free, sum, left: min > 0 ? Math.max(0, min - sum) : 0, fee: free ? 0 : base };   // fee null = not known yet
 }
@@ -3674,9 +3714,9 @@ function adBar(){ const ad = adPromo(), all = totals().sum, r = promoNow(); if (
   return left ? `<div class="fdl" role="status"><span>${esc(T('adLeft', money(left), adWorth(c)))}</span><i aria-hidden="true"><b style="transform:scaleX(${Math.min(1, all / c.min).toFixed(3)})"></b></i></div>` : ''; }
 function freeBar(){ const d = delivery(); if (!d || !d.min || !d.sum) return ''; const p = Math.min(1, d.sum / d.min);
   return `<div class="fdl${d.free ? ' ok' : ''}" role="status"><span>${d.free ? T('freeDone') : T('freeLeft', money(d.left))}</span><i aria-hidden="true"><b style="transform:scaleX(${p.toFixed(3)})"></b></i></div>`; }
-function billHtml(t){ const d = delivery(); if (!d || !(d.has || d.free)) return ''; const pr = promoNow(), off = (pr && pr.off) || 0;
+function billHtml(t){ const d = delivery(); if (!d || !(d.has || d.free)) return ''; const pr = promoNow(), off = (pr && pr.off) || 0, lo = loyNow().off;
   const v = d.free ? T('dlFree') : d.fee != null ? (d.fee ? money(d.fee) + ' ' + cur() : T('dlFree')) : T(d.gov ? 'dlAsk' : 'dlPick');
-  return `<div class="sumrows bill"><div class="r"><span>${T('billP')}</span><span>${money(t.sum)} ${cur()}</span></div>${off ? `<div class="r save"><span>${T('discount')}</span><span dir="ltr">− ${money(off)} ${cur()}</span></div>` : ''}<div class="r"><span>${T('dlRow')}${d.gov ? ' · ' + esc(govName(d.gov)) : ''}</span><span>${v}</span></div></div>
+  return `<div class="sumrows bill"><div class="r"><span>${T('billP')}</span><span>${money(t.sum)} ${cur()}</span></div>${off ? `<div class="r save"><span>${T('discount')}</span><span dir="ltr">− ${money(off)} ${cur()}</span></div>` : ''}${lo ? `<div class="r save"><span>${tL('bill')}</span><span dir="ltr">− ${money(lo)} ${cur()}</span></div>` : ''}<div class="r"><span>${T('dlRow')}${d.gov ? ' · ' + esc(govName(d.gov)) : ''}</span><span>${v}</span></div></div>
     ${d.fee != null ? `<div class="tot"><span>${T('grand')}</span><span class="price">${money(d.sum + d.fee)}<small>${cur()}</small></span></div>` : ''}`; }
 function totals(){
   let sum = 0, unpriced = 0, count = 0;
@@ -3733,6 +3773,7 @@ function cartHtml(){
   if (U.placed && ids.length) { U.placed = false; U.sent = false; U.orderNo = ''; U.mailed = false; U.lastMsg = ''; }   // something added after an order: a new order
   if (U.placed) return `<div class="grab"></div><div class="sh-top"><h2>${T('placedTitle')}</h2>${X}</div>
     <div class="done placed"><span class="ok" aria-hidden="true">${U.unsure ? '!' : '✓'}</span><b>${T(U.unsure ? 'unsureB' : 'placedB')}</b>${U.orderNo ? `<div class="small" style="margin-top:6px">${tA('orderNo')}: <b dir="ltr">${esc(U.orderNo)}</b></div>` : ''}<div class="small" style="margin-top:6px">${T(U.unsure ? 'unsureS' : 'placedS')}</div>${U.mailed ? `<div class="small">${tA('mailSent')}</div>` : ''}</div>
+    ${U.loyGot && !U.unsure ? `<div class="lbk">${gemI(LC.c ? LC.c.l : 0)}<div class="grow"><b>${tL('prog')}</b><small>${tL('done', money(U.loyGot))}</small></div>${accOn() && !ACC.user ? `<button type="button" class="ghost" data-a="loyJoin">${tL('doneJ')}</button>` : ''}</div>` : ''}
     ${U.unsure ? `<button class="cta" data-a="send">${IC.wa} ${T('unsureBtn')}</button><button class="ghost" data-a="close">${T('newOrder2')}</button>` : `<button class="cta" data-a="close">${T('newOrder2')}</button>
     <button class="ghost wa-opt" data-a="send">${IC.wa} ${T('waOpt')}</button>
     <div class="small" style="text-align:center;margin-top:8px">${T('waOptNote')}</div>`}`;
@@ -3751,7 +3792,7 @@ function cartHtml(){
       return sv > 0 ? `<div class="sumrows"><div class="r"><span>${T('subtotalN', t.count)}</span><span>${money(t.sum + sv)} ${cur()}</span></div><div class="r save"><span>${T('savingsRow')}</span><span><bdi dir="ltr">−${money(sv)}</bdi> ${cur()}</span></div></div>` : ''; })()}
     <div class="tot"><span>${T('total')}${t.unpriced ? ` <span class="small">${T('totalNote')}</span>` : ''}</span><span class="price">${money(t.sum)}<small>${cur()}</small></span></div>
     ${(() => { const w = WS ? basketW() : { g: 0 }; return w.g ? `<div class="wtot"><span>${T('wTot')}${w.miss ? `<small>${T('wMiss', w.miss)}</small>` : ''}</span><b>≈ ${grams(w.g)}${w.g >= 1000 ? ` <small>(<bdi>${(w.g / 1000).toFixed(2)} ${T('perKg')}</bdi>)</small>` : ''}</b></div>` : ''; })()}
-    ${adBar()}${freeBar()}
+    ${adBar()}${freeBar()}${loyBasket()}
     ${withIt()}
     ${later ? `<div class="note">${esc((EN() ? D.preorderNoteEn : D.preorderNote) || T('preNote'))}</div>` : ''}
     <div class="note">${[`<b>${T('deliveryLbl')}</b> ` + esc(delivSay(noteFor('deliveryNote', 'deliveryNoteEn') || T('delivFee'))), `<b>${T('paymentLbl')}</b> ` + esc(noteFor('paymentNote', 'paymentNoteEn') || T('dpPayS'))].join('<br>')}</div>
@@ -3868,6 +3909,7 @@ function pageHtml(){
         ${rateLine(p)}
         ${variantsHtml(p)}
         <div class="pricebox">${p.price ? `${priceHtml(p)}${up ? `<span class="unit">(${up})</span>` : ''}` : `<span class="small">${T('priceLater')}</span>`}</div>
+        ${loyPP(p)}
         ${p.was ? `<span class="saleinfo">${T('saleUntil', pct(p), p.saleUntil ? p.saleUntil.split('-').reverse().join('/') : '')}</span>` : ''}
         ${WS && (p.storeEUR || p.weightG) ? `<div class="wsinfo">${p.storeEUR ? `${T('storeEUR')} <b class="num">€${String(p.storeEUR).replace('.', ',')}</b>` : ''}${p.weightG ? `<div class="wg">${T('weight')} <b class="num">${grams(p.weightG)}</b></div>` : ''}</div>` : ''}
         ${avHtml(a)}
@@ -3974,7 +4016,7 @@ function reviewsHtml(p){
     ${ph.length > 1 ? `<div class="rvph">${ph.slice(0, 12).map(r => `<button type="button" data-a="revPic" data-k="${esc(r.i)}" aria-label="${T('rvPic')}"><img src="${esc(asset(thumb(r.ph)))}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>` : ''}
     ${U.rv.s ? `<button type="button" class="fchip rvf" data-a="revStar" data-k="0"><span>${esc(T('rvOnly', U.rv.s))}</span>${IC.x}</button>` : ''}
     <div class="rvl">${show.map(r => revHtml(r, p)).join('')}</div>${f.length > show.length ? `<button type="button" class="morebtn" data-a="revAll">${T('rvMore', f.length)}</button>` : ''}
-    <p class="rvn">${T('rvNote')}</p></section>`;
+    <p class="rvn">${T('rvNote')}${L0() && L0().rev ? ' ' + tL('revNote', money(L0().rev)) : ''}</p></section>`;
 }
 /* homepage: the newest reviews that say something, photos first. Only when there are at least three */
 function homeReviews(){
@@ -4009,6 +4051,8 @@ const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), b => 'a
 const rfTop = h => `<div class="grab"></div><div class="sh-top"><h2>${h}</h2>${shX()}</div>`;
 const rfRow = (p, act, tag) => `<button type="button" class="rfp" ${act}><img src="${esc(thumb(p.image))}" alt=""><span><small dir="ltr">${esc(p.brand || '')}</small><b dir="auto">${esc(pName(p))}</b></span>${tag ? `<em>${tag}</em>` : ''}</button>`;
 const SHEETS2 = {
+  loy: () => `<div class="grab"></div><div class="sh-top"><h2>${tL('card')}</h2><button class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button></div>${loyBody()}`,
+  loyr: () => `<div class="grab"></div><div class="sh-top"><h2>${tL('prog')}</h2><button class="x" data-a="close" aria-label="${T('closeA')}">${IC.x}</button></div>${loyHowHtml()}`,
   pick: () => pkHtml(),
   vid: () => { const v = (D.videos || []).find(x => x.k + ':' + x.v === U.sheet.k), p = byId(U.sheet.pid); if (!v || !p) return rfTop('');
     return `<div class="sh-top vsh"><small><bdi>${esc(v.by || VK[v.k])}</bdi>${v.by ? ` · <bdi>${VK[v.k]}</bdi>` : ''}</small>${shX()}</div><div class="vf ${v.s || v.k !== 'yt' ? 'tall' : ''}"><iframe id="vpf" src="${esc(vidSrc(v))}" title="${esc(v.t || T('vdPlay'))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
@@ -4238,6 +4282,7 @@ function orderMessage(){
   if (t.sum) L.push(T('msgTotal', money(t.sum), t.unpriced));
   if (pr && pr.ship) L.push(T('msgPromoShip', pr.code));
   if (pr && pr.off) { L.push(T('msgPromo', pr.code, money(pr.off))); L.push(T('msgAfter', money(t.sum - pr.off))); }
+  { const u = loyNow(); if (u.p) { L.push(tL('msg', money(u.p), money(u.off))); L.push(T('msgAfter', money(t.sum - offAll()))); } }
   if (!WS) { const d = delivery(), g = d && d.gov ? govName(d.gov) : '';
     if (d && d.fee != null) { L.push(d.fee ? T('msgFee', g, money(d.fee)) : T('msgFree', g)); L.push(T('msgGrand', money(d.sum + d.fee))); }
     else if (d && g) L.push(T('msgFeeAsk', g)); else L.push(T('msgDeliv')); }
@@ -4336,6 +4381,7 @@ async function accChanged(u){
       if (!String(form.name || '').trim() && u.displayName) form.name = u.displayName;
     } catch (e) { ACC.profile = {}; }
   } else ACC.profile = null;
+  LC.at = 0; if (!u) { if (accChanged.was) { LC.key = ''; LC.c = null; LC.st = ''; U.loyUse = false; store.set('lumia_card', ''); } } else { if (!LC.c) LC.st = ''; loyLoad(true); } accChanged.was = !!u; loyBand();
   accHeader(); renderHearts(); accRender();
 }
 /* bottom tab bar (phones): Home · Shop · Ask LUMIA (when the assistant is on) · Wishlist + Account (when accounts are on) */
@@ -4365,7 +4411,7 @@ function acctHtml(){
   const err = ACC.err ? `<div class="accerr" role="alert">${esc(ACC.err)}</div>` : '';
   if (!ACC.user) {
     const up = ACC.mode === 'up';
-    return top(up ? tA('signUp') : tA('signIn')) + `<p class="small accwhy">${tA('why')}</p>
+    return top(up ? tA('signUp') : tA('signIn')) + `${L0() ? `<div class="lyo">${gemCard(0)}</div>` : ''}<p class="small accwhy">${L0() ? tL('why') : tA('why')}</p>
       ${inAppGoogleBlocked() ? `<div class="note">${tA('inApp')}</div>` : ''}
       <button class="gbtn" data-a="accGoogle" ${ACC.busy ? 'disabled' : ''}>${ICA.g} ${tA('google')}</button>
       <div class="accor"><span>${tA('or')}</span></div>${err}
@@ -4377,7 +4423,7 @@ function acctHtml(){
       <div class="small" style="text-align:center;margin-top:12px">${tA('guest')}</div>`;
   }
   const u = ACC.user, p = ACC.profile || {};
-  const tabs = ['main', 'orders', 'wish'].map(v => `<button class="${ACC.view === v ? 'on' : ''}" data-a="accView" data-k="${v}">${v === 'main' ? tA('details') : v === 'orders' ? tA('orders') : tA('wish')}${v === 'wish' && ACC.wish.size ? ` <small>${ACC.wish.size}</small>` : ''}</button>`).join('');
+  const tabs = [...(L0() ? ['points'] : []), 'main', 'orders', 'wish'].map(v => `<button class="${ACC.view === v ? 'on' : ''}" data-a="accView" data-k="${v}">${v === 'points' ? tL('my') : v === 'main' ? tA('details') : v === 'orders' ? tA('orders') : tA('wish')}${v === 'wish' && ACC.wish.size ? ` <small>${ACC.wish.size}</small>` : ''}</button>`).join('');
   let body = '';
   if (ACC.view === 'main') body = `${err}
       <label class="fl" for="aN">${tA('name')}</label><input class="f" id="aN" value="${esc(p.name || u.displayName || '')}" autocomplete="name">
@@ -4385,6 +4431,7 @@ function acctHtml(){
       <label class="fl" for="aA">${tA('addr')}</label><input class="f" id="aA" value="${esc(p.addr || '')}" autocomplete="street-address" placeholder="${esc(T('fAddrPh'))}">
       <button class="cta" data-a="accSave">${tA('save')}</button>
       <div class="acclinks"><button type="button" class="tbtn" data-a="accOut">${tA('out')}</button><button type="button" class="tbtn danger" data-a="accDel">${tA('del')}</button></div>`;
+  if (ACC.view === 'points') { if (L0()) body = loyBody(); else ACC.view = 'main'; }
   if (ACC.view === 'orders') {
     if (!ACC.orders) { setTimeout(accLoadOrders, 0); body = `<div class="empty">${tA('loading')}</div>`; }
     else body = ACC.orders.length ? ACC.orders.map(o => `<div class="accord"><div class="row1"><b>${o.status === 'sent-bulk' ? '📦 ' : ''}${esc(o.no || '')}</b><span class="small">${esc(o.date || '')}</span></div>
@@ -4443,6 +4490,147 @@ async function postOrder(no, body){
   }
 }
 
+/* ---------- LUMIA points ----------
+   The website only knows the rules (D.loy). A card (points, level, last changes) comes from the shop's own order script, and only for its owner:
+   with the private link from WhatsApp (#card=…), or for the account that ordered. The app gives the points; the script checks every use. */
+const LT = {
+  ar: { my: 'نقاطي', prog: 'نقاط LUMIA', card: 'كارت LUMIA', lv: ['لؤلؤة', 'ياقوت', 'ماس'], h: 'تسوّقي اليوم، وادفعي أقل المرة القادمة',
+    p: (s, e, g) => `كارت LUMIA رقمي ومجاني، على موبايلك دائماً. كل 1 ج.م نقطة، وكل ${s} نقطة خصم ${e} ج.م${g ? `. وبعد أول طلب تصلك ${g} نقطة هدية` : ''}.`, join: 'احصلي على كارتك المجاني', open: 'افتحي كارتك', how: 'كيف تعمل النقاط؟', rules: 'القواعد كاملة',
+    lvs: (a, b, c, d) => ['من أول طلب، نقطة لكل 1 ج.م', `من ${a} ج.م في السنة، النقاط × ${b}`, `من ${c} ج.م في السنة، النقاط × ${d}`], lvPick: 'مستويات الكارت',
+    pts: 'نقطة', worth: v => `تساوي خصم ${v} ج.م`, ready: 'اختاري «استخدمي النقاط» في السلة.', toNext: (n, v) => `باقي ${n} نقطة على خصم ${v} ج.م`, wait: n => `${n} نقطة في الطريق، تُضاف بعد استلام الطلب ودفعه`, waitS: 'في الطريق',
+    lvNext: (v, l) => `باقي ${v} ج.م على مستوى ${l}`, lvTop: d => `أنتِ في أعلى مستوى${d ? ` حتى ${d}` : ''}`, lvKeep: (l, d) => `مستوى ${l} حتى ${d}`, exp: d => `نقاطك صالحة حتى ${d}، وكل طلب جديد يمدّها`, hist: 'آخر الحركات', no: 'رقم الكارت',
+    t: { order: n => `طلب رقم ${n}`, first: () => 'هدية أول طلب', used: n => `خصم في طلب رقم ${n}`, review: () => 'تقييم منتج', bday: () => 'هدية عيد الميلاد', exp: () => 'انتهت الصلاحية', adj: () => 'إضافة من LUMIA' },
+    noneB: 'كارتك في انتظار أول طلب', noneS: 'اطلبي وأنتِ مسجّلة الدخول، وستظهر نقاطك هنا بعد استلام الطلب ودفعه.', noneW: 'طلبتِ من LUMIA من قبل؟ راسلينا ونرسل لك رابط كارتك بنقاطه.', waBtn: 'اطلبي رابط كارتك على واتساب', waMsg: 'مرحباً LUMIA، أريد رابط كارت النقاط الخاص بي.',
+    netB: 'تعذّر فتح الكارت الآن', netS: 'نقاطك محفوظة. حاولي مرة أخرى بعد قليل.', retry: 'حاولي مرة أخرى', why: 'مع الحساب كارت LUMIA رقمي ومجاني: نقاط على كل طلب، وخصم في الطلبات التالية.', here: 'كارتك محفوظ على هذا الجهاز. سجّلي الدخول ليكون معك على أي جهاز.',
+    bk: n => `يضيف هذا الطلب ${n} نقطة`, bkHave: n => `عندك ${n} نقطة`, use: v => `استخدمي النقاط: −${v} ج.م`, used: n => `استخدمتِ ${n} نقطة`, off: 'إلغاء', less: v => `لاستخدام النقاط، أضيفي منتجات بقيمة ${v} ج.م`, noCode: 'لا تُجمع النقاط مع كود الخصم', codeOut: 'أُلغي كود الخصم، فالنقاط لا تُستخدم معه', ptsOut: 'أُعيدت النقاط إلى كارتك، فهي لا تُستخدم مع كود الخصم',
+    phone: 'اكتبي رقم الموبايل المسجّل في كارتك لاستخدام النقاط', changed: 'تغيّر رصيد نقاطك، راجعي الإجمالي', bill: 'خصم النقاط', msg: (n, v) => `⭐ نقاط LUMIA: ${n} نقطة، خصم ${v} ج.م`,
+    done: n => `يضيف هذا الطلب ${n} نقطة إلى كارتك بعد استلامه ودفعه.`, doneJ: 'أنشئي حسابك لمتابعة نقاطك', pp: n => `تجمعين ${n} نقطة مع هذا المنتج`,
+    s1: 'اطلبي', s1s: 'كل 1 ج.م من ثمن المنتجات نقطة.', s2: 'اجمعي', s2s: w => `تُضاف النقاط بعد استلام الطلب ودفعه${w ? '، وتُفتح بعد أيام قليلة' : ''}.`, s3: 'وفّري', s3s: (s, e) => `كل ${s} نقطة خصم ${e} ج.م، بضغطة واحدة في السلة.`, more: 'نقاط إضافية', first: n => `${n} نقطة بعد أول طلب`, rev: n => `${n} نقطة على تقييم منتج اشتريتِه، مهما كان رأيك`, bd: n => `${n} نقطة في عيد ميلادك`,
+    bdH: 'عيد ميلادك', bdS: n => `سجّلي التاريخ لتصلك ${n} نقطة كل سنة. يُسجَّل مرة واحدة ولا يتغيّر.`, bdD: 'اليوم', bdM: 'الشهر', bdB: 'احفظي', bdOk: 'حُفظ عيد ميلادك', bdSet: d => `عيد ميلادك المسجّل: ${d}`, revNote: n => `تحصل صاحبة التقييم على ${n} نقطة مهما كان عدد النجوم.` },
+  en: { my: 'My points', prog: 'LUMIA points', card: 'LUMIA card', lv: ['Pearl', 'Ruby', 'Diamond'], h: 'Shop today, pay less next time',
+    p: (s, e, g) => `A free digital card, always on your phone. Every 1 EGP is a point, and every ${s} points are ${e} EGP off${g ? `. After your first order you get ${g} extra points` : ''}.`, join: 'Get your free card', open: 'Open your card', how: 'How do points work?', rules: 'All the rules',
+    lvs: (a, b, c, d) => ['From the first order, 1 point for every 1 EGP', `From ${a} EGP a year, points × ${b}`, `From ${c} EGP a year, points × ${d}`], lvPick: 'Card levels',
+    pts: 'points', worth: v => `Worth ${v} EGP off`, ready: 'Choose “Use points” in your basket.', toNext: (n, v) => `${n} more points for ${v} EGP off`, wait: n => `${n} points on the way, added when the order is delivered and paid`, waitS: 'on the way',
+    lvNext: (v, l) => `${v} EGP more to reach ${l}`, lvTop: d => `You are at the highest level${d ? ` until ${d}` : ''}`, lvKeep: (l, d) => `${l} until ${d}`, exp: d => `Your points are valid until ${d}. Every new order extends them`, hist: 'Latest changes', no: 'Card no.',
+    t: { order: n => `Order ${n}`, first: () => 'First order gift', used: n => `Used in order ${n}`, review: () => 'Product review', bday: () => 'Birthday gift', exp: () => 'Expired', adj: () => 'Added by LUMIA' },
+    noneB: 'Your card is waiting for its first order', noneS: 'Order while you are signed in, and your points appear here once the order is delivered and paid.', noneW: 'Ordered from LUMIA before? Message us and we send you the link to your card and its points.', waBtn: 'Ask for your card on WhatsApp', waMsg: 'Hello LUMIA, please send me the link to my points card.',
+    netB: 'The card can’t be opened right now', netS: 'Your points are safe. Please try again in a moment.', retry: 'Try again', why: 'An account comes with a free digital LUMIA card: points on every order, and money off the next ones.', here: 'Your card is saved on this device. Sign in to have it on any device.',
+    bk: n => `This order adds ${n} points`, bkHave: n => `You have ${n} points`, use: v => `Use points: −${v} EGP`, used: n => `${n} points used`, off: 'Undo', less: v => `To use your points, add products worth ${v} EGP`, noCode: 'Points can’t be used with a promo code', codeOut: 'The promo code was removed, because points can’t be used with it', ptsOut: 'Your points are back on your card, because they can’t be used with a promo code',
+    phone: 'Write the mobile number of your card to use the points', changed: 'Your points have changed, please check the total', bill: 'Points discount', msg: (n, v) => `⭐ LUMIA points: ${n} points, ${v} EGP off`,
+    done: n => `This order adds ${n} points to your card when it is delivered and paid.`, doneJ: 'Create your account to follow your points', pp: n => `Collect ${n} points with this product`,
+    s1: 'Order', s1s: 'Every 1 EGP you pay for products is a point.', s2: 'Collect', s2s: w => `Points are added when the order is delivered and paid${w ? ', and open a few days later' : ''}.`, s3: 'Save', s3s: (s, e) => `Every ${s} points are ${e} EGP off, with one tap in the basket.`, more: 'Extra points', first: n => `${n} points after your first order`, rev: n => `${n} points for reviewing a product you bought, whatever you think of it`, bd: n => `${n} points on your birthday`,
+    bdH: 'Your birthday', bdS: n => `Save the date to get ${n} points every year. It is saved once and can’t be changed.`, bdD: 'Day', bdM: 'Month', bdB: 'Save', bdOk: 'Your birthday is saved', bdSet: d => `Your saved birthday: ${d}`, revNote: n => `Reviewers receive ${n} points, however many stars they give.` }
+};
+const tL = (k, ...a) => { const v = LT[EN() ? 'en' : 'ar'][k]; return typeof v === 'function' ? v(...a) : v; };
+const LC = { st: '', c: null, at: 0, key: WS ? '' : String(store.get('lumia_card', '') || '') };
+const L0 = () => (!WS && D && D.loy) || null;
+const loyOne = () => { const l = L0(); return l ? Math.round(l.step * l.back / 100) : 0; };
+const loyMult = lv => { const l = L0(); return l && l.lv ? [1, l.lv[1], l.lv[3]][lv] || 1 : 1; };
+const loyEarn = v => Math.max(0, Math.round(v * loyMult(LC.c ? LC.c.l : 0)));
+const dmy = d => String(d || '').split('-').reverse().join('/');
+/* the private link: the key is after the #, so it never leaves the phone with the address; it is taken out of the address at once */
+function loyTake(){
+  const m = /^#card=([a-z0-9]{18})$/.exec(location.hash); if (!m) return false; try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) { location.hash = ''; }
+  if (WS) return false; LC.key = m[1]; LC.c = null; LC.st = ''; LC.at = 0; store.set('lumia_card', LC.key); return true;
+}
+async function loyAsk(x, ms = 12000){
+  if (!D.mailUrl || window.LUMIA_PREVIEW) return null; let t = ''; try { if (ACC.user) t = await ACC.user.getIdToken(); } catch (e) { /* as a guest */ }
+  const c = new AbortController(), k = setTimeout(() => c.abort(), ms);
+  try { const r = await fetch(D.mailUrl, { method: 'POST', signal: c.signal, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ lc: Object.assign({ k: LC.key, t }, x) }) }), j = JSON.parse(await r.text()); return j && j.r ? j : null; } catch (e) { return null; } finally { clearTimeout(k); }
+}
+async function loyLoad(force){
+  if (!L0() || LC.busy || (!LC.key && !ACC.user) || (!force && Date.now() - LC.at < 120000)) return; LC.busy = true; LC.at = Date.now(); if (!LC.c) LC.st = 'load';
+  const j = await loyAsk({}); LC.busy = false; if (j && j.r === 'ok') { LC.c = j.c; LC.st = 'ok'; } else if (j) { LC.c = null; LC.st = 'none'; if (j.r === 'none' && !ACC.user) { LC.key = ''; store.set('lumia_card', ''); } } else if (!LC.c) LC.st = 'net';
+  loyShow();
+}
+function loyShow(){ loyBand(); if (U.sheet && ['cart', 'loy', 'acct'].includes(U.sheet.type || 'cart')) { const a = document.activeElement; if (!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) renderSheet(); } }
+/* points in this basket: whole rewards only, up to the part of the order the shop allows */
+function loyMax(sum){ const l = L0(), one = loyOne(); if (!l || !LC.c || !one) return 0; return Math.max(0, Math.min(Math.floor(LC.c.p / l.step), Math.floor(sum * l.cap / 100 / one))) * l.step; }
+function loyNow(){ const l = L0(); if (!l || !U.loyUse || !LC.c) return { p: 0, off: 0 }; const pr = promoNow(); if (pr && !pr.err && !l.promo) return { p: 0, off: 0 }; const p = loyMax(totals().sum - ((pr && pr.off) || 0)); return { p, off: Math.round(p * l.back / 100) }; }
+const offAll = () => { const pr = promoNow(); return ((pr && pr.off) || 0) + loyNow().off; };
+const gemI = lv => `<svg class="gmi g${lv}" viewBox="0 0 24 24" aria-hidden="true">${lv ? '<path d="M7 4h10l4 5.5L12 21 3 9.5z"/><path class="f" d="M3 9.5h18M7 4l5 17 5-17M7 4l1.5 5.5L12 4l3.500 5.5L17 4"/>' : '<circle cx="12" cy="12" r="8.500"/><path class="f" d="M7.500 10.500a5 5 0 0 1 4-3.500"/>'}</svg>`;
+function loyBasket(){
+  const l = L0(); if (!l) return ''; const t = totals(), pr = promoNow(), sum = Math.max(0, t.sum - ((pr && pr.off) || 0)), u = loyNow(), c = LC.c, max = loyMax(sum); if (!t.sum) return '';
+  const add = `<small>${tL('bk', money(loyEarn(sum - u.off)))}</small>`; let btn = '', h = `<b>${tL('prog')}</b>`;
+  if (u.p) { h = `<b>${tL('bill')} <bdi dir="ltr">−${money(u.off)}</bdi> ${cur()}</b>`; btn = `<button type="button" class="ghost" data-a="loyUse">${tL('off')}</button>`; }
+  else if (c && c.p) { h = `<b>${tL('bkHave', money(c.p))}</b>`; if (max) btn = `<button type="button" class="ghost" data-a="loyUse">${tL('use', money(Math.round(max * l.back / 100)))}</button>`; }
+  const need = Math.ceil(loyOne() * 100 / l.cap), hint = !u.p && c && c.p >= l.step && !max ? `<small>${tL('less', money(Math.max(1, need - sum)))}</small>` : '';
+  const d = delivery(), bill = d && (d.has || d.free);
+  return `<div class="lbk${u.p ? ' on' : ''}">${gemI(c ? c.l : 0)}<div class="grow">${h}${u.p ? `<small>${tL('used', money(u.p))}</small>` : hint || add}</div>${btn}${!c && !btn ? `<button type="button" class="linkish" data-a="loyHow">${tL('how')}</button>` : ''}</div>${u.p && !bill ? `<div class="tot"><span>${T('afterDisc')}</span><span class="price">${money(sum - u.off)}<small>${cur()}</small></span></div>` : ''}`;
+}
+/* ---- the gems: a brilliant cut seen from above. Every facet answers the light, and the light follows the finger or the page ---- */
+const GEMC = [null, { bg: ['#A3123A', '#5E0B25'], c: [[74, 6, 28], [150, 14, 52], [214, 32, 74], [255, 150, 160], [255, 233, 233]] }, { bg: ['#241019', '#0E0509'], c: [[34, 18, 34], [92, 74, 112], [176, 164, 206], [226, 224, 244], [255, 255, 255]] }];
+const GEMF = (() => { const P = (r, a) => [r * Math.cos(a), r * Math.sin(a)], o = [], q = Math.PI / 8; for (let i = 0; i < 8; i++) { const a = i * 2 * q, m = a + q, T0 = P(46, a), T1 = P(46, a + 2 * q), S = P(66, m), K0 = P(100, a), K1 = P(100, a + 2 * q), G = P(100, m), S0 = P(66, a - q);
+    o.push([[T0, T1, S], m, .75], [[T0, S, K0, S0], a, .5], [[S, G, K0], m - q * .5, .32], [[S, G, K1], m + q * .5, .32]); } return o; })();
+function gemMix(c, v){ v = Math.max(0, Math.min(.9999, v)) * (c.length - 1); const i = Math.floor(v), f = v - i, a = c[i], b = c[i + 1]; return `rgb(${a.map((x, k) => Math.round(x + (b[k] - x) * f)).join(',')})`; }
+const gemV = (a, z, la, lz) => { const d = Math.cos(a * 1 - la), s = Math.cos(a * 3 + la * 2); return .3 + .3 * d * (1 - z * .4) + .2 * s * lz + .06 * z; };
+function gemArt(lv){
+  if (!lv) return `<svg class="art" viewBox="0 0 340 214" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="prA${++gemArt.n}" cx=".36" cy=".3" r=".82"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#FFF6F2"/><stop offset=".58" stop-color="#F6D9DC"/><stop offset=".8" stop-color="#DCCBE6"/><stop offset="1" stop-color="#C9A9B4"/></radialGradient></defs><rect width="340" height="214" fill="#FBEDEE"/><circle class="pr" cx="262" cy="66" r="128" fill="url(#prA${gemArt.n})"/><ellipse class="hl" cx="222" cy="22" rx="26" ry="15" fill="#fff" opacity=".9" transform="rotate(-32 222 22)"/></svg>`;
+  const g = GEMC[lv]; gemArt.n++;
+  return `<svg class="art" data-g="${lv}" viewBox="0 0 340 214" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="gmB${gemArt.n}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${g.bg[0]}"/><stop offset="1" stop-color="${g.bg[1]}"/></linearGradient></defs><rect width="340" height="214" fill="url(#gmB${gemArt.n})"/><g transform="translate(270 70) scale(1.500) rotate(11)"><path class="un" d="M${GEMF.filter((_, i) => i % 4 === 1).map(f => f[0][2].map(v => v.toFixed(1)).join(' ')).join('L')}z" fill="${gemMix(g.c, .4)}"/>${GEMF.map(([p, a, z]) => `<polygon points="${p.map(x => x.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="${gemMix(g.c, gemV(a, z, -2.2, 1))}"/>`).join('')}<polygon points="${GEMF.filter((_, i) => i % 4 === 0).map(f => f[0][0].map(v => v.toFixed(1)).join(',')).join(' ')}" fill="${gemMix(g.c, lv === 2 ? .52 : .46)}"/></g></svg>`;
+}
+gemArt.n = 0;
+function gemLight(el, x, y){   // x, y from -1 to 1: where the light comes from
+  const s = el && el.querySelector('.art'); if (!s) return; if (!EN()) x = -x; const la = Math.atan2(y - 1.1, x - .9) + x * 1.1, lz = .7 + .5 * Math.abs(x + y);
+  if (!s.dataset.g) { const h = s.querySelector('.hl'); if (h) h.setAttribute('transform', `translate(${(x * 22).toFixed(1)} ${(y * 12).toFixed(1)}) rotate(-32 222 22)`); return; }
+  const c = GEMC[+s.dataset.g].c, p = s.querySelectorAll('polygon'); GEMF.forEach((f, i) => p[i].setAttribute('fill', gemMix(c, gemV(f[1], f[2], la, lz))));
+}
+/* one card. o: { p: points, n: name, no: number } or nothing for a sample */
+const gemCard = (lv, o) => `<div class="gc g${lv}" data-lv="${lv}">${gemArt(lv)}<div class="gcx"><span class="wmk" role="img" aria-label="LUMIA"></span>${o && o.p != null ? `<div class="gcp"><b>${money(o.p)}</b><span>${tL('pts')}</span></div>` : '<i></i>'}<div class="gcb"><span dir="auto">${o && o.n ? esc(o.n) : tL('lv')[lv]}</span>${o && o.no ? `<small><bdi dir="ltr">${esc(String(o.no))}</bdi></small>` : ''}${o && o.n && L0() && L0().lv ? `<em>${tL('lv')[lv]}</em>` : ''}</div></div></div>`;
+/* the invitation on the home page: three cards that can be swiped or picked */
+function loyBand(){
+  const box = $('loySec'); if (!box) return; const l = L0(); box.hidden = !l || !l.home; if (box.hidden) { box.innerHTML = ''; return; }
+  const c = LC.c, all = l.lv ? [0, 1, 2] : [0], one = money(loyOne()); if (U.loyF == null || U.loyMine !== !!c) { U.loyF = c ? c.l : l.lv ? 1 : 0; U.loyMine = !!c; }
+  const say = l.lv ? tL('lvs', money(l.lv[0]), l.lv[1], money(l.lv[2]), l.lv[3]) : [];
+  box.innerHTML = `<div class="wrap lyw"><div class="lyt"><h2 class="sec-h">${c ? `${money(c.p)} ${tL('pts')}` : tL('h')}</h2><p>${c ? (c.p >= l.step ? `${tL('worth', money(Math.floor(c.p / l.step) * loyOne()))}. ${tL('ready')}` : tL('toNext', money(l.step - c.p % l.step), one) + '.') : tL('p', money(l.step), one, l.first ? money(l.first) : '')}</p></div>
+    <div class="lyd${U.loyIn ? ' in' : ''}" id="lyDeck">${all.map(i => gemCard(i, c && c.l === i ? { p: c.p, n: c.n, no: c.no } : null)).join('')}</div>
+    <div class="lyc">${l.lv ? `<div class="lyl" role="group" aria-label="${tL('lvPick')}">${all.map(i => `<button type="button" data-a="loyLv" data-k="${i}">${tL('lv')[i]}</button>`).join('')}</div><p class="lys" id="lySay" aria-live="polite">${say.map((s, i) => `<span data-i="${i}">${s}</span>`).join('')}</p>` : ''}
+    <div class="lyb"><button type="button" class="cta" data-a="loyJoin">${tL(c ? 'open' : 'join')}</button><button type="button" class="linkish" data-a="loyHow">${tL('how')}</button></div></div></div>`;
+  loyDeck(); loyMove(box);
+}
+function loyDeck(){ const d = $('lyDeck'); if (!d) return; const k = [...d.children], f = U.loyF || 0; k.forEach((e, i) => { const o = (i - f + k.length) % k.length; e.dataset.o = o; e.setAttribute('aria-hidden', o > 0); });
+  document.querySelectorAll('#loySec .lyl button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.k === f)); document.querySelectorAll('#lySay span').forEach(s => s.classList.toggle('on', +s.dataset.i === f)); }
+/* the light and a small tilt follow the finger, the mouse, or the page while it scrolls past. Nothing runs when it is out of sight */
+function loyMove(box){
+  const d = $('lyDeck'); if (!d || d.dataset.on) return; d.dataset.on = 1; let x0 = null, y0 = 0, raf = 0, tx = -.3, ty = -.2, seen = false;
+  const paint = () => { raf = 0; const f = d.querySelector('[data-o="0"]'); if (!f) return; [...d.children].forEach(e => gemLight(e, tx, ty)); d.style.setProperty('--rx', (ty * -7).toFixed(2) + 'deg'); d.style.setProperty('--ry', (tx * 9).toFixed(2) + 'deg'); }, ask = () => { if (!raf) raf = requestAnimationFrame(paint); };
+  const at = e => { const r = d.getBoundingClientRect(); tx = Math.max(-1, Math.min(1, (e.clientX - r.left) / r.width * 2 - 1)); ty = Math.max(-1, Math.min(1, (e.clientY - r.top) / r.height * 2 - 1)); ask(); };
+  d.addEventListener('pointerdown', e => { x0 = e.clientX; y0 = e.clientY; if (!reduceMotion()) at(e); }); d.addEventListener('pointermove', e => { if (!reduceMotion() && (x0 != null || e.pointerType === 'mouse')) at(e); });
+  const n = d.children.length, go = s => { if (n < 2) return; U.loyF = (U.loyF + s + n) % n; loyDeck(); };
+  d.addEventListener('pointerup', e => { if (x0 == null) return; const dx = e.clientX - x0, dy = e.clientY - y0; x0 = null; if (Math.abs(dx) > 34 && Math.abs(dx) > Math.abs(dy)) go((dx < 0) === !EN() ? -1 : 1); else if (Math.hypot(dx, dy) < 9) { const c = e.target.closest('.gc'); if (c && c.dataset.o !== '0') { U.loyF = +c.dataset.lv; loyDeck(); } else go(1); } }); d.addEventListener('pointercancel', () => { x0 = null; });
+  if (loyMove.on) return; if (reduceMotion() || !window.IntersectionObserver) { U.loyIn = true; d.classList.add('in'); return; } loyMove.on = 1; new IntersectionObserver(v => { seen = v[0].isIntersecting; }).observe(box);
+  /* the first time it is seen, the cards open like a hand of cards and the light runs once over the gems */
+  const io = new IntersectionObserver(v => { const k = $('lyDeck'); if (!k || !v[0].isIntersecting) return; io.disconnect(); U.loyIn = true; k.classList.add('in'); const t0 = performance.now(), run = t => { const q = Math.min(1, (t - t0) / 1700), e = 1 - Math.pow(1 - q, 3), m = $('lyDeck'); if (m) [...m.children].forEach(c => gemLight(c, -1.4 + e * 1.7, Math.sin(e * 3) * .5 - .2)); if (q < 1) requestAnimationFrame(run); }; requestAnimationFrame(run); }, { threshold: .55 }); io.observe(d);
+  addEventListener('scroll', () => { if (!seen || raf) return; const k = $('lyDeck'); if (!k) return; raf = requestAnimationFrame(() => { raf = 0; const r = k.getBoundingClientRect(), v = Math.max(-1, Math.min(1, (r.top + r.height / 2) / innerHeight * 2 - 1)); [...k.children].forEach(e => gemLight(e, -v * .9, v * .5)); k.style.setProperty('--ry', (v * -8).toFixed(2) + 'deg'); k.style.setProperty('--rx', (v * 5).toFixed(2) + 'deg'); }); }, { passive: true });
+}
+/* ---- the customer's own card ---- */
+function loyBody(){
+  const l = L0(); if (!l) return ''; const c = LC.c, foot = `<div class="lyf"><button type="button" class="ghost" data-a="loyHow">${tL('how')}</button></div>`;
+  if (!c) { if (LC.st === 'load' || (LC.st === '' && (LC.key || ACC.user))) { setTimeout(() => loyLoad(), 0); return `<div class="lyo wait">${gemCard(0)}</div><p class="small" style="text-align:center">${tA('loading')}</p>`; }
+    if (LC.st === 'net') return `<div class="empty"><b>${tL('netB')}</b>${tL('netS')}</div><button class="ghost" data-a="loyAgain">${tL('retry')}</button>${foot}`;
+    const wa = String(D.whatsapp || '').replace(/\D/g, '');
+    return `<div class="lyo">${gemCard(0, ACC.user ? { p: 0, n: ((ACC.profile || {}).name || ACC.user.displayName || '').split(' ')[0] } : null)}</div><div class="lyn"><b>${tL('noneB')}</b><p>${tL('noneS')}</p><p>${tL('noneW')}</p></div>${wa ? `<a class="ghost lya" target="_blank" rel="noopener" href="https://wa.me/${wa}?text=${encodeURIComponent(tL('waMsg'))}">${IC.wa} ${tL('waBtn')}</a>` : ''}${foot}`; }
+  setTimeout(() => loyLoad(), 0); const one = loyOne(), k = Math.floor(c.p / l.step), rest = c.p % l.step, nx = l.lv && c.l < 2 ? { v: c.l ? l.lv[2] : l.lv[0], l: c.l + 1 } : null;
+  const bar = (v, t) => `<div class="fdl"><span>${t}</span><i aria-hidden="true"><b style="transform:scaleX(${Math.max(.02, Math.min(1, v)).toFixed(3)})"></b></i></div>`;
+  return `<div class="lyo">${gemCard(c.l, { p: c.p, n: c.n, no: c.no })}</div>
+    ${k ? `<div class="lyv"><b>${tL('worth', money(k * one))}</b><span>${tL('ready')}</span></div>` : ''}${bar(rest / l.step, tL('toNext', money(l.step - rest), money(one)))}
+    ${nx ? bar(c.s / nx.v, tL('lvNext', money(Math.max(0, nx.v - c.s)), tL('lv')[nx.l])) : ''}
+    <ul class="lyi">${[c.w ? tL('wait', money(c.w)) : '', l.lv && c.l ? (c.l === 2 ? tL('lvTop', `<bdi>${dmy(c.u)}</bdi>`) : tL('lvKeep', tL('lv')[c.l], `<bdi>${dmy(c.u)}</bdi>`)) : '', c.x ? tL('exp', `<bdi>${dmy(c.x)}</bdi>`) : ''].filter(Boolean).map(x => `<li>${x}</li>`).join('')}</ul>
+    ${l.bday ? (c.b ? `<p class="small">${tL('bdSet', `<bdi>${c.b.split('-').reverse().join('/')}</bdi>`)}</p>` : `<div class="lyh"><b>${tL('bdH')}</b><p class="small">${tL('bdS', money(l.bday))}</p><div class="lybd"><select class="f" id="lyD" aria-label="${tL('bdD')}"><option value="">${tL('bdD')}</option>${Array.from({ length: 31 }, (_, i) => `<option>${i + 1}</option>`).join('')}</select><select class="f" id="lyM" aria-label="${tL('bdM')}"><option value="">${tL('bdM')}</option>${Array.from({ length: 12 }, (_, i) => `<option value="${i + 1}">${new Date(2024, i, 15).toLocaleDateString(EN() ? 'en-GB' : 'ar-EG', { month: 'long' })}</option>`).join('')}</select><button type="button" class="ghost" data-a="loyBday">${tL('bdB')}</button></div></div>`) : ''}
+    ${c.h.length ? `<h3 class="lyhh">${tL('hist')}</h3><div class="lyx">${c.h.map(([d, p, t, no]) => `<div><span>${(LT[EN() ? 'en' : 'ar'].t[t] || LT.en.t.adj)(`<bdi>${esc(String(no))}</bdi>`)}<small><bdi>${dmy(d)}</bdi></small></span><b class="${p < 0 ? 'm' : ''}" dir="ltr">${p > 0 ? '+' : '−'}${money(Math.abs(p))}</b></div>`).join('')}</div>` : ''}
+    ${accOn() && !ACC.user ? `<div class="lyn"><p>${tL('here')}</p></div><button type="button" class="ghost" data-a="acct">${tA('signIn')}</button>` : ''}${foot}`;
+}
+/* how it works, the levels, and the full rules when the shop shows them */
+function loyHowHtml(){
+  const l = L0(); if (!l) return ''; const one = money(loyOne()), txt = l.rules && l.txt ? l.txt[EN() ? 'en' : 'ar'] : null, say = l.lv ? tL('lvs', money(l.lv[0]), l.lv[1], money(l.lv[2]), l.lv[3]) : [], more = [l.first ? tL('first', money(l.first)) : '', l.rev && revOn() ? tL('rev', money(l.rev)) : '', l.bday ? tL('bd', money(l.bday)) : ''].filter(Boolean);
+  return `<ol class="lyst"><li><b>${tL('s1')}</b><span>${tL('s1s')}</span></li><li><b>${tL('s2')}</b><span>${tL('s2s', l.wait)}</span></li><li><b>${tL('s3')}</b><span>${tL('s3s', money(l.step), one)}</span></li></ol>
+    ${say.length ? `<h3 class="lyhh">${tL('lvPick')}</h3><div class="lylv">${say.map((s, i) => `<div>${gemI(i)}<span><b>${tL('lv')[i]}</b>${s}</span></div>`).join('')}</div>` : ''}
+    ${more.length ? `<h3 class="lyhh">${tL('more')}</h3><ul class="lyi">${more.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
+    ${txt ? `<h3 class="lyhh" id="lyRules">${tL('rules')}</h3><div class="lyr">${txt.map(([h, x]) => `<details><summary>${esc(h)}</summary><ul>${x.map(i => `<li>${esc(i)}</li>`).join('')}</ul></details>`).join('')}</div>` : ''}
+    <button type="button" class="cta" data-a="loyJoin">${tL(LC.c ? 'open' : 'join')}</button>`;
+}
+const loyPP = p => { const l = L0(); return l && l.show && p.price && avail(p).can ? `<button type="button" class="lpp" data-a="loyHow">${gemI(LC.c ? LC.c.l : 0)}<span>${tL('pp', money(loyEarn(p.price)))}</span></button>` : ''; };
+
 /* after "Send on WhatsApp": keep the order in the account, save the details, ask for the email confirmation */
 async function accAfterSend(no){
   let sentOk = !D.mailUrl;
@@ -4452,14 +4640,14 @@ async function accAfterSend(no){
   for (const i of items) { const p = byId(i.id);
     if (p && p.isSet) { setMarks.push(`[set:${p.id.slice(4)}×${i.qty}]`); p.setItems.forEach(x => { const m = mailItems.find(y => y.id === x.id); if (m) m.qty += x.q * i.qty; else mailItems.push({ id: x.id, qty: x.q * i.qty }); }); }
     else { const m = mailItems.find(y => y.id === i.id); if (m) m.qty += i.qty; else mailItems.push({ id: i.id, qty: i.qty, name: i.name }); } }
-  const t = totals(), pr = promoNow(), total = Math.max(0, t.sum - ((pr && pr.off) || 0));
+  const t = totals(), pr = promoNow(), lp = loyNow(), total = Math.max(0, t.sum - offAll());
   const mail = ACC.user ? ACC.user.email : String(form.email || '').trim();
   if (D.mailUrl) {   // every order goes to the shop's own Google script: it alerts the shop and emails the customer (if an email was given)
     const okMail = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail || '');
     let idToken = '';
     try { if (ACC.user && okMail) idToken = await ACC.user.getIdToken(); } catch (e) { /* send as guest */ }
     const how = await postOrder(no, JSON.stringify({ v: 2, wholesale: WS ? 1 : 0, idToken, email: idToken || !okMail ? '' : mail, lang: EN() ? 'en' : 'ar', no, name: form.name.trim().slice(0, 60), phone: form.phone.trim().slice(0, 30),
-          addr: fullAddr().slice(0, 300), gov: (delivery() || {}).gov || undefined, notes: [...setMarks, String(form.notes || '').trim()].filter(Boolean).join(' ').slice(0, 300), items: mailItems.map(i => ({ id: i.id, qty: i.qty, name: String(i.name || (byId(i.id) || {}).name || '').slice(0, 80), price: WS ? undefined : +(byId(i.id) || {}).price || 0 })), promo: (pr && !pr.err && pr.code) || '', seen: total }));
+          addr: fullAddr().slice(0, 300), gov: (delivery() || {}).gov || undefined, notes: [...setMarks, String(form.notes || '').trim()].filter(Boolean).join(' ').slice(0, 300), items: mailItems.map(i => ({ id: i.id, qty: i.qty, name: String(i.name || (byId(i.id) || {}).name || '').slice(0, 80), price: WS ? undefined : +(byId(i.id) || {}).price || 0 })), promo: (pr && !pr.err && pr.code) || '', lp: lp.p || undefined, lk: lp.p && LC.key ? LC.key : undefined, seen: total }));
     sentOk = how !== 'no'; U.unsure = how === 'maybe'; if (how === 'mail') U.mailed = true;
   }
   if (ACC.user && ACC.fb) {
@@ -4567,6 +4755,12 @@ const A = {
   // ---- account ----
   acct: () => { ACC.err = ''; openSheet({ type: 'acct' }); fb().then(accRender).catch(() => { ACC.err = accErr({}); accRender(); }); },
   accMode: () => { accKeep(); ACC.mode = ACC.mode === 'up' ? 'in' : 'up'; ACC.err = ''; renderSheet(); },
+  loyLv: d => { U.loyF = +d.k; loyDeck(); },
+  loyHow: () => openSheet({ type: 'loyr' }),
+  loyJoin: () => { if (LC.c && !ACC.user) { openSheet({ type: 'loy' }); return; } ACC.view = 'points'; if (!ACC.user) ACC.mode = 'up'; if (accOn()) A.acct(); else openSheet({ type: 'loy' }); },
+  loyAgain: () => { LC.st = ''; renderSheet(); loyLoad(true); },
+  loyUse: () => { if (loyNow().p) { U.loyUse = false; renderSheet(); return; } const l = L0(), pr = promoNow(); U.loyUse = true; if (pr && !pr.err && l && !l.promo) { const ad = adPromo(); if (ad && ad.c === pr.code) { U.promoNo = ad.c; store.set('lumia_promo_no', ad.c); } U.promo = ''; store.set('lumia_promo', ''); toast(tL('codeOut')); } renderSheet(); },
+  loyBday: async () => { const d = +$('lyD').value, m = +$('lyM').value, p = x => String(x).padStart(2, '0'); if (!d || !m || d > [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1]) { ($('lyD').value ? $('lyM') : $('lyD')).focus(); return; } const j = await loyAsk({ b: p(m) + '-' + p(d) }); if (j && j.r === 'ok') { LC.c = j.c; toast(tL('bdOk')); } else toast(tL('netB')); renderSheet(); },
   accView: d => { ACC.view = d.k; ACC.err = ''; renderSheet(); },
   tabWish: () => { ACC.view = 'wish'; A.acct(); },
   accGoogle: async () => {
@@ -4665,12 +4859,15 @@ const A = {
     U.placing = true; U.placeErr = false; renderSheet();
     { const pr = promoNow(); if (pr && !pr.err) { const j = await promoCheck(pr.code, tel); if (j && j.r !== 'ok' && j.r !== 'no' && j.r !== 'later') {   // the total changes: the customer sees it before anything is sent
       promoTake(pr.code, j); U.promo = pr.code; U.placing = false; renderSheet(); toast(T('prNo')[j.r] || T('promoBad')); const el = document.querySelector('.promo.bad'); if (el) el.scrollIntoView({ block: 'center' }); return; } } else if (pr && pr.err && !pr.min) { U.promo = ''; } }
+    if (loyNow().p) { const was = loyNow().off, j = await loyAsk({ p: tel }); if (j && j.r === 'ok') { LC.c = j.c; if (j.ph === 0) { U.loyUse = false; U.placing = false; U.ferr.fp = tL('phone'); renderSheet(); toast(tL('phone')); const el = $('fp'); if (el) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'center' }); } return; } if (loyNow().off !== was) { U.placing = false; renderSheet(); toast(tL('changed')); return; } }
+      else if (j) { U.loyUse = false; U.placing = false; renderSheet(); toast(tL('changed')); return; } }   // (no answer: the shop checks the points when the order arrives)
+    U.loyGot = L0() ? loyEarn(totals().sum - offAll()) : 0;
     const used = (x => x && !x.err ? promoRule(x.code) : null)(promoNow()), msg = orderMessage(), t = totals(), ids = Object.keys(cart), contents = Object.entries(cart).map(([id, quantity]) => ({ id, quantity }));
     let ok = false; try { ok = await accAfterSend(U.orderNo); } catch (e) { ok = false; }
     U.placing = false;
     if (!ok) { U.placeErr = true; renderSheet(); toast(T('placeErr')); return; }
     px('Purchase', { content_ids: ids, contents, content_type: 'product', num_items: t.count, value: t.sum || 0, currency: 'EGP', order_id: U.orderNo });
-    form.notes = ''; keepForm(true); U.lastMsg = msg; U.placed = true; U.sent = true; if (used && used.x) store.set('lumia_used', [...new Set([...(store.get('lumia_used', []) || []), used.h])].slice(-50)); U.promo = ''; U.prule = null; store.set('lumia_promo', ''); store.set('lumia_prule', null);
+    form.notes = ''; keepForm(true); U.lastMsg = msg; U.placed = true; U.sent = true; U.loyUse = false; LC.at = 0; if (used && used.x) store.set('lumia_used', [...new Set([...(store.get('lumia_used', []) || []), used.h])].slice(-50)); U.promo = ''; U.prule = null; store.set('lumia_promo', ''); store.set('lumia_prule', null);
     cart = {}; store.set(CART_KEY, cart); renderGrid(); renderCart(); if (U.list) { listGrid(); listBag(); } renderSheet();
     try { document.querySelector('.sheet').scrollTop = 0; } catch (e) { /* ignore */ }
   },
