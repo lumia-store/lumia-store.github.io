@@ -75,6 +75,7 @@
 - [Bioderma](https://lumia-store.github.io/en/b/bioderma/) (2 products)
 - [Balea Professional](https://lumia-store.github.io/en/b/balea-professional/) (1 products)
 - [REAL TECHNIQUES](https://lumia-store.github.io/en/b/real-techniques/) (1 products)
+- [LA RIVE](https://lumia-store.github.io/en/b/la-rive/) (30 products)
 
 ## Policies
 - [Delivery & payment](https://lumia-store.github.io/delivery/)
