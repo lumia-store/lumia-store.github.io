@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2026-12-31.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2026-12-31.2"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2235,6 +2235,13 @@ html[dir=rtl] .gc .art{transform:scaleX(-1)}
 .lbk{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 14px;padding:12px 14px;border-radius:14px;background:#FDF1F3}.lbk .grow{flex:1 1 130px;min-width:0}.lbk b{display:block;font-weight:500;font-size:14.5px}.lbk small{display:block;font-size:13px;line-height:1.55;color:var(--ink2)}.lbk .ghost{width:auto!important;margin:0!important;min-height:44px!important;padding:0 16px!important;font-size:14px!important;white-space:nowrap}.lbk .linkish{min-height:44px;font-size:13.5px}
 .lpp{all:unset;box-sizing:border-box;display:flex;width:fit-content;align-items:center;gap:8px;min-height:44px;cursor:pointer;font-size:14px;color:var(--ch)}.lpp:focus-visible{outline:2px solid var(--ch);outline-offset:2px;border-radius:6px}.lpp .gmi{width:19px;height:19px}
 @media (prefers-reduced-motion:reduce){.lyd .gc,.lys span{transition:none}}
+/* no coloured square of the phone over what is touched; a button answers by getting a little lighter */
+html{-webkit-tap-highlight-color:transparent}
+:where(button,summary,[role=button],a.cta,a.ghost,.tabbar a,.ctile,.wabtn):active{opacity:.7}
+/* the "signed in" dot sits on the account icon */
+.hib.acc.in::after{content:"";background:none!important;border:0!important;width:auto;height:auto}
+.hib.acc.in::before{content:"";position:absolute;top:50%;left:50%;width:9px;height:9px;margin:3px 0 0 3px;border-radius:50%;background:#2e7d4f;border:1.5px solid #fff;box-sizing:border-box}
+.site.onhero .hib.acc.in::before{background:var(--pt);border-color:var(--ch)}
 /* end of LIGHT */
 </style>
 <meta name="robots" content="noindex, nofollow">
