@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2027-01-01.1"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2027-01-01.10"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -31,7 +31,7 @@
 function askList(){ var s = document.createElement('script'); s.src = 'data-list.js?v=' + Date.now(); s.async = true; s.id = 'dataJs';   // the light list; data.js (everything) only when it is not there
   s.onload = function(){ s.dataset.st = 'ok'; }; s.onerror = function(){ var f = document.createElement('script'); f.src = 'data.js?v=' + Date.now(); f.onload = function(){ s.dataset.st = 'ok'; s.dispatchEvent(new Event('full')); }; f.onerror = function(){ s.dataset.st = 'err'; s.dispatchEvent(new Event('full')); }; document.head.appendChild(f); }; document.head.appendChild(s); }
 if (!/\/wholesale\//.test(location.pathname) && !/[?&]preview\b/.test(location.search)) askList();
-(function(){ var ar = /[?&]lang=ar\b/.test(location.search); try { ar = ar || (!/[?&]lang=/.test(location.search) && localStorage.getItem('lumia_lang') === '"ar"'); } catch (e) {} if (!ar) return; var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = ''; l.href = (/\/wholesale\//.test(location.pathname) ? '../' : '') + 'fonts/alexandria-ar.woff2'; document.head.appendChild(l); })();   // Arabic letters: asked for at once, so the text does not change its shape
+(function(){ var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = ''; l.href = (/\/wholesale\//.test(location.pathname) ? '../' : '') + 'fonts/alexandria-ar.woff2'; document.head.appendChild(l); })();   // Arabic letters (also on the language button): asked for at once, so no text changes its shape
 </script>
 <link rel="preload" href="../fonts/host.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -1051,7 +1051,7 @@ footer .fbot{border-top-color:#64413b;color:#c4a99e}
 @media (max-width:699px){.ctile{aspect-ratio:12/5}}
 /* brands strip: the logos in their own colours (the owner prefers them colourful) */
 .brands .marq .bmk.mq{filter:none;opacity:1}
-html:not(.lng) .hero .tag,html:not(.lng) .hero .ctas,html:not(.lng) .hic,html:not(.lng) .hnav,html:not(.lng) .mnav,html:not(.lng) .ann{visibility:hidden}
+html:not(.lng) .hero .tag,html:not(.lng) .hero .ctas,html:not(.lng) .hic,html:not(.lng) .hnav,html:not(.lng) .mnav,html:not(.lng) .hh,html:not(.lng) .eyebrow,html:not(.lng) .ann .run{visibility:hidden}
 .ann .wrap{height:34px;min-height:0;padding-block:0;white-space:nowrap;overflow:hidden}
 .ann span{overflow:hidden;text-overflow:ellipsis}
 @media (max-width:560px){.hero .ctas{flex-direction:column;align-items:stretch;width:min(320px,100%)}.hero .ctas a{justify-content:center}}
@@ -1893,7 +1893,7 @@ button,input,select,textarea{font-family:inherit}
 .hero.ed .hh{color:var(--pt);font-weight:300!important;text-wrap:balance}
 .hero.ed .cta-main{background:var(--pt)!important;color:var(--ch)!important;border:0!important;border-radius:999px!important;font-weight:500}
 .hero.ed .cta-ghost,.hero.ed .tag{display:none!important}.hero.ed .eyebrow{display:none!important}
-.hero.ed .hpic{position:absolute!important;background:#fff;border-radius:50%;overflow:hidden;animation:rise .9s var(--go) both}
+.hero.ed .hpic{position:absolute!important;background:#fff;border-radius:50%;overflow:hidden}
 .hero.ed .hpic img{position:absolute;object-fit:contain!important}
 @keyframes rise{from{transform:translate(-50%,16%)}to{transform:translate(-50%,0)}}
 @media (max-width:699px){
@@ -2263,6 +2263,13 @@ html{-webkit-tap-highlight-color:transparent}
 .lya{color:var(--ink)!important}.accnudge{color:var(--ch)}
 @media (min-width:700px){.sheet.t-acct{height:min(84vh,720px);max-width:480px}}
 @media (prefers-reduced-motion:reduce){.acsk i{animation:none}}
+/* no thin lines: on many phones an edge ends on half a pixel, so each coloured part reaches a little under its neighbour */
+.ann{position:relative;box-shadow:0 2px 0 var(--ch)}.site{background:var(--page);backdrop-filter:none;-webkit-backdrop-filter:none}.hero.ed{box-shadow:0 -2px 0 var(--ch)}#show,.bsk{position:relative;margin-top:-1px;background:#fff}
+/* the first moment: texts come in together, in their final letters; nothing changes its place */
+.ann .run,.hic,.hero .hcopy,.hero .ctas,.tabbar{transition:opacity .28s ease-out}html.wf .ann .run,html.wf .hic,html.wf .hero .hcopy,html.wf .hero .ctas,html.wf .tabbar,html.ld .ann:not(.ok) .run,body:not(.tabs) .tabbar{opacity:0}
+html.ld:not(.noacc) .hib.acc[hidden]{display:inline-flex!important;visibility:hidden}
+.bsk{display:none;min-height:420px}html.ld .bsk{display:block}.bsk .wrap{padding-top:34px}.bsk i{display:block;width:52%;max-width:300px;height:26px;border-radius:8px;background:var(--mist)}.bsk .wrap>div{display:grid;grid-template-columns:repeat(3,minmax(150px,1fr));gap:14px;margin-top:26px;overflow:hidden}.bsk b{height:250px;border-radius:18px;background:var(--mist)}html.ld .bsk~#show{display:none}
+@media (prefers-reduced-motion:reduce){.ann .run,.hic,.hero .hcopy,.hero .ctas,.tabbar{transition:none}}
 /* end of LIGHT */
 </style>
 <meta name="robots" content="noindex, nofollow">
@@ -2307,6 +2314,21 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
     <div class="hpic" id="hpic" aria-hidden="true"></div>
   </div>
 </section>
+<script>/* The first picture is already the final one: right language, right texts, every button in its place. What this phone showed last time
+   (top line, headline, buttons) is put back before anything is drawn; on a first visit the standard texts are used and the top line waits for the real one. */
+(function(){
+  var h = document.documentElement, L = h.lang === 'en' ? 'en' : 'ar', W = window.SHOP_MODE === 'wholesale', b = null, q = function(x){ return document.querySelector(x); }, set = function(x, t, rich){ var e = q(x); if (e && t) e[rich ? 'innerHTML' : 'textContent'] = t; };
+  var go = function(){ h.classList.remove('wf'); }; h.classList.add('wf'); setTimeout(go, 900);
+  try { Promise.all([document.fonts.load('300 30px "Host Grotesk"', 'a'), document.fonts.load('300 30px Alexandria', '\u0639')]).then(go, go); } catch (e) { go(); }
+  try { b = JSON.parse(localStorage.getItem('lumia_boot' + (W ? '_w' : ''))); if (!b || b.l !== L || b.d !== new Date().toDateString() || /[?&]preview\b/.test(location.search)) b = null; } catch (e) { b = null; }
+  var F = { ar: { lb: 'English', hh: 'جواهر الجمال <em>الاوروبي</em>،<br>من المانيا إلى باب بيتك', eb: 'مستوردة من المانيا · أصلية 100%', tag: 'منتجات أصلية نستوردها خصيصاً من المانيا إلى مصر، لتصل إليك حتى باب منزلك', c1: 'تسوّق جميع المنتجات', c2: 'تسوّق حسب العلامة', ws: 'أسعار الجملة' },
+    en: { lb: 'عربي', hh: 'European beauty <em>gems</em>,<br>from Germany to your door', eb: 'Imported from Germany · 100% original', tag: 'Original products, imported specially from Germany to Egypt and delivered to your door', c1: 'Shop all products', c2: 'Shop by brand', ws: 'Wholesale prices' } }[L], x = b || F;
+  set('.langbtn span', x.lb); set('.hh', x.hh, 1); set('.eyebrow', x.eb); set('#tag', x.tag); set('#goShop', x.c1); set('.cta-ghost', x.c2);
+  if (W) { var c = q('.hero .hcopy'), g = document.createElement('span'); g.className = 'wsbadge'; g.setAttribute('data-t', 'wsBadge'); g.textContent = x.ws || F.ws; if (c) c.insertBefore(g, c.firstChild); }
+  if (b) { var a = q('#ann'), n = a && a.querySelector('.run'); if (n && b.ann) { n.innerHTML = b.ann; if (b.ac) a.classList.add(b.ac); if (b.du) n.style.animationDuration = b.du; a.classList.add('ok'); } var u = q('#hdAcc'); if (u && !b.acc) h.classList.add('noacc'); if (u && b.acc) { u.hidden = false; try { if (localStorage.getItem('lumia_acc') === '1') u.classList.add('in'); } catch (e) {} } var p = q('#hpic'); if (p && b.hp) p.innerHTML = b.hp; window.LUMIA_BOOT = b; }
+  h.classList.add('lng');
+})();</script>
+<div class="bsk" aria-hidden="true"><div class="wrap"><i></i><div><b></b><b></b><b></b></div></div></div>
 
 <section class="show first" id="show" data-ta="showAria" aria-label="منتجات مختارة" hidden>
   <div class="wrap"><div class="shead"><div><h2 id="showTitle" class="sec-h" data-t="nowH">متوفر الآن</h2><small data-t="nowS">في مصر الآن، ويُجهَّز فور تأكيد الطلب</small></div><a class="vall" href="#shop" data-a="goSec" data-k="allH" data-t="viewAll">عرض الكل</a></div>
@@ -2402,6 +2424,7 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
 </div></footer>
 
 <nav class="tabbar" id="tabbar" data-ta="tabAria" aria-label="التنقّل"><a href="#top" data-a="goTop" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></svg><span data-t="tabHome">الرئيسية</span></a><a href="#allH" data-a="goSec" data-k="allH"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg><span data-t="tabShop">تسوّق</span></a><button type="button" class="ask" id="tabAsk" data-a="chatOpen" hidden><span class="orb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.8 4.7 4.7 1.8-4.7 1.8L12 16.5l-1.8-4.7L5.5 10l4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><span data-t="chatFab">اسألي LUMIA</span></button><button type="button" id="tabWish" data-a="tabWish" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="tl">المفضلة</span><span class="n" hidden></span></button><button type="button" id="tabAcc" data-a="acct" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5c1.2-3.9 4.1-5.8 7.5-5.8s6.3 1.9 7.5 5.8"/></svg><span class="tl">حسابي</span></button></nav>
+<script>(function(){ var b = window.LUMIA_BOOT, t = document.getElementById('tabbar'); if (b && b.tabs && t) { t.innerHTML = b.tabs; t.style.setProperty('--tabs', b.tn || 5); document.body.classList.add('tabs'); } })();</script>
 <div id="list"></div>
 <div id="page"></div>
 <div id="cartbar"></div>
@@ -2763,7 +2786,7 @@ function applyLang(){
   h.lang = LANG; h.dir = EN() ? 'ltr' : 'rtl';
   document.querySelectorAll('[data-t]').forEach(el => { el.textContent = T(el.dataset.t); });
   document.querySelectorAll('[data-th]').forEach(el => { el.innerHTML = T(el.dataset.th); });
-  if (typeof tabSync === 'function') tabSync();
+  if (typeof tabSync === 'function') tabSync(); if (D) setTimeout(bootSave, 0);
   document.querySelectorAll('[data-tp]').forEach(el => { el.placeholder = T(el.dataset.tp); });
   document.querySelectorAll('[data-ta]').forEach(el => { el.setAttribute('aria-label', T(el.dataset.ta)); });
   const md = document.querySelector('meta[name=description]'); if (md) md.content = T('metaDesc');
@@ -2994,6 +3017,7 @@ function heroPic(){
   const ok = p => p && p.image && p.price && !p.isSet && avail(p).can;
   const p = [byId(window.HERO_PICK), ...D.products.filter(x => x.stock > 0)].find(ok); if (!p) { box.hidden = true; return; }
   const src = imgSrc(p.image), im = box.querySelector('img'); if (!im || im.getAttribute('src') !== src) box.innerHTML = `<img src="${esc(src)}" alt="" width="1400" height="1400" fetchpriority="high">`;
+  const ni = box.querySelector('img'); if (ni && !ni.complete && ni.animate && !reduceMotion()) { ni.style.opacity = 0; const on = () => { ni.style.opacity = ''; ni.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: 'ease-out' }); }; ni.addEventListener('load', on, { once: true }); ni.addEventListener('error', on, { once: true }); }
 }
 
 /* groups of products slide quickly through the circle: 1.7 s each, half a second to change. The next picture must be fully loaded before it may come,
@@ -3334,7 +3358,7 @@ function start(d){
   if (!WS) addSets(d);
   D = d; buildFams(); revIndex(); applyLang(); renderBanners(); brandStrip(); showStrip(); renderSections(); setTimeout(initChat, 400);
   document.documentElement.classList.remove('ld');
-  if (WS) { document.body.style.overflow = ''; (document.querySelector('.hero .hcopy') || $('tag')).insertAdjacentHTML(document.querySelector('.hero .hcopy') ? 'afterbegin' : 'beforebegin', `<span class="wsbadge" data-t="wsBadge">${T('wsBadge')}</span>`); }
+  if (WS) document.body.style.overflow = ''; if (WS && !document.querySelector('.wsbadge')) { (document.querySelector('.hero .hcopy') || $('tag')).insertAdjacentHTML(document.querySelector('.hero .hcopy') ? 'afterbegin' : 'beforebegin', `<span class="wsbadge" data-t="wsBadge">${T('wsBadge')}</span>`); }
   fillStatic();
   const num = String(D.whatsapp || '').replace(/\D/g, '');
   if ($('yr')) $('yr').textContent = new Date().getFullYear();
@@ -3344,8 +3368,15 @@ function start(d){
   if ($('wlSoc')) { $('wlSoc').innerHTML = socialLinks().map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}">${l.icon}</a>`).join(''); $('wlWa').textContent = $('wa').textContent; $('wlWa').href = num ? 'https://wa.me/' + num : '#'; $('wlWa').hidden = !num; }
   Object.keys(cart).forEach(id => { if (!byId(id) || !avail(byId(id)).can) delete cart[id]; });
   store.set(CART_KEY, cart);
-  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview(); if (cardLink && L0()) openSheet({ type: 'loy' }); if (LC.key) setTimeout(() => loyLoad(), cardLink ? 0 : 1500);
+  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview(); if (cardLink && L0()) openSheet({ type: 'loy' }); if (LC.key) setTimeout(() => loyLoad(), cardLink ? 0 : 1500); bootSave();
 }
+/* remembers the first screen for the next visit today (see the small script under the headline) */
+let bootT = 0;
+function bootSave(){ clearTimeout(bootT); bootT = setTimeout(() => { try {
+  if (!D || window.LUMIA_PREVIEW || annAt) return; const a = $('ann'), run = a.querySelector('.run'), t = s => (document.querySelector(s) || {}).textContent || '', tb = $('tabbar').cloneNode(true), im = $('hpic').querySelector('img');
+  tb.querySelectorAll('.on').forEach(e => e.classList.remove('on')); tb.firstElementChild && tb.firstElementChild.classList.add('on');
+  store.set('lumia_boot' + (WS ? '_w' : ''), { l: LANG, d: new Date().toDateString(), ann: run.innerHTML, ac: a.classList.contains('mv') ? 'mv' : a.classList.contains('full') ? 'full' : '', du: run.style.animationDuration, lb: t('.langbtn span'), hh: document.querySelector('.hh').innerHTML, eb: t('.eyebrow'), tag: t('#tag'), c1: t('#goShop'), c2: t('.cta-ghost'), ws: t('.wsbadge'), acc: accOn() ? 1 : 0, tabs: tb.innerHTML, tn: tb.style.getPropertyValue('--tabs'), hp: im && $('hpic').className === 'hpic' && $('hpic').children.length === 1 ? im.outerHTML : '' });
+} catch (e) { /* only a memory */ } }, 900); }
 /* text that depends on the language and on the shop settings (WhatsApp links, notes, footer) */
 const hasAr = t => /[\u0600-\u06FF]/.test(String(t || ''));
 /* the owner's own delivery / payment notes, in the language of the page (otherwise the standard text) */
