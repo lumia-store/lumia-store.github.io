@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2027-01-01.20"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2027-01-02.10"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care – Original German Beauty &amp; Care Products in Egypt | لوميا</title>
 <meta name="description" content="منتجات dm وRossmann الأصلية من المانيا في مصر: Balea، essence، Maybelline New York، CATRICE، Mivolis، LA RIVE وغيرها. اطلب أونلاين والدفع عند الاستلام. Original German drugstore products in Egypt — Balea, essence, Maybelline New York, CATRICE.">
 <meta name="theme-color" content="#6E0F2C">
@@ -2271,6 +2271,13 @@ html{-webkit-tap-highlight-color:transparent}
 html.ld:not(.noacc) .hib.acc[hidden]{display:inline-flex!important;visibility:hidden}
 .bsk{display:none;min-height:420px}html.ld .bsk{display:block}.bsk .wrap{padding-top:34px}.bsk i{display:block;width:52%;max-width:300px;height:26px;border-radius:8px;background:var(--mist)}.bsk .wrap>div{display:grid;grid-template-columns:repeat(3,minmax(150px,1fr));gap:14px;margin-top:26px;overflow:hidden}.bsk b{height:250px;border-radius:18px;background:var(--mist)}html.ld .bsk~#show{display:none}
 @media (prefers-reduced-motion:reduce){.ann .run,.hic,.hero .hcopy,.hero .ctas,.tabbar{transition:none}}
+/* LUMIA Mirror */
+.mir{padding:56px 0 0}.mib{background:var(--pt);border-radius:28px;overflow:hidden}.mcv{position:relative;aspect-ratio:1;background:#F3C9CF}.mcv canvas{width:100%;height:100%;object-fit:cover;object-position:50% 34%;display:block;opacity:0;transition:opacity .3s ease-out}.mcv canvas.on{opacity:1}
+.mdots{position:absolute;inset-inline-start:0;top:0;bottom:0;padding-inline-start:12px;display:flex;flex-direction:column;justify-content:center;gap:2px}.mdots button{width:48px;height:48px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}.mdots button::before{content:"";width:32px;height:32px;border-radius:50%;background:var(--c);border:2.5px solid #fff;box-shadow:0 2px 8px rgba(74,8,28,.22);transition:transform .2s cubic-bezier(.2,.7,.2,1)}.mdots [aria-pressed=true]::before{transform:scale(1.28)}
+.mtx{padding:24px 24px 26px}.mtx h2{margin:0;font-size:32px;line-height:1.35;font-weight:300;color:var(--ch);text-wrap:balance}html[lang=en] .mtx h2{line-height:1.1;letter-spacing:-.025em;font-size:36px}.mtx p{margin:10px 0 0;font-size:15.5px;line-height:1.7;color:#54212F}.mcap{min-height:44px;margin:16px 0;font-size:14px;line-height:1.55;color:#54212F}.mcap bdi{font-weight:500;color:var(--ch)}.mcap span{display:block}.mcap span bdi{font-weight:400;color:inherit}.mtx .cta{width:100%}.mtx small{display:block;margin-top:12px;font-size:13px;line-height:1.6;color:#7A3F4E}
+.mirb{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:48px;margin-top:14px;border:0;border-radius:999px;background:var(--pt);color:var(--ch);font:500 15px/1.3 var(--f-body);cursor:pointer}.mirb i{width:20px;height:20px;border-radius:50%;background:var(--c);border:2px solid #fff}
+@media (min-width:900px){.mir{padding-top:96px}.mib{display:grid;grid-template-columns:1fr 1fr;align-items:center}.mtx{padding:48px 56px}.mcv{aspect-ratio:1.1}.mtx .cta{width:auto;padding:0 40px}.mirb{width:auto;padding:0 24px;display:inline-flex}}
+@media (prefers-reduced-motion:reduce){.mcv canvas,.mdots button::before{transition:none}}
 /* end of LIGHT */
 </style>
 <link rel="preload" as="image" href="cats/hero-lips.webp" fetchpriority="high"></head>
@@ -2344,6 +2351,8 @@ if (window.SHOP_MODE !== 'wholesale' && !window.SHOP_DATA && !document.getElemen
 <section class="cats-sec reveal" id="catsSec" data-ta="catsAria" aria-label="الأقسام" hidden>
   <div class="wrap"><div class="shead"><div><h2 class="sec-h" data-t="catsH">تسوّق حسب القسم</h2></div></div><div class="ctiles" id="ctiles"></div></div>
 </section>
+
+<section class="mir reveal" id="mirSec" hidden></section>
 
 <section class="hlp reveal" id="hlpSec" hidden></section>
 
@@ -2483,7 +2492,7 @@ const I18N = {
     showAria: 'منتجات مختارة', wlTag: 'جواهر الجمال الاوروبي، من المانيا إلى باب بيتك', wlBtn: 'ادخلي المتجر', wlFollow: 'تابعي LUMIA', wlContact: 'تواصل معنا', wlAria: 'مرحباً بكِ في LUMIA', wlBy: 'تصميم وتطوير الموقع والأنظمة', wlByAria: 'Minova: تصميم وتطوير المواقع والأنظمة — تواصل عبر واتساب',
     nowH: 'متوفر الآن', nowS: 'في مصر الآن، ويُجهَّز فور تأكيد الطلب', sLast: 'آخر ما بحثت عنه', sClose: 'أقرب المنتجات لبحثك', sBrandAll: (b, n) => `كل منتجات ${b} (${n})`, sCatAll: (c, n) => `قسم ${c} (${n})`,
     withH: 'يناسب طلبك', filmA: 'صندوق LUMIA يُفتح وبداخله منتجات من المتجر', filmC: 'صورة توضيحية، وقد يختلف التغليف',
-    pkH: 'ثلاث خطوات إلى المنتج المناسب', pkS: 'القسم، ثم الاحتياج، ثم الميزانية.', pkC: { skin: 'البشرة', hair: 'الشعر', body: 'الجسم', make: 'المكياج' }, pkQ1: ['ما الاحتياج؟', 'ما المنتج المطلوب؟'], pkQ2: 'ما الميزانية للمنتج الواحد؟', pkQ3: 'منتجات مناسبة', pkAny: 'كل الأسعار',
+    mirH: 'مرآة لوميا', mirP: 'شاهدي أحمر الشفاه وأحمر الخدود على وجهك قبل الشراء، واختاري ما يناسب فستانك.', mirB: 'جربيها الآن', mirS: 'صورتك تبقى على هاتفك. العارضة مصممة بالذكاء الاصطناعي.', mirAlt: 'عارضة تجرب درجات أحمر الشفاه الموجودة في المتجر', mirShades: 'درجات للتجربة', mirT: 'جربي اللون على وجهك', mirErr: 'لم تُحمَّل المرآة. تحققي من الإنترنت وحاولي مرة أخرى.', pkH: 'ثلاث خطوات إلى المنتج المناسب', pkS: 'القسم، ثم الاحتياج، ثم الميزانية.', pkC: { skin: 'البشرة', hair: 'الشعر', body: 'الجسم', make: 'المكياج' }, pkQ1: ['ما الاحتياج؟', 'ما المنتج المطلوب؟'], pkQ2: 'ما الميزانية للمنتج الواحد؟', pkQ3: 'منتجات مناسبة', pkAny: 'كل الأسعار',
     pkB: [(a, b) => `حتى ${b} ج.م`, (a, b) => `من ${a} إلى ${b} ج.م`, a => `أكثر من ${a} ج.م`], pkMore: n => `عرض الكل (${n})`, pkNote: 'الاختيار مبني على المكتوب في صفحة كل منتج، وليس نصيحة طبية.',
     pkN: { skin: { dry: 'جفاف وترطيب', oily: 'بشرة دهنية وحبوب', calm: 'بشرة حساسة', age: 'خطوط وتجاعيد', glow: 'نضارة وتوحيد اللون', sun: 'حماية من الشمس' }, hair: { repair: 'شعر تالف ومتقصف', dry: 'جفاف وهيشان', loss: 'العناية بالجذور', scalp: 'فروة الرأس والقشرة', volume: 'كثافة وحجم', heat: 'حماية من الحرارة', style: 'تصفيف' }, body: { dry: 'جفاف وترطيب', deo: 'مزيل عرق', hand: 'اليدين', foot: 'القدمين', smooth: 'نعومة وتقشير' } },
     storyKick: 'قصتنا', storyH: 'نختار كل منتج بأنفسنا من *المانيا*', storyP: 'LUMIA متجر مصري. نشتري منتجاتنا بأنفسنا من المتاجر الالمانية مثل dm وRossmann، ونشحنها إلى مصر، ثم نوصلها إلى جميع المحافظات. لم تجدي ما تبحثين عنه؟ اطلبيه ونحضره لكِ مع الشحنة القادمة.', storyBtn: 'اعرفي المزيد عنّا', setsH: 'باقات التوفير', setsSub: 'منتجات تُستخدم معاً، بسعر أقل من شرائها منفردة', setsCat: 'مجموعات', setIn: 'تضم: ', setSave: n => `توفير ${n}`, setOf: n => `باقة من ${n} منتجات`, showTitle: 'اكتشفي منتجاتنا', showTitleSale: 'منتجات مختارة وعروض', newH: 'وصل حديثاً',
@@ -2602,7 +2611,7 @@ const I18N = {
     showAria: 'Featured products', wlTag: 'European beauty gems, from Germany to your door', wlBtn: 'Enter the store', wlFollow: 'Follow LUMIA', wlContact: 'Contact us', wlAria: 'Welcome to LUMIA', wlBy: 'Website & systems by', wlByAria: 'Minova: websites and systems — chat on WhatsApp',
     nowH: 'Available now', nowS: 'In Egypt now, prepared as soon as you confirm', sLast: 'Your last searches', sClose: 'Closest products', sBrandAll: (b, n) => `All ${b} products (${n})`, sCatAll: (c, n) => `Category: ${c} (${n})`,
     withH: 'Goes with your order', filmA: 'A LUMIA box opens with products from the shop inside', filmC: 'For illustration. Packaging may differ.',
-    pkH: 'Three steps to the right product', pkS: 'Section, what it is for, and your budget.', pkC: { skin: 'Skin', hair: 'Hair', body: 'Body', make: 'Makeup' }, pkQ1: ['What is it for?', 'What are you looking for?'], pkQ2: 'What is your budget per product?', pkQ3: 'Products that fit', pkAny: 'Any price',
+    mirH: 'The LUMIA Mirror', mirP: 'See lipstick and blush on your own face before you buy, and find the shades that go with your dress.', mirB: 'Try it now', mirS: 'Your picture stays on your phone. The model is AI-made.', mirAlt: 'A model trying lipstick shades from the shop', mirShades: 'Shades to try', mirT: 'See this shade on you', mirErr: 'The mirror did not load. Check your internet and try again.', pkH: 'Three steps to the right product', pkS: 'Section, what it is for, and your budget.', pkC: { skin: 'Skin', hair: 'Hair', body: 'Body', make: 'Makeup' }, pkQ1: ['What is it for?', 'What are you looking for?'], pkQ2: 'What is your budget per product?', pkQ3: 'Products that fit', pkAny: 'Any price',
     pkB: [(a, b) => `Up to ${b} EGP`, (a, b) => `${a} to ${b} EGP`, a => `Over ${a} EGP`], pkMore: n => `Show all (${n})`, pkNote: 'Chosen from what is written on each product’s page. This is not medical advice.',
     pkN: { skin: { dry: 'Dryness and hydration', oily: 'Oily skin and blemishes', calm: 'Sensitive skin', age: 'Lines and wrinkles', glow: 'Glow and even tone', sun: 'Sun protection' }, hair: { repair: 'Damage and split ends', dry: 'Dryness and frizz', loss: 'Root care', scalp: 'Scalp and dandruff', volume: 'Volume', heat: 'Heat protection', style: 'Styling' }, body: { dry: 'Dryness and moisture', deo: 'Deodorant', hand: 'Hands', foot: 'Feet', smooth: 'Smooth skin' } },
     storyKick: 'Our story', storyH: 'We pick every product ourselves in *Germany*', storyP: 'LUMIA is an Egyptian shop. We buy our products ourselves from German stores such as dm and Rossmann, ship them to Egypt and deliver to every governorate. Can’t find what you want? Ask, and we’ll bring it with the next shipment.', storyBtn: 'More about us', setsH: 'Saving bundles', setsSub: 'Products made to be used together, for less than buying them one by one', setsCat: 'Sets', setIn: 'Includes: ', setSave: n => `Save ${n}`, setOf: n => `Bundle of ${n} products`, showTitle: 'Discover our products', showTitleSale: 'Featured products & offers', newH: 'New arrivals',
@@ -3097,7 +3106,7 @@ function renderSections(){
     <div class="oimgs">${sale.filter(p => p.image).slice(0, 3).map(p => `<span><img src="${esc(thumb(p.image))}" alt="" loading="lazy"></span>`).join('')}</div></div></div>` : '';
   // new arrivals: the last products added in the app
   const fresh = oneCard(ps.filter(p => !p.isSet && p.image && avail(p).can).slice().reverse()).slice(0, 10);
-  renderSets(); renderStory(); renderHelp();
+  renderSets(); renderStory(); renderMirror(); renderHelp();
   $('newSec').hidden = fresh.length < 4; $('ntrack').innerHTML = fresh.map(slide).join('');
   // brand video (only when a video link is set in the app; the poster shows until it is played)
   const v = D.videoUrl;
@@ -3349,6 +3358,17 @@ const pkMany = {}, pkHas = (p, c, n) => { if (c === 'make') return kindOf(p) ===
 const pkRank = (p, n) => (p.need || []).includes(n + '!!') ? 2 : (p.need || []).includes(n + '!') ? 1 : 0;
 const pkNeeds = c => { const l = oneCard(pkPool(c)), ks = c === 'make' ? [...new Set(l.map(kindOf))].filter(k => k && k !== 'other') : Object.keys(T('pkN')[c] || {});
   return ks.map(k => ({ k, n: l.filter(p => pkHas(p, c, k)).length, l: c === 'make' ? kindName(PK.make, k) : T('pkN')[c][k] })).filter(x => x.n > 1).sort((a, b) => b.n - a.n); };
+/* ---------- LUMIA Mirror ----------
+   The shop's real shades on the customer's face, a photo or the model. It lives in mirror/mirror.js and is loaded only when it comes near the screen or is asked for. No picture leaves the phone. */
+let MIRJ = null; const mirOn = () => !!(D && !D.noMir && window.CanvasRenderingContext2D && D.products.filter(p => p.category === PK.make && p.hex && p.price && avail(p).can).length > 8);
+const mirLoad = () => MIRJ || (MIRJ = new Promise((ok, no) => { const s = document.createElement('script'); s.src = asset('mirror/mirror.js') + '?v=1'; s.onload = () => ok(window.LMir); s.onerror = () => { MIRJ = null; s.remove(); no(new Error('mirror')); }; document.head.appendChild(s); }));
+const mirFits = p => mirOn() && p.hex && p.price && !p.isSet && avail(p).can && p.category === PK.make && /^(lips|gloss|blush|bronze|liner)$/.test(kindOf(p));
+function renderMirror(){
+  const el = $('mirSec'); if (!el || !D) return; el.hidden = !mirOn(); if (el.hidden || WS) { el.hidden = true; return; }
+  el.innerHTML = `<div class="wrap"><div class="mib"><div class="mcv"><canvas width="900" height="1200" role="img" aria-label="${esc(T('mirAlt'))}"></canvas><div class="mdots" role="group" aria-label="${esc(T('mirShades'))}"></div></div><div class="mtx"><h2>${T('mirH')}</h2><p>${T('mirP')}</p><div class="mcap" aria-live="off"></div><button type="button" class="cta" data-a="mir">${T('mirB')}</button><small>${T('mirS')}</small></div></div></div>`;
+  if (!window.IntersectionObserver) { mirLoad().then(m => m.home()).catch(() => { el.hidden = true; }); return; }
+  const o = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { o.disconnect(); mirLoad().then(m => m.home()).catch(() => { el.hidden = true; }); } }, { rootMargin: '500px 0px' }); o.observe(el);
+}
 function renderHelp(){
   const el = $('hlpSec'); if (!el || !D || WS) return; const on = !D.noHelp && Object.keys(PK).filter(c => c === 'make' ? pkPool(c).length > 8 : D.products.some(p => p.need && p.category === PK[c])); el.hidden = !on || on.length < 2; if (el.hidden) return;
   el.innerHTML = `<div class="wrap"><div class="hlb"><div><h2 dir="auto">${T('pkH')}</h2><p>${T('pkS')}</p></div><div class="hlo">${on.map(c => `<button type="button" data-a="pkStart" data-k="${c}">${T('pkC')[c]}<i aria-hidden="true"></i></button>`).join('')}</div></div></div>`;
@@ -3523,7 +3543,7 @@ function refreshCart(){
   }
 }
 /* page scrolling is locked while any full-screen layer is open, and only then */
-function syncLock(){ const c = $('chat'), on = !!(U.page || U.list || U.sheet || U.fxd || (c && !c.hidden) || $('gate')); document.body.style.overflow = on ? 'hidden' : ''; bnrWhy('ovl', on);
+function syncLock(){ const c = $('chat'), on = !!(U.page || U.list || U.sheet || U.fxd || (window.LMir && LMir.on) || (c && !c.hidden) || $('gate')); document.body.style.overflow = on ? 'hidden' : ''; bnrWhy('ovl', on);
   document.body.classList.toggle('sheetopen', !!U.sheet); document.body.classList.toggle('ovl', on); document.body.classList.toggle('inlist', !!U.list && !U.page); tabSync(); }   // the floating chat button steps aside while the bag or account panel is open
 function setTitle(){ document.title = U.page && byId(U.page) ? byId(U.page).name + ' · LUMIA' : U.list ? lName(U.list) + ' · LUMIA' : WS ? T('wsTitle') : T('title'); }
 /* a small "pop" on the basket so adding something is clearly seen */
@@ -3836,6 +3856,7 @@ function doCloseSheet(){ if (U.placed) { U.placed = false; U.sent = false; U.ord
 function doChatClose(){ $('chat').hidden = true; $('chatFab').hidden = false; syncLock(); }
 window.addEventListener('popstate', () => {
   // Back always closes what is open on top, also when the step before it looks the same (Back, Forward, open again)
+  if (window.LMir && LMir.on) { LMir.pop(); return; }
   if (ZV) { doCloseZoom(); return; }
   if (U.fxd) { doCloseFx(); return; }
   if (U.sheet) { if (U.sheet.type === 'acct' && !U.closing && (ACC.depth > 0 || U.skipPop)) { if (U.skipPop) { U.skipPop = false; return; } ACC.depth--; accGo(ACC.trail.pop() || 'home', -1); return; } doCloseSheet(); if (ovState() === 'sheet') history.go(-1 - (history.state.d || 0)); }   // (no empty step stays behind)
@@ -3964,7 +3985,7 @@ function variantsHtml(p){
   let h = '';
   if (sh.length > 1 || p.shade) h += `<div class="vsel"><div class="vh">${T('shadeL')}: <b dir="ltr">${esc(shadeLabel(p))}</b>${sh.length > 1 ? ` · ${esc(T('shadesN', sh.length))}` : ''}</div>
     ${sh.length > 1 ? `<div class="sws" role="group" aria-label="${esc(T('shadeL'))}">${sh.map(x => { const ok = avail(x).can;
-      return `<button type="button" class="${ok ? '' : 'off'}${x.hex ? '' : ' nc'}" style="${x.hex ? `--c:${esc(x.hex)}` : ''}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" aria-label="${esc(x.shade + (ok ? '' : ' – ' + T('offStock')))}" title="${esc(x.shade)}">${x.hex ? '' : esc(String(x.shade).split(' ')[0])}</button>`; }).join('')}</div>` : ''}</div>`;
+      return `<button type="button" class="${ok ? '' : 'off'}${x.hex ? '' : ' nc'}" style="${x.hex ? `--c:${esc(x.hex)}` : ''}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" aria-label="${esc(x.shade + (ok ? '' : ' – ' + T('offStock')))}" title="${esc(x.shade)}">${x.hex ? '' : esc(String(x.shade).split(' ')[0])}</button>`; }).join('')}</div>` : ''}${mirFits(p) ? `<button type="button" class="mirb" data-a="mir" data-id="${p.id}" style="--c:${esc(p.hex)}"><i aria-hidden="true"></i>${T('mirT')}</button>` : ''}</div>`;
   if (sz.length > 1) h += `<div class="vsel"><div class="vh">${T('sizeL')}: <b dir="auto">${esc(pSize(p))}</b></div><div class="szs" role="group" aria-label="${esc(T('sizeL'))}">${sz.map(x =>
       `<button type="button" class="${avail(x).can ? '' : 'off'}" data-a="swap" data-id="${x.id}" aria-pressed="${x.id === p.id}" dir="auto">${esc(pSize(x))}</button>`).join('')}</div></div>`;
   const rg = rangeSibs(p);   // the same kind of product in other scents / types
@@ -4846,6 +4867,7 @@ const A = {
   rfStar: d => { RF.stars = +d.k; RF.err = ''; document.querySelectorAll('.rfst button').forEach(b => { b.classList.toggle('on', +b.dataset.k <= RF.stars); b.setAttribute('aria-checked', +b.dataset.k === RF.stars); }); $('rfW').textContent = T('rfW')[RF.stars - 1]; $('rfE') && $('rfE').remove(); },
   rfNoPic: () => { RF.photo = ''; renderSheet(); },
   rfSend: () => rfSend(),
+  mir: (d, el) => { if (el) el.setAttribute('aria-busy', 'true'); mirLoad().then(m => m.open({ id: d.id || '' })).catch(() => toast(T('mirErr'))).finally(() => el && el.removeAttribute('aria-busy')); },
   pkStart: d => openSheet({ type: 'pick', c: d.k }),
   pkNeed: d => { const h = U.sheet; h.n = d.k; h.bs = pkBudgets(pkList({ c: h.c, n: h.n })); if (!h.bs.length) h.bs = null; h.done = !h.bs; h.b = null; h.more = false; pkGo(); },
   pkBud: d => { const h = U.sheet; h.b = +d.i < 0 ? null : h.bs[+d.i]; h.done = true; pkGo(); },
