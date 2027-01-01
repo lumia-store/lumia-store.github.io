@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2027-01-01.10"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2027-01-01.20"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · Imported Gems</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -3253,6 +3253,41 @@ function pixelStart(d){
 function px(ev, o){ try { if (PX.on && window.fbq) fbq('track', ev, o || {}); } catch (e) { /* never break the shop */ } }
 const pxItem = p => ({ content_ids: [p.id], content_type: 'product', content_name: p.name, ...(+p.price ? { value: +p.price, currency: 'EGP' } : {}) });
 
+/* ---------- visits, counted without names ----------
+   One visit = until half an hour without a touch. Each step counts once in a visit. Only numbers leave the phone, in one small message when the
+   visitor leaves the page; nothing in it stands for a person. It never slows the page and never stands in the way of an order. */
+const CT = { on: false, n: {}, r: {}, q: new Set(), m: null, src: '' };
+function ctState(w){ if (w) { CT.m = w; store.set('lumia_ct', w); return w; } const s = CT.m || store.get('lumia_ct', null), now = Date.now(); return s && s.s && now - s.at < 18e5 && now >= s.at ? s : null; }
+function ctFrom(){
+  const q = new URLSearchParams(location.search), g = k => String(q.get(k) || '').toLowerCase(), ua = navigator.userAgent, ref = (() => { try { return new URL(document.referrer).hostname; } catch (e) { return ''; } })(), t = g('utm_source') + ' ' + ref;
+  if (/cpc|paid|ads?$/.test(g('utm_medium')) || q.get('gclid')) return 'ad';
+  if (/instagram|^ig\b/.test(t) || q.get('igsh') || /Instagram/.test(ua)) return 'ig'; if (/tiktok/.test(t) || q.get('ttclid') || /musical_ly|Bytedance|TikTok/i.test(ua)) return 'tt';
+  if (/facebook|^fb\b|messenger/.test(t) || q.get('fbclid') || /FBAN|FBAV/.test(ua)) return 'fb'; if (/whatsapp|wa\.me/.test(t)) return 'wa'; if (/youtu/.test(t)) return 'yt'; if (/google|bing|duckduckgo|yahoo|yandex/.test(t)) return 'go';
+  try { if (matchMedia('(display-mode: standalone)').matches) return 'app'; } catch (e) { /* old browser */ }
+  return !ref || ref === location.hostname ? 'dir' : 'oth';
+}
+function ct(step, id){
+  if (!CT.on) return; let s = ctState();
+  if (!s) { s = { s: {}, r: {} }; }
+  for (const k of 'vpbcfo'.slice(0, 'vpbcfo'.indexOf(step) + 1)) if (!s.s[k]) { s.s[k] = 1; CT.n[k] = 1; }   // a later step includes the ones before it (a saved basket, a product added from the list)
+  if (id && (step === 'p' || step === 'b')) { const k = step === 'p' ? 0 : 1, had = s.r[id] || [0, 0]; if (!had[k] && Object.keys(s.r).length < 120) { had[k] = 1; s.r[id] = had; (CT.r[id] = CT.r[id] || [0, 0])[k] = 1; } }
+  s.at = Date.now(); ctState(s);
+}
+let ctQT = 0;
+function ctMiss(q){ clearTimeout(ctQT); if (!CT.on) return; ctQT = setTimeout(() => { const t = String(q || '').trim().toLowerCase().slice(0, 30); if (t.length > 2 && !/\d{5}|@/.test(t.replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)))) CT.q.add(t); }, 1800); }
+function ctSend(){
+  if (!CT.on || (!Object.keys(CT.n).length && !Object.keys(CT.r).length && !CT.q.size)) return;
+  const b = JSON.stringify({ st: { n: CT.n, s: CT.n.v ? CT.src : undefined, l: EN() ? 'en' : 'ar', r: Object.entries(CT.r).slice(0, 40).map(([k, v]) => [k, v[0], v[1]]), q: [...CT.q].slice(0, 5) } }); CT.n = {}; CT.r = {}; CT.q = new Set();
+  try { if (navigator.sendBeacon && navigator.sendBeacon(D.mailUrl, new Blob([b], { type: 'text/plain;charset=UTF-8' }))) return; } catch (e) { /* the other way */ }
+  try { fetch(D.mailUrl, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: b }).catch(() => {}); } catch (e) { /* not counted */ }
+}
+function ctStart(){
+  if (/[?&]nocount\b/.test(location.search)) { store.set('lumia_nocount', 1); setTimeout(() => toast(EN() ? 'Visits from this phone are not counted' : 'لن تُحتسب الزيارات من هذا الهاتف'), 900); }
+  if (CT.on || WS || window.LUMIA_PREVIEW || !D.cnt || !D.mailUrl || store.get('lumia_nocount', 0) || navigator.globalPrivacyControl || (navigator.webdriver && !window.LUMIA_CT) || /bot|crawl|spider|lighthouse|headless|preview/i.test(navigator.userAgent.replace(window.LUMIA_CT ? /headless/i : '', ''))) return;
+  CT.on = true; CT.src = ctFrom(); const seen = () => { if (document.visibilityState === 'visible') { ct('v'); if (U.page) ct('p', U.page); } }; setTimeout(seen, 2000);   // a page opened by mistake, or never looked at, is not a visit
+  addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') ctSend(); else setTimeout(seen, 2000); }); addEventListener('pagehide', ctSend);
+}
+
 /* social links with recognisable icons (WhatsApp from the shop number; Instagram and Facebook from the app's settings) */
 const SOCI = {
   wa: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>',
@@ -3347,7 +3382,7 @@ function start(d){
   const cardLink = loyTake();
   if (d.lite) { const S = ['gtin', 'line', 'shade', 'range', 'variant', 'variantAr', 'hex', 'size', 'brand', 'category', 'image']; for (const p of d.products || []) { for (const k of S) if (p[k] == null) p[k] = ''; if (!p.tags) p.tags = []; }
     const go = () => setTimeout(askMore, 1200); document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true }); setTimeout(askMore, 5000); }
-  pixelStart(d);
+  pixelStart(d); setTimeout(ctStart, 0);
   setTimeout(() => { accHeader(); if (!accOn()) ACC.ready = true; if (accOn() && store.get('lumia_acc', 0)) fb().catch(() => {}); }, 0);   // a signed-in customer stays signed in
   const todayIso = new Date().toISOString().slice(0, 10);
   for (const p of d.products || []) { const num = v => { v = +v; return isFinite(v) && v > 0 ? v : 0; }; p.price = Math.round(num(p.price) * 100) / 100; if (p.was != null) p.was = num(p.was) || undefined; p.stock = Math.floor(num(p.stock)); }   // a number is always a number
@@ -3467,7 +3502,7 @@ function setQty(id, q){
   const max = maxQty(p);
   if (q > max) { toast(max ? (WS ? T('onlyN', max) : T('noMore')) : T('unavailable')); q = max; }
   q = Math.max(0, q);
-  if (q > (cart[id] || 0)) px('AddToCart', pxItem(p));
+  if (q > (cart[id] || 0)) { px('AddToCart', pxItem(p)); ct('b', id); }
   if (q) cart[id] = q; else delete cart[id];
   U.sent = false; store.set(CART_KEY, cart);
   refreshCart();
@@ -4298,7 +4333,7 @@ function searchGrid(L){
   let list = filterList(D.products.slice(), Object.assign(lf(L), { sort: 'rel' })), close = false;
   if (!list.length && fxCount(L.fx)) { box.innerHTML = chipRow(fxChips(L.fx), 'lunf', 'fxClear', T('clearF')) + `<div class="empty"><b>${T('lEmptyB')}</b>${T('lEmptyS')}<br><button type="button" class="fall" data-a="fxClear">${T('clearF')}</button></div>`; return; }
   if (!list.length) { // the closest ones: any of the words, then a similar word
-    const w = fq.split(/\s+/).filter(x => x.length > 2); list = oneCard(D.products.filter(p => w.some(x => searchDoc(p).includes(x) || closeTo(x, searchWords(p))))).slice(0, 6); close = true; }
+    const w = fq.split(/\s+/).filter(x => x.length > 2); list = oneCard(D.products.filter(p => w.some(x => searchDoc(p).includes(x) || closeTo(x, searchWords(p))))).slice(0, 6); close = true; if (!hitB.length && !hitC.length) ctMiss(q); } else clearTimeout(ctQT);
   const max = L.max || 24;
   box.innerHTML = `${hitB.length + hitC.length ? `<div class="srm">${hitB.map(b => `<button type="button" data-a="brandPage" data-k="${esc(b.name)}">${T('sBrandAll', `<b dir="ltr">${esc(b.name)}</b>`, b.n)}</button>`).join('')}${hitC.map(([c, n]) => `<button type="button" data-a="catPage" data-k="${esc(c)}">${T('sCatAll', `<b>${esc(catName(c))}</b>`, n)}</button>`).join('')}</div>` : ''}
     ${chipRow(fxChips(L.fx), 'lunf', 'fxClear', T('clearF'))}${close ? specialHtml(q) + (list.length ? `<h2 class="sec-h" style="font-size:19px;margin:24px 0 12px">${T('sClose')}</h2>` : '') : `<div class="count" id="lcnt" aria-live="polite">${T('count', list.length)}</div>`}
@@ -4324,7 +4359,7 @@ function route(){
   let k = null; try { k = m ? decodeURIComponent(m[2]) : null; } catch (e) {}
   const t = m && k ? m[1] : '', was = U.page;
   U.page = t === 'p' && D && byId(k) ? k : null;
-  if (U.page && U.page !== was) px('ViewContent', pxItem(byId(U.page)));
+  if (U.page && U.page !== was) { px('ViewContent', pxItem(byId(U.page))); ct('p', U.page); }
   // a product page keeps the category/brand page under it, so Back returns to it unchanged
   if (t !== 'p') setList(t, k);
   if (U.page && U.sheet) { if (ovState() === 'sheet') history.replaceState(Object.assign({}, history.state, { ov: '' }), ''); doCloseSheet(); }
@@ -4877,7 +4912,7 @@ const A = {
     try { if (navigator.share) { await navigator.share({ title: pName(p) + ' · LUMIA', url }); return; } } catch (e) { return; }
     try { await navigator.clipboard.writeText(url); toast(T('copied')); } catch (e) { toast(url); }
   },
-  cart: () => { const t = totals(); if (t.count) px('InitiateCheckout', { content_ids: Object.keys(cart), content_type: 'product', num_items: t.count, ...(t.sum ? { value: t.sum, currency: 'EGP' } : {}) }); openSheet({ type: 'cart' }); },
+  cart: () => { const t = totals(); if (t.count) ct('c'); if (t.count) px('InitiateCheckout', { content_ids: Object.keys(cart), content_type: 'product', num_items: t.count, ...(t.sum ? { value: t.sum, currency: 'EGP' } : {}) }); openSheet({ type: 'cart' }); },
   // ---- account ----
   acct: () => { const from = U.sheet && U.sheet.type === 'cart' && !U.placed; ACC.toCart = !!from; if (!(U.sheet && U.sheet.type === 'acct')) { ACC.view = ACC.goView || 'home'; ACC.root = ACC.view; ACC.err = ''; ACC.ok = ''; if (!ACC.goMode) ACC.mode = store.get('lumia_had', 0) ? 'in' : 'up'; } ACC.goView = ACC.goMode = ''; ACC.dead = false; openSheet({ type: 'acct' }); fb().catch(() => { ACC.dead = true; if (!ACC.user) { ACC.err = store.get('lumia_acc', 0) ? '' : AT[EN() ? 'en' : 'ar'].e['auth/network-request-failed']; accRender(); } }); },
   accSignIn: () => { accKeep(); ACC.mode = 'in'; accGo('home'); },
@@ -4990,7 +5025,7 @@ const A = {
     let ok = false; try { ok = await accAfterSend(U.orderNo); } catch (e) { ok = false; }
     U.placing = false;
     if (!ok) { U.placeErr = true; renderSheet(); toast(T('placeErr')); return; }
-    px('Purchase', { content_ids: ids, contents, content_type: 'product', num_items: t.count, value: t.sum || 0, currency: 'EGP', order_id: U.orderNo });
+    px('Purchase', { content_ids: ids, contents, content_type: 'product', num_items: t.count, value: t.sum || 0, currency: 'EGP', order_id: U.orderNo }); ct('o'); ctSend();
     form.notes = ''; keepForm(true); U.lastMsg = msg; U.placed = true; U.sent = true; U.loyUse = false; LC.at = 0; if (used && used.x) store.set('lumia_used', [...new Set([...(store.get('lumia_used', []) || []), used.h])].slice(-50)); U.promo = ''; U.prule = null; store.set('lumia_promo', ''); store.set('lumia_prule', null);
     cart = {}; store.set(CART_KEY, cart); renderGrid(); renderCart(); if (U.list) { listGrid(); listBag(); } renderSheet();
     try { document.querySelector('.sheet').scrollTop = 0; } catch (e) { /* ignore */ }
@@ -5008,7 +5043,7 @@ const A = {
     if (!U.sent) accAfterSend(U.orderNo).then(() => { if (U.sheet) renderSheet(); });
     px('Contact', { content_ids: Object.keys(cart), content_type: 'product', num_items: Object.values(cart).reduce((a, b) => a + b, 0) });
     // the order is placed (cash on delivery): this is what the ads learn from. Once per order, even if the button is pressed again.
-    if (!U.sent) { const t = totals(); px('Purchase', { content_ids: Object.keys(cart), contents: Object.entries(cart).map(([id, quantity]) => ({ id, quantity })), content_type: 'product', num_items: t.count, value: t.sum || 0, currency: 'EGP', order_id: U.orderNo }); }
+    if (!U.sent) { ct('o'); ctSend(); const t = totals(); px('Purchase', { content_ids: Object.keys(cart), contents: Object.entries(cart).map(([id, quantity]) => ({ id, quantity })), content_type: 'product', num_items: t.count, value: t.sum || 0, currency: 'EGP', order_id: U.orderNo }); }
     U.sent = true; renderSheet();
   }
 };
@@ -5098,7 +5133,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { if (U.sheet) closeSheet(); else if (U.page) A.back(); else if (U.list) A.lback(); }
 });
 document.addEventListener('toggle', e => { if (e.target.id === 'optBox') U.opt = e.target.open; }, true);
-document.addEventListener('input', e => { const f = e.target.dataset.f; if (f) { form[f] = e.target.value; keepForm(); }
+document.addEventListener('input', e => { const f = e.target.dataset.f; if (f) { form[f] = e.target.value; keepForm(); if (Object.keys(cart).length) ct('f'); }
   if (f && U.ferr && U.ferr[e.target.id]) { delete U.ferr[e.target.id]; e.target.classList.remove('bad'); const m = $(e.target.id + 'E'); if (m) m.remove(); }
   if (e.target.id === 'lq' && U.list) { U.list.q = e.target.value; delete U.list.max; if (U.list.t === 's') { $('lp').scrollTop = 0; sKeep(U.list.q); } listGrid(); } });   // search inside a category/brand page
 $('q').addEventListener('input', e => { U.q = e.target.value; renderGrid(); listTop(); });
