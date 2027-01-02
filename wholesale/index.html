@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="lumia-shop" content="2027-01-02.20"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
+<meta name="lumia-shop" content="2027-01-02.21"><!-- design version: publishing uses the newest of the app's copy and the website's copy -->
 <title>LUMIA Care · أسعار الجملة</title>
 <meta name="description" content="منتجات أصلية مستوردة من المانيا: Balea وMivolis وEssence وغيرها. تصفّح المنتجات واطلب عبر واتساب.">
 <meta name="theme-color" content="#6E0F2C">
@@ -19,6 +19,18 @@
 <link rel="alternate" hreflang="x-default" href="https://lumia-store.github.io/">
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"OnlineStore","name":"LUMIA Care","alternateName":"LUMIA – Imported Gems","url":"https://lumia-store.github.io/","logo":"https://lumia-store.github.io/icon-512.png","description":"Original German and European beauty, care and wellness products imported to Egypt. Order online, cash on delivery.","areaServed":{"@type":"Country","name":"Egypt"},"currenciesAccepted":"EGP","paymentAccepted":"Cash on delivery, InstaPay, e-wallets"}</script>
+<script>/* a customer who comes from the old address (moved.html) brings the basket, favourites, language, code and LUMIA card. Taken in once, checked, and removed from the address at once */
+(function(){var m=/^#from=([\w-]{4,12000})$/.exec(location.hash);if(!m)return;var n='/';try{
+var B=JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g,'+').replace(/_/g,'/'))))),S=localStorage,g=function(k){try{return JSON.parse(S.getItem(k))}catch(e){return null}},id=/^\w{3,40}$/,any=0;
+if(typeof B.n==='string'&&/^\/(?!\/)[^\\]{0,600}$/.test(B.n))n=B.n;
+[['c','lumia_cart'],['w','lumia_wcart']].forEach(function(x){var f=B[x[0]],o=g(x[1])||{},k=0;if(f&&typeof f==='object'){for(var i in f)if(id.test(i)&&f[i]>0&&k<60){if(!o[i])o[i]=Math.min(99,Math.round(f[i]));k++}if(k){S.setItem(x[1],JSON.stringify(o));any=1}}});
+if(Array.isArray(B.h)){var h=(g('lumia_wish')||[]).concat(B.h.filter(function(i){return id.test(i)})),u=h.filter(function(i,j){return h.indexOf(i)===j}).slice(0,120);if(u.length){S.setItem('lumia_wish',JSON.stringify(u));any=1}}
+if(/^[a-z0-9]{18}$/.test(B.k||'')&&!g('lumia_card'))S.setItem('lumia_card',JSON.stringify(B.k));
+if(/^[A-Z0-9-]{3,40}$/.test(B.p||'')&&!g('lumia_promo'))S.setItem('lumia_promo',JSON.stringify(B.p));
+if((B.l==='en'||B.l==='ar')&&!g('lumia_lang'))S.setItem('lumia_lang',JSON.stringify(B.l));
+if(any)try{sessionStorage.setItem('lumia_came','1')}catch(e){}
+}catch(e){}
+if(/^\/($|[?#]|index\.html)/.test(n))history.replaceState(null,'',n);else location.replace(n);})();</script>
 <script>/* language before the page draws, so Arabic/English and right/left are right from the start */
 (function(){var d=(window.SHOP_MODE==='wholesale'||/\/wholesale\//.test(location.pathname))?'ar':'en',l=d;try{var q=new URLSearchParams(location.search).get('lang');var s=JSON.parse(localStorage.getItem('lumia_lang'));l=q==='en'||q==='ar'?q:(s==='en'||s==='ar'?s:d);}catch(e){}if(l==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}})();</script>
 <link rel="icon" type="image/png" href="../icon-192.png">
@@ -2577,6 +2589,7 @@ const I18N = {
     gateChanged: 'تم تغيير كود الدخول. يُرجى إدخال الكود الجديد.', gateWrong: 'الكود غير صحيح. يُرجى التأكد منه والمحاولة مرة أخرى.',
     instH: 'تثبيت تطبيق LUMIA', instP: 'أضيفي المتجر إلى شاشتك الرئيسية لتفتحيه بلمسة واحدة مثل أي تطبيق.',
     instSteps: ['اضغط على زر المشاركة <b>⬆︎</b> أسفل الشاشة في Safari.', 'اختر <b>«إضافة إلى الشاشة الرئيسية»</b>.', 'اضغط <b>«إضافة»</b>، وستجد أيقونة LUMIA على شاشتك.'],
+    cameCart: 'أهلاً بك في عنواننا الجديد. سلتك هنا كما تركتِها', came: 'أهلاً بك في عنواننا الجديد: lumiaegypt.com',
     instDone: 'تم التثبيت', later: 'لاحقاً', installed: 'تم تثبيت تطبيق LUMIA على جهازك',
     video: 'فيديو LUMIA', play: 'تشغيل الفيديو', vidH: 'لمحة من LUMIA',
     // category / brand pages, filter chips, empty basket
@@ -2696,6 +2709,7 @@ const I18N = {
     gateChanged: 'The access code has changed. Please enter the new code.', gateWrong: 'The code is not correct. Please check it and try again.',
     instH: 'Install the LUMIA app', instP: 'Add the shop to your home screen to open it with one tap, like any app.',
     instSteps: ['Tap the Share button <b>⬆︎</b> at the bottom of Safari.', 'Choose <b>“Add to Home Screen”</b>.', 'Tap <b>“Add”</b> — the LUMIA icon appears on your screen.'],
+    cameCart: 'Welcome to our new address. Your basket is here as you left it', came: 'Welcome to our new address: lumiaegypt.com',
     instDone: 'Done', later: 'Later', installed: 'The LUMIA app is installed on your device',
     video: 'LUMIA video', play: 'Play the video', vidH: 'A look at LUMIA',
     countOf: (n, m) => `${n} of ${m} product${m === 1 ? '' : 's'}`, showAll: 'Show all products', fxT: 'Filter', fxSort: 'Sort', fxShow: n => n ? `Show ${n} product${n === 1 ? '' : 's'}` : 'No results', fxClear: 'Clear all', fxA: 'Availability', fxB: 'Brand', fxC: 'Category', fxTy: 'Product type', fxP: 'Price', fxOnly: 'On sale only', fxFind: 'Find a brand', fxAll: n => `Show all (${n})`, fxLess: 'Show less', fxFrom: 'Lowest price', fxTo: 'Highest price', fxClose: 'Close filters', clearF: 'Clear filters',
@@ -3425,7 +3439,7 @@ function start(d){
   if ($('wlSoc')) { $('wlSoc').innerHTML = socialLinks().map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener" aria-label="${esc(l.label)}">${l.icon}</a>`).join(''); $('wlWa').textContent = $('wa').textContent; $('wlWa').href = num ? 'https://wa.me/' + num : '#'; $('wlWa').hidden = !num; }
   Object.keys(cart).forEach(id => { if (!byId(id) || !avail(byId(id)).can) delete cart[id]; });
   store.set(CART_KEY, cart);
-  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview(); if (cardLink && L0()) openSheet({ type: 'loy' }); if (LC.key) setTimeout(() => loyLoad(), cardLink ? 0 : 1500); bootSave();
+  renderFilters(); renderGrid(); renderCart(); route(); heroPic(); askedReview(); try { if (sessionStorage.getItem('lumia_came') && !WS) { sessionStorage.removeItem('lumia_came'); setTimeout(() => toast(T(Object.keys(cart).length ? 'cameCart' : 'came')), 900); } } catch (e) { /* no greeting */ } if (cardLink && L0()) openSheet({ type: 'loy' }); if (LC.key) setTimeout(() => loyLoad(), cardLink ? 0 : 1500); bootSave();
 }
 /* remembers the first screen for the next visit today (see the small script under the headline) */
 let bootT = 0;
