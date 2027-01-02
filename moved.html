@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F4F1F4">
-<title>LUMIA has a new address</title>
+<title>LUMIA has moved to a new website</title>
 <!-- Shown by sw.js to customers who used the shop at the old address, after GitHub forwards it to the shop's own domain.
      First time: a short announcement, then it continues by itself. After that: straight through, no page. -->
 <style>
@@ -48,10 +48,10 @@ p+p{margin-top:10px}
 <script>
 (function () {
   var NEW = 'https://lumiaegypt.com', W = { en: {
-      h: 'LUMIA has a new address', b: 'The same shop, easier to remember. Your basket and favourites come with you.', n: 'The same shop, easier to remember. Your old links still work.',
-      i: 'You have LUMIA on your Home Screen. Open the new address, add it again, then remove this old icon.', g: 'Continue shopping', s: 'Opens by itself in a moment', t: 'LUMIA has a new address' },
-    ar: { h: 'لوميا لها عنوان جديد', b: 'نفس المتجر بعنوان أسهل في التذكر. سلتك ومفضلتك تنتقلان معك.', n: 'نفس المتجر بعنوان أسهل في التذكر. روابطك القديمة ما زالت تعمل.',
-      i: 'لوميا موجودة على شاشتك الرئيسية. افتحي العنوان الجديد وأضيفيه من جديد، ثم احذفي هذه الأيقونة القديمة.', g: 'متابعة التسوق', s: 'يفتح تلقائياً بعد لحظات', t: 'لوميا لها عنوان جديد' } };
+      h: 'LUMIA has moved to a new website', b: 'The same shop, easier to remember. Your basket and favourites come with you.', n: 'The same shop, easier to remember. Your old links still work.',
+      i: 'You have LUMIA on your Home Screen. Open the new website, add it again, then remove this old icon.', g: 'Continue shopping', s: 'Opens by itself in a moment', t: 'LUMIA has moved to a new website' },
+    ar: { h: 'لوميا لها موقع جديد', b: 'نفس المتجر، واسم الموقع أسهل في التذكر. سلتك ومفضلتك تنتقلان معك.', n: 'نفس المتجر، واسم الموقع أسهل في التذكر. روابطك القديمة ما زالت تعمل.',
+      i: 'لوميا موجودة على شاشتك الرئيسية. افتحي الموقع الجديد وأضيفيه من جديد، ثم احذفي هذه الأيقونة القديمة.', g: 'متابعة التسوق', s: 'يفتح تلقائياً بعد لحظات', t: 'لوميا لها موقع جديد' } };
   function get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   if (!/\.github\.io$/.test(location.hostname) && !window.LUMIA_MOVED) { location.replace('/'); return; }
   var NEWB = window.LUMIA_MOVED || NEW, q = ''; try { q = new URLSearchParams(location.search).get('lang') || ''; } catch (e) {}
